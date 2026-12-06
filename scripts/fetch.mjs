@@ -1,0 +1,147 @@
+// CysAudit fetcher: reads roster.json, pulls each character's gear from
+// Blizzard's WoW Forever API, works out item levels, writes data/roster.json.
+// Needs env vars BLIZZARD_CLIENT_ID and BLIZZARD_CLIENT_SECRET (GitHub secrets).
+
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+
+const ROOT = new URL("../", import.meta.url);
+const DATA = new URL("data/", ROOT);
+const RAW = new URL("data/raw/", ROOT);
+const CACHE_FILE = new URL("data/item-cache.json", ROOT);
+
+const ID = process.env.BLIZZARD_CLIENT_ID;
+const SECRET = process.env.BLIZZARD_CLIENT_SECRET;
+if (!ID || !SECRET) {
+  console.error("Missing BLIZZARD_CLIENT_ID or BLIZZARD_CLIENT_SECRET.");
+  process.exit(1);
+}
+
+const roster = JSON.parse(await readFile(new URL("roster.json", ROOT), "utf8"));
+const region = (roster.region || "us").toLowerCase();
+const API = `https://${region}.api.blizzard.com`;
+const PROFILE_NS = `profile-forever-${region}`;
+const STATIC_NS = `static-forever-${region}`;
+
+// Slots that count toward average item level (shirt and tabard don't).
+const ILVL_SLOTS = [
+  "HEAD", "NECK", "SHOULDER", "BACK", "CHEST", "WRIST", "HANDS", "WAIST",
+  "LEGS", "FEET", "FINGER_1", "FINGER_2", "TRINKET_1", "TRINKET_2",
+  "MAIN_HAND", "OFF_HAND", "RANGED",
+];
+// Slots we flag when they have no enchant.
+const ENCHANT_SLOTS = ["HEAD", "SHOULDER", "BACK", "CHEST", "WRIST", "HANDS", "LEGS", "FEET", "MAIN_HAND"];
+
+await mkdir(RAW, { recursive: true });
+
+let cache = {};
+try { cache = JSON.parse(await readFile(CACHE_FILE, "utf8")); } catch {}
+
+async function getToken() {
+  const res = await fetch("https://oauth.battle.net/token", {
+    method: "POST",
+    headers: {
+      Authorization: "Basic " + Buffer.from(`${ID}:${SECRET}`).toString("base64"),
+      "Content-Type": "application/x-www-form-urlencoded",
+    },
+    body: "grant_type=client_credentials",
+  });
+  if (!res.ok) throw new Error(`Token request failed: ${res.status} ${await res.text()}`);
+  return (await res.json()).access_token;
+}
+
+const token = await getToken();
+
+async function api(path, namespace) {
+  const sep = path.includes("?") ? "&" : "?";
+  const url = `${API}${path}${sep}namespace=${namespace}&locale=en_US`;
+  const res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
+  if (!res.ok) return { error: res.status, url };
+  return res.json();
+}
+
+function slugify(name) {
+  return encodeURIComponent(name.trim().toLowerCase().replace(/\s+/g, "-"));
+}
+
+async function itemLevel(item) {
+  if (item.level?.value) return item.level.value; // if Blizzard still sends it
+  const id = item.item?.id;
+  if (!id) return null;
+  if (cache[id] !== undefined) return cache[id];
+  const data = await api(`/data/wow/item/${id}`, STATIC_NS);
+  const lvl = data.error ? null : (data.level ?? null);
+  cache[id] = lvl;
+  return lvl;
+}
+
+const results = [];
+for (const entry of roster.characters) {
+  const slug = slugify(entry.name);
+  const profile = await api(`/profile/wow/character/${slug}`, PROFILE_NS);
+  const equip = await api(`/profile/wow/character/${slug}/equipment`, PROFILE_NS);
+  await writeFile(new URL(`${slug}.json`, RAW), JSON.stringify({ profile, equip }, null, 2));
+
+  if (profile.error || equip.error) {
+    console.log(`${entry.name}: not found or not readable (profile ${profile.error ?? 200}, equipment ${equip.error ?? 200})`);
+    results.push({ name: entry.name, group: entry.group ?? "main", error: profile.error || equip.error });
+    continue;
+  }
+
+  const slots = {};
+  for (const it of equip.equipped_items ?? []) {
+    const type = it.slot?.type;
+    slots[type] = {
+      name: it.name,
+      id: it.item?.id,
+      quality: it.quality?.type,
+      ilvl: await itemLevel(it),
+      enchanted: Array.isArray(it.enchantments) && it.enchantments.length > 0,
+      inventoryType: it.inventory_type?.type,
+    };
+  }
+
+  // Average like the game: empty slots count as 0; a two-hander with no
+  // off-hand counts twice.
+  let total = 0;
+  const empty = [];
+  for (const s of ILVL_SLOTS) {
+    if (s === "OFF_HAND" && !slots.OFF_HAND && slots.MAIN_HAND?.inventoryType === "TWOHWEAPON") {
+      total += slots.MAIN_HAND.ilvl ?? 0;
+      continue;
+    }
+    if (!slots[s]) { empty.push(s); continue; }
+    total += slots[s].ilvl ?? 0;
+  }
+  const avgIlvl = Math.round((total / ILVL_SLOTS.length) * 10) / 10;
+
+  let lowest = null;
+  for (const s of ILVL_SLOTS) {
+    const v = slots[s]?.ilvl;
+    if (v != null && (!lowest || v < lowest.ilvl)) lowest = { slot: s, ilvl: v, name: slots[s].name };
+  }
+
+  const missingEnchants = ENCHANT_SLOTS.filter((s) => slots[s] && !slots[s].enchanted);
+
+  results.push({
+    name: entry.name,
+    group: entry.group ?? "main",
+    level: profile.level,
+    class: profile.character_class?.name,
+    spec: profile.active_spec?.name ?? null,
+    guild: profile.guild?.name ?? null,
+    lastLogin: profile.last_login_timestamp ?? null,
+    avgIlvl,
+    lowest,
+    emptySlots: empty,
+    missingEnchants,
+    slots,
+  });
+  console.log(`${entry.name}: level ${profile.level} ${profile.character_class?.name ?? ""}, avg ilvl ${avgIlvl}, missing enchants: ${missingEnchants.join(", ") || "none"}`);
+}
+
+const main = results.filter((r) => !r.error && r.group === "main");
+const raidAvg = main.length ? Math.round((main.reduce((a, r) => a + r.avgIlvl, 0) / main.length) * 10) / 10 : null;
+
+await writeFile(new URL("roster.json", DATA), JSON.stringify({ updated: new Date().toISOString(), region, raidAvg, characters: results }, null, 2));
+await writeFile(CACHE_FILE, JSON.stringify(cache, null, 2));
+console.log(`Raid average (main roster): ${raidAvg}`);
