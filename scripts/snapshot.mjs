@@ -15,8 +15,11 @@ try {
   }));
 } catch {}
 
+let overrides = {};
+try { overrides = JSON.parse(await readFile(new URL("item-overrides.json", root), "utf8")); } catch {}
+
 const safe = (v) => JSON.stringify(v).replace(/</g, "\\u003c");
-const inject = `<script>window.CYS_DATA=${safe(data)};window.CYS_GUILD=${safe(guild)};</script>\n<script>\n/* CysAudit dashboard.`;
+const inject = `<script>window.CYS_DATA=${safe(data)};window.CYS_GUILD=${safe(guild)};window.CYS_OVERRIDES=${safe(overrides)};</script>\n<script>\n/* CysAudit dashboard.`;
 const out = html.replace("<script>\n/* CysAudit dashboard.", inject);
 if (out === html) throw new Error("Couldn't find the script marker in index.html");
 
