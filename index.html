@@ -218,6 +218,7 @@ function sortVal(c,k){
     case "unk":return (c.unknownIlvlSlots||[]).length;
     case "empty":return (c.emptySlots||[]).length;
     case "login":return c.lastLogin||0;
+    case "spot":{const d=draft().characters.find(x=>x.name===c.name);const v=d?spotOf(d):"none";const i=SPOTS.findIndex(([k])=>k===v);return i<0?99:i;}
   }
 }
 function sorted(list){
@@ -226,7 +227,7 @@ function sorted(list){
 }
 
 function mainTable(all){
-  const cols=[["name","Character"],["cls","Class"],["lvl","Lvl"],["avg","Avg ilvl"],["low","Lowest slot"],["ench","Missing enchants"],["unk","Unknown ilvl"],["empty","Empty"],["login","Last login"]];
+  const cols=[["name","Character"],["cls","Class"],["lvl","Lvl"],["avg","Avg ilvl"],["low","Lowest slot"],["ench","Missing enchants"],["unk","Unknown ilvl"],["empty","Empty"],["spot","Spot"],["login","Last login"]];
   const head=cols.map(([k,l])=>`<th class="sort${["lvl","avg"].includes(k)?" num":""}" data-k="${k}">${l}${S.sortKey===k?` <span class="ar">${S.sortDir<0?"▼":"▲"}</span>`:""}</th>`).join("");
   let body="";
   const groups=[...ROLES.map(([r,l])=>[l,all.filter(c=>c.group==="main"&&c.role===r)]),["Bench / reserves",all.filter(c=>c.group!=="main")]];
@@ -248,7 +249,7 @@ function row(c,span){
     <td>${cls(c.class)}</td>
     <td class="num ${c.level>=60?"":"y"}">${c.level??"—"}</td>
     <td class="num il ${tier(c.avgIlvl)}">${c.avgIlvl??"—"}${unk.length?'<span class="u" title="Some items unknown">*</span>':""}</td>
-    <td>${low}</td><td class="pc">${pills(en,"bad")}</td><td class="pc">${pills(unk,"unk")}</td><td class="pc">${pills(emp,"warn")}</td>
+    <td>${low}</td><td class="pc">${pills(en,"bad")}</td><td class="pc">${pills(unk,"unk")}</td><td class="pc">${pills(emp,"warn")}</td><td>${spotSelect(c.name,spotOf(draft().characters.find(d=>d.name===c.name)),false)}</td>
     <td class="${c.lastLogin&&Date.now()-c.lastLogin>7*864e5?"y":""}">${ago(c.lastLogin)}</td></tr>`;
   if(open) h+=`<tr class="detail"><td colspan="${span}">${detail(c)}</td></tr>`;
   return h;
@@ -270,9 +271,7 @@ function detail(c){
       ${en.has(s)?' <span class="pill bad">no enchant</span>':""}${it.ilvl==null?` <span class="pill unk">id ${it.id}</span>`:""}</div></div>`;
   }).join("");
   return `<div class="slots">${cells}</div>
-    <div class="bar" style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:10px">
-      <label class="ok" style="font-size:12px">Move to ${spotSelect(c.name,spotOf(draft().characters.find(d=>d.name===c.name)),false)}</label>
-      <span class="note" style="margin:0"><a href="${ARMORY(c.name)}" target="_blank" rel="noopener">Blizzard armory</a> · ${esc(c.guild||"")}</span></div>`;
+    <div class="note"><a href="${ARMORY(c.name)}" target="_blank" rel="noopener">Blizzard armory</a> · ${esc(c.guild||"")}</div>`;
 }
 
 function heatmap(all){
@@ -375,11 +374,10 @@ function picker(){
   const info=new Map(); for(const m of S.guild||[]) info.set(m.name,{cls:m.cls,level:m.level});
   for(const c of S.data.characters||[]) info.set(c.name,{cls:c.class,level:c.level});
   const n=rosterChanges();
-  const team=dr.characters.map(c=>{const i=info.get(c.name)||{};const ch=live.get(c.name)!==spotOf(c);
+  const team=dr.characters.filter(c=>!live.has(c.name)).map(c=>{const i=info.get(c.name)||{};const ch=live.get(c.name)!==spotOf(c);
     return `<tr><td><span style="color:${CLASS_COLOR[i.cls]||"var(--text)"}">${esc(c.name)}</span>${ch?` <span class="pill warn">${live.has(c.name)?"moved":"new"}</span>`:""}</td>
       <td>${i.cls?cls(i.cls):'<span class="ok">—</span>'}</td><td class="num">${i.level??"—"}</td><td>${spotSelect(c.name,spotOf(c),false)}</td></tr>`}).join("");
-  const removed=[...live.keys()].filter(k=>!tracked.has(k));
-  const remRows=removed.map(k=>`<tr><td><span class="ok" style="text-decoration:line-through">${esc(k)}</span> <span class="pill bad">removed</span></td><td></td><td></td><td>${spotSelect(k,"none",true)}</td></tr>`).join("");
+
   let guildPart='<div class="note">Guild roster isn\'t available in this copy of the page.</div>';
   if(S.guild){
     const f=S.pkFilter.toLowerCase(), minL=+S.pkLevel;
@@ -394,8 +392,8 @@ function picker(){
   }
   const counts=`${dr.characters.filter(c=>c.group==="main").length} main · ${dr.characters.filter(c=>c.group!=="main").length} bench${n?` · ${n} unsaved`:""}`;
   return `<details class="picker" id="raid-roster"${store.get("pkOpen",true)?" open":""}><summary>Raid roster <span class="ok" style="text-transform:none;letter-spacing:0;font-weight:400">— ${counts}</span></summary><div class="pk">
-    <div class="note">Move raiders between roles and the bench with the Spot dropdown, or open a raider in the table above and use <b>Move to</b>. Changes stay in this browser until you copy the new <code>roster.json</code> into the repo.</div>
-    <div class="list"><table><thead><tr><th>Character</th><th>Class</th><th class="num">Lvl</th><th>Spot</th></tr></thead><tbody>${team}${remRows}</tbody></table></div>
+    <div class="note">Move raiders with the <b>Spot</b> column in the Raiders table, and add new ones from the guild roster below. Changes stay in this browser until you copy the new <code>roster.json</code> into the repo.</div>
+    ${team?`<h2 style="margin-top:10px">Added, waiting for the next fetch</h2><div class="list"><table><thead><tr><th>Character</th><th>Class</th><th class="num">Lvl</th><th>Spot</th></tr></thead><tbody>${team}</tbody></table></div>`:""}
     <div class="bar" style="margin-top:10px"><button id="pkCopy">Copy roster.json</button>
       <a href="${REPO}/edit/main/roster.json" target="_blank" rel="noopener">Open roster.json on GitHub to paste it</a>
       <button id="pkReset">Undo my changes</button></div>
