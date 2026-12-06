@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 47,
-    "experience": 82637,
+    "experience": 118262,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796565910000,
+    "last_login_timestamp": 1796575510000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/specializations?namespace=profile-forever-us"
     },
@@ -258,9 +258,20 @@
             "display_string": "Requires Level 43"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/134110?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Hidden Helm",
+            "id": 134110
+          },
+          "display_string": "Transmogrified to:\nHidden Helm",
+          "item_modified_appearance_id": 77344
+        },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -481,8 +492,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -668,8 +679,8 @@
           }
         },
         "durability": {
-          "value": 109,
-          "display_string": "Durability 109 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
@@ -775,8 +786,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -881,8 +892,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 65"
+          "value": 64,
+          "display_string": "Durability 64 / 65"
         }
       },
       {
@@ -1013,8 +1024,8 @@
           }
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1129,8 +1140,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1253,8 +1264,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1762,6 +1773,15 @@
           },
           "id": 274654
         },
+        "enchantments": [
+          {
+            "display_string": "Windfury 2",
+            "enchantment_id": 284,
+            "enchantment_slot": {
+              "id": 8
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -1889,8 +1909,8 @@
           }
         },
         "durability": {
-          "value": 94,
-          "display_string": "Durability 94 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
