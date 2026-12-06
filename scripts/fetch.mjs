@@ -128,16 +128,19 @@ for (const entry of roster.characters) {
   // Average like the game: empty slots count as 0; a two-hander with no
   // off-hand counts twice.
   let total = 0;
+  let counted = 0;
   const empty = [];
+  const unknown = [];
   for (const s of ILVL_SLOTS) {
     if (s === "OFF_HAND" && !slots.OFF_HAND && slots.MAIN_HAND?.inventoryType === "TWOHWEAPON") {
-      total += slots.MAIN_HAND.ilvl ?? 0;
+      if (slots.MAIN_HAND.ilvl != null) { total += slots.MAIN_HAND.ilvl; counted++; }
       continue;
     }
-    if (!slots[s]) { empty.push(s); continue; }
-    total += slots[s].ilvl ?? 0;
+    if (!slots[s]) { empty.push(s); counted++; continue; } // empty slot counts as 0
+    if (slots[s].ilvl == null) { unknown.push(s); continue; } // unknown item: left out
+    total += slots[s].ilvl; counted++;
   }
-  const avgIlvl = Math.round((total / ILVL_SLOTS.length) * 10) / 10;
+  const avgIlvl = counted ? Math.round((total / counted) * 10) / 10 : null;
 
   let lowest = null;
   for (const s of ILVL_SLOTS) {
@@ -158,6 +161,7 @@ for (const entry of roster.characters) {
     avgIlvl,
     lowest,
     emptySlots: empty,
+    unknownIlvlSlots: unknown,
     missingEnchants,
     slots,
   });
