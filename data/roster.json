@@ -1,11 +1,188 @@
 {
-  "updated": "2026-12-06T03:33:25.870Z",
+  "updated": "2026-12-06T03:35:41.930Z",
   "region": "us",
-  "raidAvg": 59.6,
+  "raidAvg": 46.2,
   "characters": [
+    {
+      "name": "Grimvalor Oathbreaker",
+      "group": "main",
+      "role": "tank",
+      "level": 60,
+      "class": "Paladin",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796513035000,
+      "avgIlvl": 59.8,
+      "lowest": {
+        "slot": "TRINKET_2",
+        "ilvl": 52,
+        "name": "Sanctified Orb"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "NECK",
+        "BACK",
+        "CHEST",
+        "LEGS",
+        "MAIN_HAND"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "WRIST"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Premier Chevalier Headguard",
+          "id": 272743,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Sentimental Locket",
+          "id": 276740,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Premier Chevalier Shoulders",
+          "id": 272745,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Red Swashbuckler's Shirt",
+          "id": 6796,
+          "quality": "COMMON",
+          "ilvl": 35,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Burnished Pridescales",
+          "id": 280073,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": true,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Lightforge Belt",
+          "id": 16723,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Expeditionary Legplates",
+          "id": 279901,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Lightforge Boots",
+          "id": 16725,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": true,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Vambraces of the Sadist",
+          "id": 13400,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Lightforge Gauntlets",
+          "id": 16724,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": true,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Don Julio's Band",
+          "id": 19325,
+          "quality": "EPIC",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Painweaver Band",
+          "id": 13098,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Blackhand's Breadth",
+          "id": 13965,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Sanctified Orb",
+          "id": 20512,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Cloak of the Tidemistress",
+          "id": 276737,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Hammer of Thundering Hooves",
+          "id": 280018,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": true,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Libram of Fervor",
+          "id": 23203,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "RELIC"
+        },
+        "TABARD": {
+          "name": "Farholde Keep Tabard",
+          "id": 275042,
+          "quality": "COMMON",
+          "ilvl": 20,
+          "enchanted": false,
+          "inventoryType": "TABARD"
+        }
+      }
+    },
     {
       "name": "Cys Valorguard",
       "group": "main",
+      "role": "tank",
       "level": 60,
       "class": "Warrior",
       "spec": null,
@@ -185,6 +362,3078 @@
           "ilvl": 35,
           "enchanted": false,
           "inventoryType": "AMMO"
+        }
+      }
+    },
+    {
+      "name": "Booty Bears",
+      "group": "main",
+      "role": "heal",
+      "level": 60,
+      "class": "Druid",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796515054000,
+      "avgIlvl": 48.9,
+      "lowest": {
+        "slot": "TRINKET_1",
+        "ilvl": 1,
+        "name": "Argent Dawn Commission"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "NECK",
+        "FINGER_1",
+        "TRINKET_2"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "WRIST",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Helm of the New Moon",
+          "id": 22407,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Courier's Clasp",
+          "id": 279833,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Thuzadin Mantle",
+          "id": 22412,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Airy Windseeker's Shirt",
+          "id": 273815,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Forest's Embrace",
+          "id": 22272,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": true,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Wool-Stitched Waistband",
+          "id": 275827,
+          "quality": "UNCOMMON",
+          "ilvl": 56,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Tanglemoss Leggings",
+          "id": 18390,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Verdant Footpads",
+          "id": 13954,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Wildheart Bracers",
+          "id": 16714,
+          "quality": "RARE",
+          "ilvl": 57,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Hands of Power",
+          "id": 13253,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": true,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Purified Ring",
+          "id": 270081,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Desert Ring of the Prophet",
+          "id": 12013,
+          "quality": "UNCOMMON",
+          "ilvl": 49,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Argent Dawn Commission",
+          "id": 12846,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Zarla's Snack Pouch",
+          "id": 276744,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Glowing Thresher Cape",
+          "id": 6901,
+          "quality": "RARE",
+          "ilvl": 29,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Guiding Stave of Wisdom",
+          "id": 11932,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Idol of Shifting Tides",
+          "id": 263411,
+          "quality": "UNCOMMON",
+          "ilvl": 16,
+          "enchanted": false,
+          "inventoryType": "RELIC"
+        },
+        "TABARD": {
+          "name": "Guild Tabard",
+          "id": 5976,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "TABARD"
+        }
+      }
+    },
+    {
+      "name": "Kasaad Soulforged",
+      "group": "main",
+      "role": "heal",
+      "level": 60,
+      "class": "Paladin",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796519564000,
+      "avgIlvl": 60.1,
+      "lowest": {
+        "slot": "SHOULDER",
+        "ilvl": 52,
+        "name": "Earthslag Shoulders"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "NECK",
+        "HANDS"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Grand Crusader's Helm",
+          "id": 18718,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Courier's Clasp",
+          "id": 279833,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Earthslag Shoulders",
+          "id": 11632,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Captain Sander's Shirt",
+          "id": 3342,
+          "quality": "COMMON",
+          "ilvl": 15,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Blessed Plate Chest",
+          "id": 250594,
+          "quality": "UNCOMMON",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Lightforge Belt",
+          "id": 16723,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Lightforge Legplates",
+          "id": 16728,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Lightforge Boots",
+          "id": 16725,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Vambraces of the Sadist",
+          "id": 13400,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Theramore Defender's Gauntlets",
+          "id": 279825,
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Band of Mending",
+          "id": 22334,
+          "quality": "RARE",
+          "ilvl": 62,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Jereman's Bauble",
+          "id": 275738,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Rune of the Dawn",
+          "id": 19812,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Sanctified Orb",
+          "id": 20512,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Pale Moon Cloak",
+          "id": 18734,
+          "quality": "RARE",
+          "ilvl": 62,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Demonshear",
+          "id": 13348,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Libram of Divinity",
+          "id": 23201,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "RELIC"
+        }
+      }
+    },
+    {
+      "name": "Shamalynne Rainwielder",
+      "group": "main",
+      "role": "heal",
+      "level": 40,
+      "class": "Shaman",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796444727000,
+      "avgIlvl": 29.3,
+      "lowest": {
+        "slot": "RANGED",
+        "ilvl": 10,
+        "name": "Totem of Charged Flames"
+      },
+      "emptySlots": [
+        "TRINKET_1"
+      ],
+      "unknownIlvlSlots": [
+        "BACK",
+        "WRIST",
+        "HANDS",
+        "WAIST",
+        "LEGS",
+        "FEET"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Sage's Circlet of Intellect",
+          "id": 10288,
+          "quality": "UNCOMMON",
+          "ilvl": 31,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Explorers' League Commendation",
+          "id": 7746,
+          "quality": "RARE",
+          "ilvl": 41,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Inquisitor's Shawl",
+          "id": 19507,
+          "quality": "RARE",
+          "ilvl": 41,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Primitive Mantle",
+          "id": 154,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Death Speaker Robes",
+          "id": 6682,
+          "quality": "RARE",
+          "ilvl": 31,
+          "enchanted": false,
+          "inventoryType": "ROBE"
+        },
+        "WAIST": {
+          "name": "Violet Sash",
+          "id": 251962,
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Ogre Loincloth",
+          "id": 273289,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Renewing Footpads",
+          "id": 279840,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Graveweave Bindings",
+          "id": 273036,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Town Clerk's Mittens",
+          "id": 270029,
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Snake Hoop",
+          "id": 6750,
+          "quality": "UNCOMMON",
+          "ilvl": 31,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Sacristan Band",
+          "id": 274915,
+          "quality": "UNCOMMON",
+          "ilvl": 38,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_2": {
+          "name": "Satchel of Potions",
+          "id": 280766,
+          "quality": "UNCOMMON",
+          "ilvl": 33,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Vine Pruner's Cloak",
+          "id": 279835,
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Healer's Staff",
+          "id": 271767,
+          "quality": "RARE",
+          "ilvl": 33,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Totem of Charged Flames",
+          "id": 263412,
+          "quality": "UNCOMMON",
+          "ilvl": 10,
+          "enchanted": false,
+          "inventoryType": "RELIC"
+        }
+      }
+    },
+    {
+      "name": "Yockmier Skyharth",
+      "group": "main",
+      "role": "melee",
+      "level": 49,
+      "class": "Druid",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796486489000,
+      "avgIlvl": 41.3,
+      "lowest": {
+        "slot": "RANGED",
+        "ilvl": 16,
+        "name": "Idol of Shifting Tides"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "WAIST",
+        "LEGS",
+        "MAIN_HAND"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "WRIST",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Sprightring Helm",
+          "id": 17776,
+          "quality": "UNCOMMON",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Lifeblood Amulet",
+          "id": 9641,
+          "quality": "RARE",
+          "ilvl": 48,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Phytoskin Spaulders",
+          "id": 17749,
+          "quality": "RARE",
+          "ilvl": 51,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Thendal Survivalist's Shirt",
+          "id": 271668,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Pratt's Handcrafted Tunic",
+          "id": 19041,
+          "quality": "UNCOMMON",
+          "ilvl": 48,
+          "enchanted": true,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Twilight Initiate's Belt",
+          "id": 279854,
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Brinebelly Leggings",
+          "id": 274602,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Excelsior Boots",
+          "id": 4109,
+          "quality": "UNCOMMON",
+          "ilvl": 41,
+          "enchanted": true,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Branded Leather Bracers",
+          "id": 19508,
+          "quality": "RARE",
+          "ilvl": 41,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Tiger Hunter Gloves",
+          "id": 4107,
+          "quality": "UNCOMMON",
+          "ilvl": 37,
+          "enchanted": true,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Blood Ritual Ring",
+          "id": 274642,
+          "quality": "RARE",
+          "ilvl": 48,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Knucklebound Thimble",
+          "id": 276899,
+          "quality": "RARE",
+          "ilvl": 38,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Seed of Renewal",
+          "id": 219326,
+          "quality": "RARE",
+          "ilvl": 50,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Carrot on a Stick",
+          "id": 11122,
+          "quality": "UNCOMMON",
+          "ilvl": 50,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Glowing Lizardscale Cloak",
+          "id": 6449,
+          "quality": "RARE",
+          "ilvl": 22,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Bigger Rock on Bigger Stick",
+          "id": 279480,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Idol of Shifting Tides",
+          "id": 263411,
+          "quality": "UNCOMMON",
+          "ilvl": 16,
+          "enchanted": false,
+          "inventoryType": "RELIC"
+        }
+      }
+    },
+    {
+      "name": "Ranger Hebrew",
+      "group": "main",
+      "role": "melee",
+      "level": 60,
+      "class": "Hunter",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1795988337000,
+      "avgIlvl": 59.6,
+      "lowest": {
+        "slot": "FINGER_2",
+        "ilvl": 47,
+        "name": "Masons Fraternity Ring"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Backwood Helm",
+          "id": 18421,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Star of Mystaria",
+          "id": 12103,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Bone Golem Shoulders",
+          "id": 18686,
+          "quality": "RARE",
+          "ilvl": 62,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Rugged Trapper's Shirt",
+          "id": 148,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Vest of the Den Watcher",
+          "id": 21320,
+          "quality": "UNCOMMON",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Sash of the Grand Hunt",
+          "id": 22207,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Devilsaur Leggings",
+          "id": 15062,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Beaststalker's Boots",
+          "id": 16675,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Bracers of the Eclipse",
+          "id": 18375,
+          "quality": "RARE",
+          "ilvl": 62,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Devilsaur Gauntlets",
+          "id": 15063,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Magma Forged Band",
+          "id": 22255,
+          "quality": "RARE",
+          "ilvl": 57,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Masons Fraternity Ring",
+          "id": 9533,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Highborne Research Tablet",
+          "id": 260205,
+          "quality": "UNCOMMON",
+          "ilvl": 55,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Smokey's Lighter",
+          "id": 13171,
+          "quality": "UNCOMMON",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Cape of the Black Baron",
+          "id": 13340,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Bone Slicing Hatchet",
+          "id": 18737,
+          "quality": "RARE",
+          "ilvl": 62,
+          "enchanted": false,
+          "inventoryType": "WEAPON"
+        },
+        "OFF_HAND": {
+          "name": "Keris of Zul'Serak",
+          "id": 12582,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "WEAPON"
+        },
+        "RANGED": {
+          "name": "Bloodseeker",
+          "id": 19107,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "RANGEDRIGHT"
+        },
+        "AMMO": {
+          "name": "Razor Arrow",
+          "id": 3030,
+          "quality": "COMMON",
+          "ilvl": 30,
+          "enchanted": false,
+          "inventoryType": "AMMO"
+        }
+      }
+    },
+    {
+      "name": "Castl Es",
+      "group": "main",
+      "role": "melee",
+      "level": 60,
+      "class": "Rogue",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796519787000,
+      "avgIlvl": 60.2,
+      "lowest": {
+        "slot": "BACK",
+        "ilvl": 52,
+        "name": "Duskbat Drape"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Mask of the Unforgiven",
+          "id": 13404,
+          "quality": "RARE",
+          "ilvl": 57,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Mark of Fordring",
+          "id": 15411,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Truestrike Shoulders",
+          "id": 12927,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Premo's Poise-Demanding Uniform",
+          "id": 221316,
+          "quality": "COMMON",
+          "ilvl": 55,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Cadaverous Armor",
+          "id": 14637,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Assassin's Waistguard",
+          "id": 272395,
+          "quality": "EPIC",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Devilsaur Leggings",
+          "id": 15062,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Shadowcraft Boots",
+          "id": 16711,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Darkmantle Bracers",
+          "id": 226830,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Devilsaur Gauntlets",
+          "id": 15063,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": true,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Painweaver Band",
+          "id": 13098,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Cutthroat's Signet",
+          "id": 272408,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Highborne Research Tablet",
+          "id": 260205,
+          "quality": "UNCOMMON",
+          "ilvl": 55,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Blackhand's Breadth",
+          "id": 13965,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Duskbat Drape",
+          "id": 19982,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Bonechill Hammer",
+          "id": 14487,
+          "quality": "RARE",
+          "ilvl": 62,
+          "enchanted": false,
+          "inventoryType": "WEAPON"
+        },
+        "OFF_HAND": {
+          "name": "The Cruel Hand of Timmy",
+          "id": 13401,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "WEAPON"
+        },
+        "RANGED": {
+          "name": "Riphook",
+          "id": 12653,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "RANGED"
+        },
+        "TABARD": {
+          "name": "Guild Tabard",
+          "id": 5976,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "TABARD"
+        },
+        "AMMO": {
+          "name": "Solid Shot",
+          "id": 3033,
+          "quality": "COMMON",
+          "ilvl": 30,
+          "enchanted": false,
+          "inventoryType": "AMMO"
+        }
+      }
+    },
+    {
+      "name": "Stabby Dabbydoo",
+      "group": "main",
+      "role": "melee",
+      "level": 60,
+      "class": "Rogue",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796520532000,
+      "avgIlvl": 52.9,
+      "lowest": {
+        "slot": "TRINKET_1",
+        "ilvl": 33,
+        "name": "Satchel of Potions"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "RANGED"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "WRIST"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Nightshade Helmet of the Bandit",
+          "id": 10226,
+          "quality": "UNCOMMON",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Emberfury Talisman",
+          "id": 12929,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Wyrmhide Spaulders",
+          "id": 12082,
+          "quality": "UNCOMMON",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Grove Scoundrel's Shirt",
+          "id": 271675,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Nightbrace Tunic",
+          "id": 12603,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": true,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Scorpashi Sash",
+          "id": 14652,
+          "quality": "UNCOMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Blademaster Leggings",
+          "id": 12963,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Albino Crocscale Boots",
+          "id": 17728,
+          "quality": "RARE",
+          "ilvl": 53,
+          "enchanted": true,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Wristguards of Renown",
+          "id": 22204,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Nightfall Gloves",
+          "id": 12114,
+          "quality": "UNCOMMON",
+          "ilvl": 56,
+          "enchanted": true,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Carnelian Loop of the Tiger",
+          "id": 11972,
+          "quality": "UNCOMMON",
+          "ilvl": 40,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Masons Fraternity Ring",
+          "id": 9533,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Satchel of Potions",
+          "id": 280766,
+          "quality": "UNCOMMON",
+          "ilvl": 33,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Carrot on a Stick",
+          "id": 11122,
+          "quality": "UNCOMMON",
+          "ilvl": 50,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Staghide Drape",
+          "id": 274035,
+          "quality": "UNCOMMON",
+          "ilvl": 57,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Barman Shanker",
+          "id": 12791,
+          "quality": "RARE",
+          "ilvl": 55,
+          "enchanted": true,
+          "inventoryType": "WEAPONMAINHAND"
+        },
+        "OFF_HAND": {
+          "name": "Widowmaker",
+          "id": 4091,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": true,
+          "inventoryType": "WEAPON"
+        },
+        "RANGED": {
+          "name": "Goblin Switchblade",
+          "id": 287071,
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "THROWN"
+        }
+      }
+    },
+    {
+      "name": "Lynnaerian Terrastorm",
+      "group": "main",
+      "role": "melee",
+      "level": 34,
+      "class": "Shaman",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1795367258000,
+      "avgIlvl": 27.9,
+      "lowest": {
+        "slot": "RANGED",
+        "ilvl": 10,
+        "name": "Totem of Charged Flames"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Blindwatcher's Sight",
+          "id": 273645,
+          "quality": "RARE",
+          "ilvl": 26,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Sorcerer Collar",
+          "id": 273457,
+          "quality": "RARE",
+          "ilvl": 22,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Dervish Spaulders of the Gorilla",
+          "id": 7415,
+          "quality": "UNCOMMON",
+          "ilvl": 29,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Fine Cloth Shirt",
+          "id": 859,
+          "quality": "COMMON",
+          "ilvl": 17,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Blackrock Harness",
+          "id": 273805,
+          "quality": "RARE",
+          "ilvl": 26,
+          "enchanted": false,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Belt of Arugal",
+          "id": 6392,
+          "quality": "RARE",
+          "ilvl": 28,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Supple Bellyskin Leggings",
+          "id": 273022,
+          "quality": "RARE",
+          "ilvl": 31,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Disjointed Shoes",
+          "id": 277226,
+          "quality": "UNCOMMON",
+          "ilvl": 28,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Graveweave Bindings",
+          "id": 273036,
+          "quality": "RARE",
+          "ilvl": 31,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Gloves of the Fang",
+          "id": 10413,
+          "quality": "RARE",
+          "ilvl": 19,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Seal of Wrynn",
+          "id": 2933,
+          "quality": "RARE",
+          "ilvl": 31,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Curl of Life",
+          "id": 271670,
+          "quality": "UNCOMMON",
+          "ilvl": 33,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Lookie's Spyglass",
+          "id": 273298,
+          "quality": "RARE",
+          "ilvl": 23,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Satchel of Potions",
+          "id": 280766,
+          "quality": "UNCOMMON",
+          "ilvl": 33,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Explorer's League Dustcover",
+          "id": 271716,
+          "quality": "RARE",
+          "ilvl": 33,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Defender of Dalaran",
+          "id": 279841,
+          "quality": "RARE",
+          "ilvl": 36,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Totem of Charged Flames",
+          "id": 263412,
+          "quality": "UNCOMMON",
+          "ilvl": 10,
+          "enchanted": false,
+          "inventoryType": "RELIC"
+        }
+      }
+    },
+    {
+      "name": "Stray Cats",
+      "group": "main",
+      "role": "melee",
+      "level": 60,
+      "class": "Warrior",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796524410000,
+      "avgIlvl": 54.3,
+      "lowest": {
+        "slot": "TRINKET_2",
+        "ilvl": 1,
+        "name": "Argent Dawn Commission"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "BACK",
+        "WRIST"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Fury Visor",
+          "id": 20521,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Mark of Fordring",
+          "id": 15411,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Razorsteel Shoulders",
+          "id": 20517,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Recruit's Shirt",
+          "id": 38,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Gothic Plate Armor of the Tiger",
+          "id": 10086,
+          "quality": "UNCOMMON",
+          "ilvl": 49,
+          "enchanted": false,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Belt of Valor",
+          "id": 16736,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Devilsaur Leggings",
+          "id": 15062,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Shieldplate Sabatons",
+          "id": 12021,
+          "quality": "RARE",
+          "ilvl": 54,
+          "enchanted": true,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Gargantuan Wristguards",
+          "id": 280010,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Devilsaur Gauntlets",
+          "id": 15063,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Don Julio's Band",
+          "id": 19325,
+          "quality": "EPIC",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Magni's Will",
+          "id": 12548,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Blackhand's Breadth",
+          "id": 13965,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Argent Dawn Commission",
+          "id": 12846,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Cloak of the Tidemistress",
+          "id": 276737,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Dal'Rend's Sacred Charge",
+          "id": 12940,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "WEAPONMAINHAND"
+        },
+        "OFF_HAND": {
+          "name": "Dal'Rend's Tribal Guardian",
+          "id": 12939,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "WEAPONOFFHAND"
+        },
+        "RANGED": {
+          "name": "Blackcrow",
+          "id": 12651,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "RANGEDRIGHT"
+        },
+        "AMMO": {
+          "name": "Doomshot",
+          "id": 12654,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "AMMO"
+        }
+      }
+    },
+    {
+      "name": "Sunflower Radius",
+      "group": "main",
+      "role": "ranged",
+      "level": 57,
+      "class": "Druid",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796490474000,
+      "avgIlvl": 46.5,
+      "lowest": {
+        "slot": "RANGED",
+        "ilvl": 16,
+        "name": "Idol of Shifting Tides"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "WRIST",
+        "FINGER_2",
+        "TRINKET_1"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "WRIST",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Red Mageweave Headband",
+          "id": 10033,
+          "quality": "UNCOMMON",
+          "ilvl": 48,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Talvash's Enhancing Necklace",
+          "id": 7673,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Rotgrip Mantle",
+          "id": 17732,
+          "quality": "RARE",
+          "ilvl": 53,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Red Linen Shirt",
+          "id": 2575,
+          "quality": "COMMON",
+          "ilvl": 10,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Robe of the Magi",
+          "id": 1716,
+          "quality": "RARE",
+          "ilvl": 40,
+          "enchanted": true,
+          "inventoryType": "ROBE"
+        },
+        "WAIST": {
+          "name": "Satyrmane Sash",
+          "id": 17755,
+          "quality": "RARE",
+          "ilvl": 50,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Brusslehide Leggings",
+          "id": 17751,
+          "quality": "RARE",
+          "ilvl": 51,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Wildheart Boots",
+          "id": 16715,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": true,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Mutinous Cuffs",
+          "id": 279883,
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Dreamweave Gloves",
+          "id": 10019,
+          "quality": "RARE",
+          "ilvl": 45,
+          "enchanted": true,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Woodseed Hoop",
+          "id": 17768,
+          "quality": "UNCOMMON",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Band of Crimson Light",
+          "id": 274295,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Theka's Last Breath",
+          "id": 274641,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Carrot on a Stick",
+          "id": 11122,
+          "quality": "UNCOMMON",
+          "ilvl": 50,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Brilliant Cloak",
+          "id": 277206,
+          "quality": "UNCOMMON",
+          "ilvl": 41,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Moonshadow Stave",
+          "id": 22458,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Idol of Shifting Tides",
+          "id": 263411,
+          "quality": "UNCOMMON",
+          "ilvl": 16,
+          "enchanted": false,
+          "inventoryType": "RELIC"
+        }
+      }
+    },
+    {
+      "name": "Jarvik Ironfang",
+      "group": "main",
+      "role": "ranged",
+      "level": 58,
+      "class": "Hunter",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796508569000,
+      "avgIlvl": 52.1,
+      "lowest": {
+        "slot": "NECK",
+        "ilvl": 33,
+        "name": "Tundra Necklace of the Bandit"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "MAIN_HAND"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Helm of Exile",
+          "id": 11124,
+          "quality": "RARE",
+          "ilvl": 55,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Tundra Necklace of the Bandit",
+          "id": 12039,
+          "quality": "UNCOMMON",
+          "ilvl": 33,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Atal'ai Spaulders of Agility",
+          "id": 10783,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Fine Cloth Shirt",
+          "id": 859,
+          "quality": "COMMON",
+          "ilvl": 17,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Royal Decorated Armor",
+          "id": 11820,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Seared Mail Girdle",
+          "id": 19125,
+          "quality": "UNCOMMON",
+          "ilvl": 49,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Tough Scorpid Leggings",
+          "id": 8206,
+          "quality": "UNCOMMON",
+          "ilvl": 49,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Fleetfoot Greaves",
+          "id": 11627,
+          "quality": "RARE",
+          "ilvl": 53,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Crypt Demon Bracers",
+          "id": 12112,
+          "quality": "UNCOMMON",
+          "ilvl": 56,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Grotslab Gloves",
+          "id": 11918,
+          "quality": "UNCOMMON",
+          "ilvl": 55,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Masons Fraternity Ring",
+          "id": 9533,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Highfeather Bangle",
+          "id": 275831,
+          "quality": "UNCOMMON",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Devilsaur Tooth",
+          "id": 19992,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Devilsaur Eye",
+          "id": 19991,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "The Emperor's New Cape",
+          "id": 11930,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Bloodied Gutslicer",
+          "id": 275001,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Thorium Rifle",
+          "id": 15995,
+          "quality": "UNCOMMON",
+          "ilvl": 52,
+          "enchanted": true,
+          "inventoryType": "RANGEDRIGHT"
+        },
+        "AMMO": {
+          "name": "Mithril Gyro-Shot",
+          "id": 10513,
+          "quality": "UNCOMMON",
+          "ilvl": 49,
+          "enchanted": false,
+          "inventoryType": "AMMO"
+        }
+      }
+    },
+    {
+      "name": "Lassarinore Redleaf",
+      "group": "main",
+      "role": "ranged",
+      "level": 28,
+      "class": "Hunter",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796525451000,
+      "avgIlvl": 17.7,
+      "lowest": {
+        "slot": "OFF_HAND",
+        "ilvl": 20,
+        "name": "Hook Dagger of Power"
+      },
+      "emptySlots": [
+        "HEAD",
+        "NECK",
+        "FINGER_2",
+        "TRINKET_1",
+        "TRINKET_2"
+      ],
+      "unknownIlvlSlots": [],
+      "missingEnchants": [
+        "SHOULDER",
+        "BACK",
+        "WRIST",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "SHOULDER": {
+          "name": "Rose Mantle",
+          "id": 5274,
+          "quality": "UNCOMMON",
+          "ilvl": 27,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Captain Sander's Shirt",
+          "id": 3342,
+          "quality": "COMMON",
+          "ilvl": 15,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Superior Tunic of the Wolf",
+          "id": 9809,
+          "quality": "UNCOMMON",
+          "ilvl": 28,
+          "enchanted": true,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Forest Leather Belt",
+          "id": 6382,
+          "quality": "UNCOMMON",
+          "ilvl": 23,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Bandit Pants of the Whale",
+          "id": 9781,
+          "quality": "UNCOMMON",
+          "ilvl": 22,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Superior Boots of the Channeler",
+          "id": 9802,
+          "quality": "UNCOMMON",
+          "ilvl": 26,
+          "enchanted": true,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Forest Leather Bracers",
+          "id": 3202,
+          "quality": "UNCOMMON",
+          "ilvl": 24,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Dervish Gloves of the Beast",
+          "id": 6605,
+          "quality": "UNCOMMON",
+          "ilvl": 28,
+          "enchanted": true,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Minor Channeling Ring",
+          "id": 1449,
+          "quality": "UNCOMMON",
+          "ilvl": 24,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "BACK": {
+          "name": "Cloak of Night",
+          "id": 4447,
+          "quality": "UNCOMMON",
+          "ilvl": 26,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Longsword",
+          "id": 923,
+          "quality": "COMMON",
+          "ilvl": 26,
+          "enchanted": false,
+          "inventoryType": "WEAPONMAINHAND"
+        },
+        "OFF_HAND": {
+          "name": "Hook Dagger of Power",
+          "id": 3184,
+          "quality": "UNCOMMON",
+          "ilvl": 20,
+          "enchanted": false,
+          "inventoryType": "WEAPON"
+        },
+        "RANGED": {
+          "name": "Precision Bow",
+          "id": 8183,
+          "quality": "UNCOMMON",
+          "ilvl": 27,
+          "enchanted": false,
+          "inventoryType": "RANGED"
+        },
+        "AMMO": {
+          "name": "Sharp Arrow",
+          "id": 2515,
+          "quality": "COMMON",
+          "ilvl": 15,
+          "enchanted": false,
+          "inventoryType": "AMMO"
+        }
+      }
+    },
+    {
+      "name": "Sinpree Starstrike",
+      "group": "main",
+      "role": "ranged",
+      "level": 49,
+      "class": "Hunter",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796519579000,
+      "avgIlvl": 41.8,
+      "lowest": {
+        "slot": "TRINKET_1",
+        "ilvl": 33,
+        "name": "Satchel of Potions"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "HEAD",
+        "SHOULDER",
+        "WAIST",
+        "RANGED"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Undying Headdress",
+          "id": 274644,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Amberglow Talisman",
+          "id": 10824,
+          "quality": "RARE",
+          "ilvl": 44,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Rune-Etched Epaulets",
+          "id": 279879,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Rugged Trapper's Shirt",
+          "id": 148,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Dawnrider's Chestpiece",
+          "id": 9663,
+          "quality": "UNCOMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Twilight Initiate's Belt",
+          "id": 279854,
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Triprunner Dungarees",
+          "id": 9624,
+          "quality": "RARE",
+          "ilvl": 37,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Pratt's Handcrafted Boots",
+          "id": 9630,
+          "quality": "UNCOMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Huntsman's Bands of the Bandit",
+          "id": 9886,
+          "quality": "UNCOMMON",
+          "ilvl": 39,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Tiger Hunter Gloves",
+          "id": 4107,
+          "quality": "UNCOMMON",
+          "ilvl": 37,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Masons Fraternity Ring",
+          "id": 9533,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Ring of Ruin",
+          "id": 270053,
+          "quality": "UNCOMMON",
+          "ilvl": 35,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Satchel of Potions",
+          "id": 280766,
+          "quality": "UNCOMMON",
+          "ilvl": 33,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Carrot on a Stick",
+          "id": 11122,
+          "quality": "UNCOMMON",
+          "ilvl": 50,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Darktide Cape",
+          "id": 4114,
+          "quality": "UNCOMMON",
+          "ilvl": 42,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Vanquisher's Sword",
+          "id": 10823,
+          "quality": "RARE",
+          "ilvl": 44,
+          "enchanted": false,
+          "inventoryType": "WEAPON"
+        },
+        "OFF_HAND": {
+          "name": "Ceremonial Elven Blade",
+          "id": 11856,
+          "quality": "UNCOMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "WEAPON"
+        },
+        "RANGED": {
+          "name": "Spellsever Crossbow",
+          "id": 274293,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "RANGEDRIGHT"
+        },
+        "TABARD": {
+          "name": "Farholde Keep Tabard",
+          "id": 275042,
+          "quality": "COMMON",
+          "ilvl": 20,
+          "enchanted": false,
+          "inventoryType": "TABARD"
+        },
+        "AMMO": {
+          "name": "Jagged Arrow",
+          "id": 11285,
+          "quality": "COMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "AMMO"
+        }
+      }
+    },
+    {
+      "name": "Chillz Forever",
+      "group": "main",
+      "role": "ranged",
+      "level": 60,
+      "class": "Mage",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796508916000,
+      "avgIlvl": 62.1,
+      "lowest": {
+        "slot": "MAIN_HAND",
+        "ilvl": 52,
+        "name": "Glacial Spike"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Crimson Felt Hat",
+          "id": 18727,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Beads of Ogre Mojo",
+          "id": 22149,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Sorcerer's Mantle",
+          "id": 226936,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Apprentice's Shirt",
+          "id": 6096,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Magister's Robes",
+          "id": 16688,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "ROBE"
+        },
+        "WAIST": {
+          "name": "Sorcerer's Belt",
+          "id": 226934,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Sorcerer's Leggings",
+          "id": 226933,
+          "quality": "RARE",
+          "ilvl": 66,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Sorcerer's Sandals",
+          "id": 226931,
+          "quality": "EPIC",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Sorcerer's Bindings",
+          "id": 226929,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Sorcerer's Gauntlets",
+          "id": 226930,
+          "quality": "EPIC",
+          "ilvl": 55,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Don Mauricio's Band of Domination",
+          "id": 22433,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Seal of Rivendare",
+          "id": 13345,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Weakness Analyzer",
+          "id": 272438,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Eye of the Beast",
+          "id": 13968,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Frostweaver Cape",
+          "id": 12968,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Glacial Spike",
+          "id": 20035,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "WEAPONMAINHAND"
+        },
+        "OFF_HAND": {
+          "name": "Tome of the Lost",
+          "id": 22253,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "HOLDABLE"
+        },
+        "RANGED": {
+          "name": "Bonecreeper Stylus",
+          "id": 13938,
+          "quality": "RARE",
+          "ilvl": 62,
+          "enchanted": false,
+          "inventoryType": "RANGEDRIGHT"
+        }
+      }
+    },
+    {
+      "name": "Maran Knifesplice",
+      "group": "main",
+      "role": "ranged",
+      "level": 29,
+      "class": "Warlock",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796506029000,
+      "avgIlvl": 18,
+      "lowest": {
+        "slot": "HANDS",
+        "ilvl": 18,
+        "name": "Evergreen Gloves"
+      },
+      "emptySlots": [
+        "HEAD",
+        "NECK",
+        "TRINKET_1",
+        "TRINKET_2"
+      ],
+      "unknownIlvlSlots": [
+        "RANGED"
+      ],
+      "missingEnchants": [
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "SHOULDER": {
+          "name": "Silk Mantle of Gamn",
+          "id": 2913,
+          "quality": "UNCOMMON",
+          "ilvl": 28,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Red Linen Shirt",
+          "id": 2575,
+          "quality": "COMMON",
+          "ilvl": 10,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Robe of Solomon",
+          "id": 3555,
+          "quality": "UNCOMMON",
+          "ilvl": 25,
+          "enchanted": false,
+          "inventoryType": "ROBE"
+        },
+        "WAIST": {
+          "name": "Ivycloth Sash of the Whale",
+          "id": 9799,
+          "quality": "UNCOMMON",
+          "ilvl": 26,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Seer's Pants",
+          "id": 2982,
+          "quality": "UNCOMMON",
+          "ilvl": 20,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Incinerator's Boots",
+          "id": 277218,
+          "quality": "UNCOMMON",
+          "ilvl": 28,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Repurposed Hair Band",
+          "id": 281256,
+          "quality": "UNCOMMON",
+          "ilvl": 20,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Evergreen Gloves",
+          "id": 7738,
+          "quality": "UNCOMMON",
+          "ilvl": 18,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Ring of Iron Will",
+          "id": 1319,
+          "quality": "UNCOMMON",
+          "ilvl": 25,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Minor Channeling Ring",
+          "id": 1449,
+          "quality": "UNCOMMON",
+          "ilvl": 24,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "BACK": {
+          "name": "Resilient Poncho",
+          "id": 3561,
+          "quality": "UNCOMMON",
+          "ilvl": 26,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Staff of Westfall",
+          "id": 2042,
+          "quality": "RARE",
+          "ilvl": 24,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Deepblaze",
+          "id": 279896,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "RANGEDRIGHT"
+        }
+      }
+    },
+    {
+      "name": "Nemesis Dots",
+      "group": "main",
+      "role": "ranged",
+      "level": 42,
+      "class": "Warlock",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796526893000,
+      "avgIlvl": 39.7,
+      "lowest": {
+        "slot": "LEGS",
+        "ilvl": 30,
+        "name": "Silver-thread Pants"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "SHOULDER",
+        "HANDS",
+        "FEET",
+        "FINGER_1",
+        "FINGER_2",
+        "TRINKET_2"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Twilight Mine Light",
+          "id": 275028,
+          "quality": "UNCOMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Explorers' League Commendation",
+          "id": 7746,
+          "quality": "RARE",
+          "ilvl": 41,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Violet Sorcerer's Mantle",
+          "id": 273051,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Acolyte's Shirt",
+          "id": 6097,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Civinad Robes",
+          "id": 9623,
+          "quality": "RARE",
+          "ilvl": 37,
+          "enchanted": true,
+          "inventoryType": "ROBE"
+        },
+        "WAIST": {
+          "name": "Scorching Sash",
+          "id": 4117,
+          "quality": "UNCOMMON",
+          "ilvl": 44,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Silver-thread Pants",
+          "id": 4037,
+          "quality": "UNCOMMON",
+          "ilvl": 30,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Glinteye Slippers",
+          "id": 273024,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Bloodband Bracers",
+          "id": 11469,
+          "quality": "UNCOMMON",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Deep-Dweller's Grips",
+          "id": 286662,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Ring of Power Regulation",
+          "id": 273030,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Dark Horde Band",
+          "id": 273806,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Dog Whistle",
+          "id": 3456,
+          "quality": "RARE",
+          "ilvl": 30,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Heart of the Primeval",
+          "id": 274615,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Twilight Overlord Drape",
+          "id": 275046,
+          "quality": "UNCOMMON",
+          "ilvl": 46,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Hypnotic Blade",
+          "id": 7714,
+          "quality": "RARE",
+          "ilvl": 39,
+          "enchanted": true,
+          "inventoryType": "WEAPONMAINHAND"
+        },
+        "OFF_HAND": {
+          "name": "Salve and Salvation",
+          "id": 276898,
+          "quality": "RARE",
+          "ilvl": 38,
+          "enchanted": false,
+          "inventoryType": "HOLDABLE"
+        },
+        "RANGED": {
+          "name": "Goblin Igniter",
+          "id": 5253,
+          "quality": "UNCOMMON",
+          "ilvl": 40,
+          "enchanted": false,
+          "inventoryType": "RANGEDRIGHT"
+        }
+      }
+    },
+    {
+      "name": "Cazieri Silverwind",
+      "group": "bench",
+      "role": "heal",
+      "level": 28,
+      "class": "Priest",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796359517000,
+      "avgIlvl": 17.2,
+      "lowest": {
+        "slot": "LEGS",
+        "ilvl": 14,
+        "name": "Handstitched Linen Britches"
+      },
+      "emptySlots": [
+        "HEAD",
+        "SHOULDER",
+        "TRINKET_1",
+        "TRINKET_2"
+      ],
+      "unknownIlvlSlots": [],
+      "missingEnchants": [
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "NECK": {
+          "name": "Replica Crescent Necklace",
+          "id": 281290,
+          "quality": "UNCOMMON",
+          "ilvl": 26,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHIRT": {
+          "name": "Neophyte's Shirt",
+          "id": 53,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Scholarly Robes",
+          "id": 2034,
+          "quality": "RARE",
+          "ilvl": 25,
+          "enchanted": false,
+          "inventoryType": "ROBE"
+        },
+        "WAIST": {
+          "name": "Novice Arcanist's Sash",
+          "id": 253885,
+          "quality": "RARE",
+          "ilvl": 15,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Handstitched Linen Britches",
+          "id": 4309,
+          "quality": "UNCOMMON",
+          "ilvl": 14,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Nimbus Boots",
+          "id": 6998,
+          "quality": "UNCOMMON",
+          "ilvl": 25,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Timberland Armguards",
+          "id": 5315,
+          "quality": "UNCOMMON",
+          "ilvl": 18,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Evergreen Gloves",
+          "id": 7738,
+          "quality": "UNCOMMON",
+          "ilvl": 18,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Clergy Ring",
+          "id": 5622,
+          "quality": "UNCOMMON",
+          "ilvl": 22,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Ring of Iron Will",
+          "id": 1319,
+          "quality": "UNCOMMON",
+          "ilvl": 25,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "BACK": {
+          "name": "Prelacy Cape",
+          "id": 7004,
+          "quality": "UNCOMMON",
+          "ilvl": 27,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Staff of Westfall",
+          "id": 2042,
+          "quality": "RARE",
+          "ilvl": 24,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Gravestone Scepter",
+          "id": 7001,
+          "quality": "RARE",
+          "ilvl": 29,
+          "enchanted": false,
+          "inventoryType": "RANGEDRIGHT"
+        }
+      }
+    },
+    {
+      "name": "Crunchy Cake",
+      "group": "bench",
+      "role": "heal",
+      "level": 60,
+      "class": "Priest",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796462074000,
+      "avgIlvl": 48.1,
+      "lowest": {
+        "slot": "SHOULDER",
+        "ilvl": 36,
+        "name": "Berylline Pads"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "HANDS",
+        "LEGS",
+        "FINGER_2",
+        "TRINKET_2"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Bad Mojo Mask",
+          "id": 9470,
+          "quality": "RARE",
+          "ilvl": 49,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Talvash's Enhancing Necklace",
+          "id": 7673,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Berylline Pads",
+          "id": 4197,
+          "quality": "RARE",
+          "ilvl": 36,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Sweat-Stained Shirt",
+          "id": 270334,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Acumen Robes",
+          "id": 17775,
+          "quality": "UNCOMMON",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "ROBE"
+        },
+        "WAIST": {
+          "name": "Satyrmane Sash",
+          "id": 17755,
+          "quality": "RARE",
+          "ilvl": 50,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Apprentice Sorcerer's Slacks",
+          "id": 279878,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Southsea Mojo Boots",
+          "id": 20641,
+          "quality": "UNCOMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Arcane Runed Bracers",
+          "id": 4744,
+          "quality": "UNCOMMON",
+          "ilvl": 39,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Prisoner Handwraps",
+          "id": 275021,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Archaedic Stone of the Owl",
+          "id": 11118,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Purified Ring",
+          "id": 270081,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Cleansed Vilebranch Icon",
+          "id": 270276,
+          "quality": "UNCOMMON",
+          "ilvl": 51,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Zarla's Snack Pouch",
+          "id": 276744,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Featherskin Cape",
+          "id": 10843,
+          "quality": "RARE",
+          "ilvl": 54,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Spire of Hakkar",
+          "id": 10844,
+          "quality": "RARE",
+          "ilvl": 54,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Woestave",
+          "id": 20082,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "RANGEDRIGHT"
+        },
+        "TABARD": {
+          "name": "Farholde Keep Tabard",
+          "id": 275042,
+          "quality": "COMMON",
+          "ilvl": 20,
+          "enchanted": false,
+          "inventoryType": "TABARD"
         }
       }
     }
