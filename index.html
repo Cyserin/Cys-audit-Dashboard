@@ -38,8 +38,16 @@ th,td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--line2);whit
 th{font-size:12px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.6px;background:var(--panel2);position:sticky;top:0}
 th.sort{cursor:pointer;user-select:none} th.sort:hover{color:var(--gold2)}
 th .ar{color:var(--gold)}
-tr.grp td{background:#1a170f;color:var(--gold);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:1px;padding:6px 10px}
-tr.grp td span{color:var(--mute);font-weight:400;text-transform:none;letter-spacing:0;margin-left:8px}
+/* role colors: each role group gets its own accent */
+.role-tank{--rc:#5b9be0;--rcbg:rgba(91,155,224,.13)}
+.role-heal{--rc:#3fc1a8;--rcbg:rgba(63,193,168,.12)}
+.role-melee{--rc:#e07a3c;--rcbg:rgba(224,122,60,.13)}
+.role-ranged{--rc:#b083ea;--rcbg:rgba(176,131,234,.13)}
+.role-bench{--rc:#8a8270;--rcbg:rgba(138,130,112,.12)}
+tr.gap td{height:14px;padding:0;background:var(--bg);border:0}
+tr.grp td{background:var(--rcbg,#1a170f);color:var(--rc,var(--gold));font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:1.4px;padding:9px 12px;border-top:2px solid var(--rc,var(--gold));border-bottom:1px solid var(--rc,var(--line2));box-shadow:inset 5px 0 0 var(--rc,var(--gold))}
+tr.grp td span{color:var(--mute);font-weight:400;text-transform:none;letter-spacing:0;margin-left:10px;font-size:12px}
+tr.row td:first-child,.heat tr.rr td.n{box-shadow:inset 4px 0 0 var(--rc,transparent);padding-left:14px}
 tr.row{cursor:pointer} tr.row:hover td{background:#1c1910}
 tr.row.open td{background:#201c11}
 .num{text-align:right}
@@ -230,10 +238,13 @@ function mainTable(all){
   const cols=[["name","Character"],["cls","Class"],["lvl","Lvl"],["avg","Avg ilvl"],["low","Lowest slot"],["ench","Missing enchants"],["unk","Unknown ilvl"],["empty","Empty"],["spot","Spot"],["login","Last login"]];
   const head=cols.map(([k,l])=>`<th class="sort${["lvl","avg"].includes(k)?" num":""}" data-k="${k}">${l}${S.sortKey===k?` <span class="ar">${S.sortDir<0?"▼":"▲"}</span>`:""}</th>`).join("");
   let body="";
-  const groups=[...ROLES.map(([r,l])=>[l,all.filter(c=>c.group==="main"&&c.role===r)]),["Bench / reserves",all.filter(c=>c.group!=="main")]];
-  for(const [label,list] of groups){
+  const groups=[...ROLES.map(([r,l])=>[l,all.filter(c=>c.group==="main"&&c.role===r),"role-"+r]),["Bench / reserves",all.filter(c=>c.group!=="main"),"role-bench"]];
+  let first=true;
+  for(const [label,list,rk] of groups){
     if(!list.length) continue;
-    body+=`<tr class="grp"><td colspan="${cols.length}">${label}<span>${list.length} · avg ${avgOf(pool(list))??"—"}</span></td></tr>`;
+    if(!first) body+=`<tr class="gap"><td colspan="${cols.length}"></td></tr>`;
+    first=false;
+    body+=`<tr class="grp ${rk}"><td colspan="${cols.length}">${label}<span>${list.length} · avg ${avgOf(pool(list))??"—"}</span></td></tr>`;
     for(const c of sorted(list)) body+=row(c,cols.length);
   }
   return `<h2>Raiders</h2><div class="panel"><table id="main"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
@@ -244,7 +255,7 @@ function row(c,span){
   const en=enchList(c), unk=c.unknownIlvlSlots||[], emp=c.emptySlots||[];
   const pills=(arr,k)=>arr.length?`<div class="pills">${arr.map(s=>`<span class="pill ${k}">${SLOT_SHORT[s]||s}</span>`).join("")}</div>`:`<span class="ok">—</span>`;
   const low=c.lowest?`<span class="${tier(c.lowest.ilvl)}">${c.lowest.ilvl}</span> <span class="ok">${SLOT_SHORT[c.lowest.slot]||c.lowest.slot}</span>`:"—";
-  let h=`<tr class="row${open?" open":""}" data-n="${esc(c.name)}">
+  let h=`<tr class="row role-${esc(c.role||"bench")}${open?" open":""}" data-n="${esc(c.name)}">
     <td><b style="color:${CLASS_COLOR[c.class]||"var(--text)"}">${esc(c.name)}</b>${pend(c)}</td>
     <td>${cls(c.class)}</td>
     <td class="num ${c.level>=60?"":"y"}">${c.level??"—"}</td>
@@ -279,7 +290,7 @@ function heatmap(all){
   const head=SLOT_ORDER.map(s=>`<th>${SLOT_SHORT[s]}</th>`).join("");
   const rows=list.map(c=>{
     const en=new Set(enchList(c));
-    return `<tr><td class="n"><span style="color:${CLASS_COLOR[c.class]||"var(--text)"}">${esc(c.name)}</span>${c.group!=="main"?' <span class="ok">(bench)</span>':""}</td>`+
+    return `<tr class="rr role-${esc(c.role||"bench")}"><td class="n"><span style="color:${CLASS_COLOR[c.class]||"var(--text)"}">${esc(c.name)}</span>${c.group!=="main"?' <span class="ok">(bench)</span>':""}</td>`+
       SLOT_ORDER.map(s=>{const it=c.slots?.[s];
         if(!it) return `<td><span class="cell e" title="${SLOT_NAME[s]}: empty">—</span></td>`;
         const t=tier(it.ilvl);
