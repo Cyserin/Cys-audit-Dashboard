@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796462074000,
+    "last_login_timestamp": 1796543593000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/specializations?namespace=profile-forever-us"
     },
@@ -226,8 +226,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 38,
+          "display_string": "Durability 38 / 50"
         }
       },
       {
@@ -457,8 +457,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 24,
+          "display_string": "Durability 24 / 50"
         }
       },
       {
@@ -621,8 +621,8 @@
           }
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 52,
+          "display_string": "Durability 52 / 70"
         }
       },
       {
@@ -766,8 +766,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 24,
+          "display_string": "Durability 24 / 30"
         }
       },
       {
@@ -907,8 +907,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 51,
+          "display_string": "Durability 51 / 65"
         }
       },
       {
@@ -1014,33 +1014,33 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 22,
+          "display_string": "Durability 22 / 35"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/4744?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/276884?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4744
+          "id": 276884
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Arcane Runed Bracers",
+        "name": "Verek's Loyal Wraps",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/4744?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/276884?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4744
+          "id": 276884
         },
         "item_class": {
           "key": {
@@ -1065,9 +1065,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 23,
+          "value": 35,
           "display": {
-            "display_string": "23 Armor",
+            "display_string": "35 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1079,29 +1079,47 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
-            "value": 1,
+            "value": 7,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+1 Stamina",
+              "display_string": "+7 Spell Damage",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
             },
-            "value": 9,
+            "value": 20,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spell Power",
+              "display_string": "+20 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1112,17 +1130,23 @@
           }
         ],
         "sell_price": {
-          "value": 1986,
+          "value": 7934,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "19",
-            "copper": "86"
+            "silver": "79",
+            "copper": "34"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 51,
+            "display_string": "Requires Level 51"
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 18,
+          "display_string": "Durability 18 / 30"
         }
       },
       {
@@ -1229,8 +1253,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 23,
+          "display_string": "Durability 23 / 30"
         }
       },
       {
@@ -1647,26 +1671,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10843?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12113?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10843
+          "id": 12113
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Featherskin Cape",
+        "name": "Sunborne Cape",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10843?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12113?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10843
+          "id": 12113
         },
         "item_class": {
           "key": {
@@ -1691,9 +1715,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 39,
+          "value": 36,
           "display": {
-            "display_string": "39 Armor",
+            "display_string": "36 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1705,46 +1729,13 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
             },
             "value": 3,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 9,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+9 Spell Healing",
+              "display_string": "+3 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1758,10 +1749,27 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 15,
+            "value": 5,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+15 Spirit",
+              "display_string": "+5 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_FIRE_DAMAGE_DONE",
+              "name": "Fire Damage"
+            },
+            "value": 13,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+13 Fire Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1772,18 +1780,12 @@
           }
         ],
         "sell_price": {
-          "value": 10721,
+          "value": 10038,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "7",
-            "copper": "21"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 49,
-            "display_string": "Requires Level 49"
+            "silver": "0",
+            "copper": "38"
           }
         },
         "is_subclass_hidden": true
@@ -1916,33 +1918,33 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 80,
+          "display_string": "Durability 80 / 100"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20082?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13938?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20082
+          "id": 13938
         },
         "slot": {
           "type": "RANGED",
           "name": "Ranged"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Woestave",
+        "name": "Bonecreeper Stylus",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20082?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13938?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20082
+          "id": 13938
         },
         "item_class": {
           "key": {
@@ -1968,12 +1970,12 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 68,
-            "max_value": 127,
-            "display_string": "68 - 127 Shadow Damage",
+            "min_value": 83,
+            "max_value": 155,
+            "display_string": "83 - 155 Arcane Damage",
             "damage_class": {
-              "type": "SHADOW",
-              "name": "Shadow"
+              "type": "ARCANE",
+              "name": "Arcane"
             }
           },
           "attack_speed": {
@@ -1981,19 +1983,19 @@
             "display_string": "Speed 1.90"
           },
           "dps": {
-            "value": 51.31579,
-            "display_string": "(51.3 damage per second)"
+            "value": 62.631577,
+            "display_string": "(62.6 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 3,
+            "value": 5,
             "display": {
-              "display_string": "+3 Stamina",
+              "display_string": "+5 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2004,13 +2006,13 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_SHADOW_DAMAGE_DONE",
-              "name": "Shadow Damage"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
             "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Shadow Damage",
+              "display_string": "+11 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2021,18 +2023,23 @@
           }
         ],
         "sell_price": {
-          "value": 23854,
+          "value": 41130,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "38",
-            "copper": "54"
+            "gold": "4",
+            "silver": "11",
+            "copper": "30"
           }
         },
-        "description": "Woe to those who oppose.",
+        "requirements": {
+          "level": {
+            "value": 57,
+            "display_string": "Requires Level 57"
+          }
+        },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 47,
+          "display_string": "Durability 47 / 65"
         }
       },
       {

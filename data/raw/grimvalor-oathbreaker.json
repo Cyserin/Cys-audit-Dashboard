@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796513035000,
+    "last_login_timestamp": 1796535891000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -383,8 +383,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 75,
+          "display_string": "Durability 75 / 80"
         }
       },
       {
@@ -750,8 +750,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 80"
+          "value": 73,
+          "display_string": "Durability 73 / 80"
         }
       },
       {
@@ -987,8 +987,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 135"
+          "value": 127,
+          "display_string": "Durability 127 / 135"
         }
       },
       {
@@ -1184,7 +1184,8 @@
                 },
                 "name": "Lightforge Bracers",
                 "id": 16722
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1245,8 +1246,9 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
               "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -1257,7 +1259,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lightforge Armor (3/8)"
+          "display_string": "Lightforge Armor (4/8)"
         },
         "transmog": {
           "item": {
@@ -1271,8 +1273,8 @@
           "item_modified_appearance_id": 161814
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 45"
+          "value": 39,
+          "display_string": "Durability 39 / 45"
         }
       },
       {
@@ -1422,8 +1424,8 @@
           "item_modified_appearance_id": 161816
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 100"
+          "value": 95,
+          "display_string": "Durability 95 / 100"
         }
       },
       {
@@ -1603,7 +1605,8 @@
                 },
                 "name": "Lightforge Bracers",
                 "id": 16722
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1664,8 +1667,9 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
               "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -1676,7 +1680,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lightforge Armor (3/8)"
+          "display_string": "Lightforge Armor (4/8)"
         },
         "transmog": {
           "item": {
@@ -1690,16 +1694,16 @@
           "item_modified_appearance_id": 161815
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 65"
+          "value": 59,
+          "display_string": "Durability 59 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13400?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16722?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13400
+          "id": 16722
         },
         "slot": {
           "type": "WRIST",
@@ -1711,12 +1715,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Vambraces of the Sadist",
+        "name": "Lightforge Bracers",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13400?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16722?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13400
+          "id": 16722
         },
         "item_class": {
           "key": {
@@ -1737,13 +1741,13 @@
           "name": "Wrist"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 274,
+          "value": 261,
           "display": {
-            "display_string": "274 Armor",
+            "display_string": "261 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1755,12 +1759,44 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
             "value": 7,
             "display": {
-              "display_string": "+7 Strength",
+              "display_string": "+7 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 5,
+            "display": {
+              "display_string": "+5 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1774,9 +1810,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 8,
+            "value": 10,
             "display": {
-              "display_string": "+8 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1784,43 +1820,139 @@
                 "a": 1
               }
             }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 14,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+14 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
           }
         ],
         "sell_price": {
-          "value": 17509,
+          "value": 14982,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "75",
-            "copper": "9"
+            "silver": "49",
+            "copper": "82"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 52,
+            "display_string": "Requires Level 52"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/188?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Lightforge Armor",
+            "id": 188
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16723?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lightforge Belt",
+                "id": 16723
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16725?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lightforge Boots",
+                "id": 16725
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16722?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lightforge Bracers",
+                "id": 16722
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16726?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lightforge Breastplate",
+                "id": 16726
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16724?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lightforge Gauntlets",
+                "id": 16724
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16728?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lightforge Legplates",
+                "id": 16728
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16729?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lightforge Spaulders",
+                "id": 16729
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16727?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lightforge Helm",
+                "id": 16727
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Lightforge Armor (4/8)"
+        },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 45"
+          "value": 43,
+          "display_string": "Durability 43 / 45"
         }
       },
       {
@@ -2016,7 +2148,8 @@
                 },
                 "name": "Lightforge Bracers",
                 "id": 16722
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2077,8 +2210,9 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
               "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -2089,7 +2223,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lightforge Armor (3/8)"
+          "display_string": "Lightforge Armor (4/8)"
         },
         "transmog": {
           "item": {
@@ -2103,8 +2237,8 @@
           "item_modified_appearance_id": 161809
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 45"
+          "value": 42,
+          "display_string": "Durability 42 / 45"
         }
       },
       {
@@ -2836,8 +2970,8 @@
           "item_modified_appearance_id": 164307
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 98,
+          "display_string": "Durability 98 / 100"
         }
       },
       {
@@ -3103,7 +3237,8 @@
               },
               "name": "Lightforge Bracers",
               "id": 16722
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3164,8 +3299,9 @@
             "is_active": true
           },
           {
-            "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-            "required_count": 4
+            "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+            "required_count": 4,
+            "is_active": true
           },
           {
             "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -3176,7 +3312,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Lightforge Armor (3/8)"
+        "display_string": "Lightforge Armor (4/8)"
       }
     ]
   }
