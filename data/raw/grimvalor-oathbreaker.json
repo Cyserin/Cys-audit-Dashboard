@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796535891000,
+    "last_login_timestamp": 1796590289000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -128,29 +128,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/272743?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18718?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272743
+          "id": 18718
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 14,
-        "bonus_list": [
-          13899
-        ],
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Premier Chevalier Headguard",
+        "name": "Grand Crusader's Helm",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/272743?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18718?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272743
+          "id": 18718
         },
         "item_class": {
           "key": {
@@ -175,9 +172,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 509,
+          "value": 534,
           "display": {
-            "display_string": "509 Armor",
+            "display_string": "534 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -189,28 +186,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 11,
+            "value": 16,
             "display": {
-              "display_string": "+11 Strength",
+              "display_string": "+16 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -224,9 +205,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 25,
+            "value": 16,
             "display": {
-              "display_string": "+25 Stamina",
+              "display_string": "+16 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -237,13 +218,12 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
             },
-            "value": 7,
-            "is_equip_bonus": true,
+            "value": 10,
             "display": {
-              "display_string": "+7 Critical Strike",
+              "display_string": "+10 Shadow Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -254,13 +234,30 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 7,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Spell Power",
+              "display_string": "+10 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_HOLY_DAMAGE_DONE",
+              "name": "Holy Damage"
+            },
+            "value": 17,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+17 Holy Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -270,106 +267,20 @@
             }
           }
         ],
-        "requirements": {
-          "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
-          },
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Paladin",
-                "id": 2
-              }
-            ],
-            "display_string": "Classes: Paladin"
+        "sell_price": {
+          "value": 30173,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "3",
+            "silver": "1",
+            "copper": "73"
           }
         },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/2086?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Lieutenant Commander's Vindication",
-            "id": 2086
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272719?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Chevalier Gauntlets",
-                "id": 272719
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272718?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Chevalier Sabatons",
-                "id": 272718
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272744?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Chevalier Leggings",
-                "id": 272744
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272742?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Chevalier Breastplate",
-                "id": 272742
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272745?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Chevalier Shoulders",
-                "id": 272745
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272743?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Chevalier Headguard",
-                "id": 272743
-              },
-              "is_equipped": true
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 2,
-              "is_active": true
-            },
-            {
-              "display_string": "(4) Set: Reduces the cooldown of your Hammer of Justice by 10 sec.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(6) Set: +20 Stamina.",
-              "required_count": 6
-            }
-          ],
-          "display_string": "Lieutenant Commander's Vindication (2/6)"
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
+          }
         },
         "transmog": {
           "item": {
@@ -383,8 +294,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 80"
+          "value": 59,
+          "display_string": "Durability 59 / 80"
         }
       },
       {
@@ -709,15 +620,13 @@
                 },
                 "name": "Premier Chevalier Headguard",
                 "id": 272743
-              },
-              "is_equipped": true
+              }
             }
           ],
           "effects": [
             {
-              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 2,
-              "is_active": true
+              "display_string": "(2) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 2
             },
             {
               "display_string": "(4) Set: Reduces the cooldown of your Hammer of Justice by 10 sec.",
@@ -728,7 +637,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lieutenant Commander's Vindication (2/6)"
+          "display_string": "Lieutenant Commander's Vindication (1/6)"
         },
         "transmog": {
           "item": {
@@ -750,8 +659,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 80"
+          "value": 55,
+          "display_string": "Durability 55 / 80"
         }
       },
       {
@@ -987,8 +896,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 127,
-          "display_string": "Durability 127 / 135"
+          "value": 88,
+          "display_string": "Durability 88 / 135"
         }
       },
       {
@@ -1184,8 +1093,7 @@
                 },
                 "name": "Lightforge Bracers",
                 "id": 16722
-              },
-              "is_equipped": true
+              }
             },
             {
               "item": {
@@ -1246,9 +1154,8 @@
               "is_active": true
             },
             {
-              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4,
-              "is_active": true
+              "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 4
             },
             {
               "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -1259,7 +1166,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lightforge Armor (4/8)"
+          "display_string": "Lightforge Armor (3/8)"
         },
         "transmog": {
           "item": {
@@ -1273,8 +1180,8 @@
           "item_modified_appearance_id": 161814
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 45"
+          "value": 29,
+          "display_string": "Durability 29 / 45"
         }
       },
       {
@@ -1424,8 +1331,8 @@
           "item_modified_appearance_id": 161816
         },
         "durability": {
-          "value": 95,
-          "display_string": "Durability 95 / 100"
+          "value": 66,
+          "display_string": "Durability 66 / 100"
         }
       },
       {
@@ -1605,8 +1512,7 @@
                 },
                 "name": "Lightforge Bracers",
                 "id": 16722
-              },
-              "is_equipped": true
+              }
             },
             {
               "item": {
@@ -1667,9 +1573,8 @@
               "is_active": true
             },
             {
-              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4,
-              "is_active": true
+              "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 4
             },
             {
               "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -1680,7 +1585,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lightforge Armor (4/8)"
+          "display_string": "Lightforge Armor (3/8)"
         },
         "transmog": {
           "item": {
@@ -1694,33 +1599,33 @@
           "item_modified_appearance_id": 161815
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 65"
+          "value": 44,
+          "display_string": "Durability 44 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16722?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226985?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16722
+          "id": 226985
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Lightforge Bracers",
+        "name": "Soulforge Wristguards",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16722?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226985?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16722
+          "id": 226985
         },
         "item_class": {
           "key": {
@@ -1741,13 +1646,13 @@
           "name": "Wrist"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 261,
+          "value": 296,
           "display": {
-            "display_string": "261 Armor",
+            "display_string": "296 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1762,41 +1667,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 5,
-            "display": {
-              "display_string": "+5 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
             "value": 8,
             "display": {
-              "display_string": "+8 Strength",
+              "display_string": "+8 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1810,9 +1683,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 10,
+            "value": 16,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+16 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1820,139 +1693,175 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
+            },
+            "value": 3,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+3 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 14982,
+          "value": 22263,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "49",
-            "copper": "82"
+            "gold": "2",
+            "silver": "22",
+            "copper": "63"
           }
         },
         "requirements": {
-          "level": {
-            "value": 52,
-            "display_string": "Requires Level 52"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
           }
         },
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/188?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Lightforge Armor",
-            "id": 188
+            "name": "Soulforge Armor",
+            "id": 1673
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16723?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Lightforge Belt",
-                "id": 16723
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16725?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Boots",
-                "id": 16725
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16722?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Bracers",
-                "id": 16722
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16726?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Breastplate",
-                "id": 16726
+                "name": "Soulforge Boots",
+                "id": 226999
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16724?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Lightforge Gauntlets",
-                "id": 16724
+                "name": "Soulforge Chest",
+                "id": 227000
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226998?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Gloves",
+                "id": 226998
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Helm",
+                "id": 226997
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Legs",
+                "id": 226996
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Shoulders",
+                "id": 226995
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226994?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Waist",
+                "id": 226994
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226985?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Wristguards",
+                "id": 226985
               },
               "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16728?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Legplates",
-                "id": 16728
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16729?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Spaulders",
-                "id": 16729
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16727?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Helm",
-                "id": 16727
-              }
             }
           ],
           "effects": [
             {
-              "display_string": "Set: +8 All Resistances.",
-              "required_count": 2,
-              "is_active": true
+              "display_string": "(2) Set: +8 All Resistances.",
+              "required_count": 2
             },
             {
-              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
-              "required_count": 3,
-              "is_active": true
+              "display_string": "(3) Set: Restores 8 mana per 5 sec.",
+              "required_count": 3
             },
             {
-              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4,
-              "is_active": true
+              "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4
             },
             {
-              "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
               "required_count": 5
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
               "required_count": 6
             }
           ],
-          "display_string": "Lightforge Armor (4/8)"
+          "display_string": "Soulforge Armor (1/8)"
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 45"
+          "value": 35,
+          "display_string": "Durability 35 / 45"
         }
       },
       {
@@ -2148,8 +2057,7 @@
                 },
                 "name": "Lightforge Bracers",
                 "id": 16722
-              },
-              "is_equipped": true
+              }
             },
             {
               "item": {
@@ -2210,9 +2118,8 @@
               "is_active": true
             },
             {
-              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4,
-              "is_active": true
+              "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 4
             },
             {
               "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -2223,7 +2130,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lightforge Armor (4/8)"
+          "display_string": "Lightforge Armor (3/8)"
         },
         "transmog": {
           "item": {
@@ -2237,8 +2144,8 @@
           "item_modified_appearance_id": 161809
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 45"
+          "value": 33,
+          "display_string": "Durability 33 / 45"
         }
       },
       {
@@ -2377,26 +2284,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13098?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272409?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13098
+          "id": 272409
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Painweaver Band",
+        "name": "Ring of Awareness",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13098?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272409?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13098
+          "id": 272409
         },
         "item_class": {
           "key": {
@@ -2420,15 +2327,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 9,
+            "value": 8,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+8 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2439,30 +2347,29 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 14,
-            "is_equip_bonus": true,
+            "value": 10,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+10 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
-            "value": 12,
+            "value": 9,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Attack Power",
+              "display_string": "+9 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2473,18 +2380,18 @@
           }
         ],
         "sell_price": {
-          "value": 23033,
+          "value": 23961,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "30",
-            "copper": "33"
+            "silver": "39",
+            "copper": "61"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -2492,9 +2399,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 13209
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2506,12 +2413,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blackhand's Breadth",
+        "name": "Seal of the Dawn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 13209
         },
         "item_class": {
           "key": {
@@ -2535,38 +2442,19 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Increased Critical 1 - Melee and Ranged",
-              "id": 1318954
+              "name": "Seal of the Dawn",
+              "id": 23930
             },
-            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
-          },
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Blackhand's Breadth",
-              "id": 1318944
-            },
-            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
-        "sell_price": {
-          "value": 23033,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
-          }
-        },
         "is_subclass_hidden": true
       },
       {
@@ -2813,27 +2701,10 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280018?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13952?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280018
+          "id": 13952
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Weapon Chain - Immune Disarm",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/6041?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Steel Weapon Chain",
-              "id": 6041
-            },
-            "enchantment_id": 37,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2844,12 +2715,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Hammer of Thundering Hooves",
+        "name": "Iceblade Hacker",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280018?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13952?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280018
+          "id": 13952
         },
         "item_class": {
           "key": {
@@ -2860,14 +2731,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/5?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mace",
-          "id": 5
+          "name": "Axe",
+          "id": 0
         },
         "inventory_type": {
-          "type": "TWOHWEAPON",
-          "name": "Two-Hand"
+          "type": "WEAPONMAINHAND",
+          "name": "Main Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -2875,48 +2746,173 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 142,
-            "max_value": 214,
-            "display_string": "142 - 214 Damage",
+            "min_value": 16,
+            "max_value": 66,
+            "display_string": "16 - 66 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3300,
-            "display_string": "Speed 3.30"
+            "value": 2000,
+            "display_string": "Speed 2.00"
           },
           "dps": {
-            "value": 53.939392,
-            "display_string": "(53.9 damage per second)"
+            "value": 20.400002,
+            "display_string": "(20.4 damage per second)"
+          }
+        },
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1298413?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Iceblade Hacker",
+              "id": 1298413
+            },
+            "description": "Equip: Melee attacks with this weapon deal 41 Frost damage."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1298416?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Frostbolt",
+              "id": 1298416
+            },
+            "description": "Chance on hit: Deal an additional 74 to 137 Frost damage and slow movement speed by 50% for 5 sec."
+          }
+        ],
+        "sell_price": {
+          "value": 54840,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "5",
+            "silver": "48",
+            "copper": "40"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 57,
+            "display_string": "Requires Level 57"
+          }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/273637?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Blade of Silverlaine",
+            "id": 273637
+          },
+          "display_string": "Transmogrified to:\nBlade of Silverlaine",
+          "item_modified_appearance_id": 308573
+        },
+        "durability": {
+          "value": 61,
+          "display_string": "Durability 61 / 90"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/19321?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 19321
+        },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Mithril Spike (16-20)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7967?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mithril Shield Spike",
+              "id": 7967
+            },
+            "enchantment_id": 463,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
+        "slot": {
+          "type": "OFF_HAND",
+          "name": "Off Hand"
+        },
+        "quantity": 1,
+        "context": 14,
+        "quality": {
+          "type": "EPIC",
+          "name": "Epic"
+        },
+        "name": "The Immovable Object",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19321?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 19321
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Shield",
+          "id": 6
+        },
+        "inventory_type": {
+          "type": "SHIELD",
+          "name": "Off Hand"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique",
+        "armor": {
+          "value": 2291,
+          "display": {
+            "display_string": "2,291 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "shield_block": {
+          "value": 5727,
+          "display": {
+            "display_string": "5,727 Block",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
           }
         },
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 24,
-            "display": {
-              "display_string": "+24 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 17,
+            "value": 14,
             "display": {
-              "display_string": "+17 Stamina",
+              "display_string": "+14 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2927,13 +2923,13 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "BLOCK_VALUE",
+              "name": "Block Value"
             },
-            "value": 14,
+            "value": 25,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+25 Block Value",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2944,34 +2940,34 @@
           }
         ],
         "sell_price": {
-          "value": 68480,
+          "value": 159059,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "6",
-            "silver": "84",
-            "copper": "80"
+            "gold": "15",
+            "silver": "90",
+            "copper": "59"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/20504?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/6223?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Lightforged Blade",
-            "id": 20504
+            "name": "Crest of Darkshire",
+            "id": 6223
           },
-          "display_string": "Transmogrified to:\nLightforged Blade",
-          "item_modified_appearance_id": 164307
+          "display_string": "Transmogrified to:\nCrest of Darkshire",
+          "item_modified_appearance_id": 158373
         },
         "durability": {
-          "value": 98,
-          "display_string": "Durability 98 / 100"
+          "value": 75,
+          "display_string": "Durability 75 / 120"
         }
       },
       {
@@ -3121,6 +3117,113 @@
       {
         "item_set": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Soulforge Armor",
+          "id": 1673
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Boots",
+              "id": 226999
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Chest",
+              "id": 227000
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226998?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Gloves",
+              "id": 226998
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Helm",
+              "id": 226997
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Legs",
+              "id": 226996
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Shoulders",
+              "id": 226995
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226994?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Waist",
+              "id": 226994
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226985?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Wristguards",
+              "id": 226985
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: +8 All Resistances.",
+            "required_count": 2
+          },
+          {
+            "display_string": "(3) Set: Restores 8 mana per 5 sec.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+            "required_count": 5
+          },
+          {
+            "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+            "required_count": 6
+          }
+        ],
+        "display_string": "Soulforge Armor (1/8)"
+      },
+      {
+        "item_set": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item-set/2086?namespace=static-1.60.1_70399-forever-us"
           },
           "name": "Lieutenant Commander's Vindication",
@@ -3180,15 +3283,13 @@
               },
               "name": "Premier Chevalier Headguard",
               "id": 272743
-            },
-            "is_equipped": true
+            }
           }
         ],
         "effects": [
           {
-            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-            "required_count": 2,
-            "is_active": true
+            "display_string": "(2) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+            "required_count": 2
           },
           {
             "display_string": "(4) Set: Reduces the cooldown of your Hammer of Justice by 10 sec.",
@@ -3199,7 +3300,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Lieutenant Commander's Vindication (2/6)"
+        "display_string": "Lieutenant Commander's Vindication (1/6)"
       },
       {
         "item_set": {
@@ -3237,8 +3338,7 @@
               },
               "name": "Lightforge Bracers",
               "id": 16722
-            },
-            "is_equipped": true
+            }
           },
           {
             "item": {
@@ -3299,9 +3399,8 @@
             "is_active": true
           },
           {
-            "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-            "required_count": 4,
-            "is_active": true
+            "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+            "required_count": 4
           },
           {
             "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -3312,7 +3411,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Lightforge Armor (4/8)"
+        "display_string": "Lightforge Armor (3/8)"
       }
     ]
   }

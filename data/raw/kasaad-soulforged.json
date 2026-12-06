@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796580412000,
+    "last_login_timestamp": 1796594393000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 60"
+          "value": 22,
+          "display_string": "Durability 22 / 60"
         }
       },
       {
@@ -530,16 +530,16 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 80"
+          "value": 30,
+          "display_string": "Durability 30 / 80"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3342?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/221316?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3342
+          "id": 221316
         },
         "slot": {
           "type": "SHIRT",
@@ -551,12 +551,12 @@
           "type": "COMMON",
           "name": "Common"
         },
-        "name": "Captain Sander's Shirt",
+        "name": "Premo's Poise-Demanding Uniform",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3342?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/221316?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3342
+          "id": 221316
         },
         "item_class": {
           "key": {
@@ -580,12 +580,25 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/446398?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Perceive",
+              "id": 446398
+            },
+            "description": "Use: Focus."
+          }
+        ],
         "sell_price": {
-          "value": 137,
+          "value": 7137,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "1",
+            "silver": "71",
             "copper": "37"
           }
         },
@@ -745,8 +758,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 80"
+          "value": 25,
+          "display_string": "Durability 25 / 80"
         }
       },
       {
@@ -890,8 +903,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 45"
+          "value": 24,
+          "display_string": "Durability 24 / 45"
         }
       },
       {
@@ -1037,8 +1050,8 @@
           }
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 75"
+          "value": 28,
+          "display_string": "Durability 28 / 75"
         }
       },
       {
@@ -1182,8 +1195,8 @@
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 65"
+          "value": 33,
+          "display_string": "Durability 33 / 65"
         }
       },
       {
@@ -1327,8 +1340,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 45"
+          "value": 26,
+          "display_string": "Durability 26 / 45"
         }
       },
       {
@@ -1483,8 +1496,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 40"
+          "value": 20,
+          "display_string": "Durability 20 / 40"
         }
       },
       {
@@ -1639,9 +1652,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20505?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16058?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20505
+          "id": 16058
         },
         "slot": {
           "type": "FINGER_2",
@@ -1653,12 +1666,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Chivalrous Signet",
+        "name": "Fordring's Seal",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20505?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16058?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20505
+          "id": 16058
         },
         "item_class": {
           "key": {
@@ -1682,32 +1695,15 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 7,
+            "value": 6,
             "display": {
-              "display_string": "+7 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Strength",
+              "display_string": "+6 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1721,9 +1717,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 7,
+            "value": 5,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+5 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1737,10 +1733,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 6,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Damage",
+              "display_string": "+12 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1754,10 +1750,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 18,
+            "value": 37,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Spell Healing",
+              "display_string": "+37 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1768,12 +1764,12 @@
           }
         ],
         "sell_price": {
-          "value": 12722,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
           }
         },
         "is_subclass_hidden": true
@@ -1781,26 +1777,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11819?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19812?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11819
+          "id": 19812
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Second Wind",
+        "name": "Rune of the Dawn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11819?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19812?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11819
+          "id": 19812
         },
         "item_class": {
           "key": {
@@ -1824,70 +1820,19 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
-            },
-            "value": 5,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+5 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 15,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+15 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/15604?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/24198?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Second Wind",
-              "id": 15604
+              "name": "Rune of the Dawn",
+              "id": 24198
             },
-            "description": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)"
+            "description": "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
-        "sell_price": {
-          "value": 18949,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "89",
-            "copper": "49"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 54,
-            "display_string": "Requires Level 54"
-          }
-        },
         "is_subclass_hidden": true
       },
       {
@@ -2264,8 +2209,8 @@
           }
         },
         "durability": {
-          "value": 87,
-          "display_string": "Durability 87 / 90"
+          "value": 86,
+          "display_string": "Durability 86 / 90"
         }
       },
       {
