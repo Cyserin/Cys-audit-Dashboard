@@ -2,6 +2,11 @@ name: CysAudit fetch
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - roster.json
+      - item-overrides.json
   schedule:
     - cron: "17 */4 * * *"
 
