@@ -161,6 +161,7 @@ for (const entry of roster.characters) {
   results.push({
     name: entry.name,
     group: entry.group ?? "main",
+    role: entry.role ?? null,
     level: profile.level,
     class: profile.character_class?.name,
     spec: profile.active_spec?.name ?? null,
