@@ -99,6 +99,14 @@ async function itemLevel(item) {
   return null;
 }
 
+// Optional: save the guild roster so full names can be picked from it.
+if (roster.guild) {
+  const g = encodeURIComponent(roster.guild.trim().toLowerCase().replace(/\s+/g, "-"));
+  const gr = await api(`/data/wow/guild/${g}/roster`, PROFILE_NS);
+  await writeFile(new URL("guild-roster.json", RAW), JSON.stringify(gr, null, 2));
+  console.log(gr.error ? `Guild roster: error ${gr.error}` : `Guild roster: ${gr.members?.length ?? 0} members`);
+}
+
 const results = [];
 for (const entry of roster.characters) {
   const slug = slugify(entry.name);
