@@ -69,7 +69,7 @@ td.pc{white-space:normal}
 .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--mute);margin:8px 2px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-2px;margin-right:5px}
 details.picker{margin-top:28px;background:var(--panel);border:1px solid var(--line2);border-radius:4px}
-details.picker summary{cursor:pointer;padding:12px 14px;color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:1.2px;font-size:15px}
+details.picker>summary{cursor:pointer;padding:12px 14px;color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:1.2px;font-size:15px}
 .pk{padding:0 14px 14px}
 .pk .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-bottom:10px}
 .pk .list{max-height:420px;overflow:auto;border:1px solid var(--line2);border-radius:3px}
@@ -170,7 +170,7 @@ function render(){
   document.getElementById("meta").innerHTML=
     `Data updated <b class="${stale?"stale":""}">${ago(updated)}</b><br><span>${new Date(updated).toLocaleString()}</span>`;
 
-  app.innerHTML = banner() + controls() + tiles(all) + mainTable(all) + heatmap(all) + missing(all) + picker();
+  app.innerHTML = banner() + controls() + tiles(all) + mainTable(all) + heatmap(all) + missing(all) + picker() + setup();
   bind();
 }
 
@@ -322,15 +322,77 @@ function missing(all){
       <td><input class="il-in" type="number" min="1" max="200" inputmode="numeric" data-il="${i.id}" value="${esc(v)}" placeholder="ilvl"></td>
       <td>${saved!=null?'<span class="pill warn">in file, next fetch</span>':""}</td></tr>`}).join("");
   return `<details class="picker" id="missing-ilvl"${store.get("ilOpen",true)?" open":""}><summary>Missing item levels <span class="ok" style="text-transform:none;letter-spacing:0;font-weight:400">— ${items.length} items${pending?`, ${pending} waiting for the next fetch`:""}</span></summary><div class="pk">
-    ${items.length?`<div class="note">These items aren't in Blizzard's item database, so they're left out of averages. Click an item to open it on Wowhead, type the Item Level from its tooltip, then copy the file below into <code>item-overrides.json</code>. Most-worn items are at the top. What you type stays in this browser until you copy it.</div>
+    ${items.length?`<div class="note">These items aren't in Blizzard's item database, so they're left out of averages. Click an item to open it on Wowhead, type the Item Level from its tooltip, then save. Most-worn items are at the top. What you type stays in this browser until you save it.</div>
     <div class="list"><table class="mi"><thead><tr><th>Item</th><th>ID</th><th>Slot</th><th>Worn by</th><th>Item level</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>
-    <h2 style="margin-top:16px">New item-overrides.json <span class="ok" id="ilCount" style="text-transform:none;letter-spacing:0;font-weight:400">${filled} typed here</span></h2>
-    <textarea id="ilOut" readonly>${esc(JSON.stringify(mergedOverrides(),null,2))}</textarea>
-    <div class="bar" style="margin-top:8px"><button id="ilCopy">Copy item-overrides.json</button>
-      <a href="${REPO}/edit/main/item-overrides.json" target="_blank" rel="noopener">Open item-overrides.json on GitHub to paste it</a>
-      <button id="ilClear">Clear what I typed</button></div>
-    <div class="note">After committing, run Actions → CysAudit fetch → Run workflow to update averages now instead of waiting up to 4 hours.</div>`
+    <div class="bar" style="margin-top:10px">${saveButtons("il")}<span class="ok" id="ilCount">${filled} typed here</span><button id="ilClear">Clear what I typed</button></div>
+    <details style="margin-top:6px"><summary class="ok" style="cursor:pointer;font-size:12px">Copy and paste by hand instead</summary>
+      <textarea id="ilOut" readonly>${esc(JSON.stringify(mergedOverrides(),null,2))}</textarea>
+      <div class="bar" style="margin-top:8px"><button id="ilCopy">Copy item-overrides.json</button>
+      <a href="${REPO}/edit/main/item-overrides.json" target="_blank" rel="noopener">Open item-overrides.json on GitHub to paste it</a></div></details>`
     :`<div class="note">Every equipped item has a known item level.</div>`}
+  </div></details>`;
+}
+
+/* ---------- one-click saving (GitHub) ---------- */
+const API="https://api.github.com/repos/Cyserin/cys-audit/contents/";
+const token=()=>store.get("ghToken","");
+const b64=str=>btoa(unescape(encodeURIComponent(str)));
+async function gh(path,opts={}){
+  const r=await fetch(API+path+(opts.method?"":"?ref=main"),{...opts,headers:{Authorization:"Bearer "+token(),Accept:"application/vnd.github+json",...(opts.body?{"Content-Type":"application/json"}:{})},cache:"no-store"});
+  if(!r.ok){ let m=""; try{m=(await r.json()).message}catch(e){} throw new Error(r.status===401?"GitHub didn't accept the token (expired or mistyped).":r.status===403||r.status===404?"The token can't write to cys-audit. Check it has Contents: Read and write on that repo.":`GitHub error ${r.status} ${m}`); }
+  return r.json();
+}
+async function saveFile(path,obj,message){
+  const cur=await gh(path);
+  return gh(path,{method:"PUT",body:JSON.stringify({message,branch:"main",sha:cur.sha,content:b64(JSON.stringify(obj,null,2)+"\n")})});
+}
+function waitForFetch(){
+  const since=Date.parse(S.data.updated), t0=Date.now();
+  clearInterval(S.poll);
+  S.poll=setInterval(async()=>{
+    if(Date.now()-t0>6*60e3){ clearInterval(S.poll); S.status="Saved. The fetch is taking a while; refresh the page in a few minutes."; render(); return; }
+    try{
+      const r=await fetch("data/roster.json?t="+Date.now(),{cache:"no-store"}); if(!r.ok) return;
+      const d=await r.json(); if(Date.parse(d.updated)<=since) return;
+      clearInterval(S.poll); S.data=d;
+      try{ const o=await fetch("item-overrides.json?t="+Date.now(),{cache:"no-store"}); if(o.ok) S.overrides=await o.json(); }catch(e){}
+      S.status="Dashboard updated with the new data."; S.busy=false; render();
+      setTimeout(()=>{ if(S.status==="Dashboard updated with the new data."){S.status="";render();} },8000);
+    }catch(e){}
+  },20000);
+}
+async function doSave(kind){
+  if(S.busy) return;
+  S.busy=true; S.status=kind==="roster"?"Saving roster to GitHub…":"Saving item levels to GitHub…"; render();
+  try{
+    if(kind==="roster") await saveFile("roster.json",draft(),"Update roster from dashboard");
+    else { const m=mergedOverrides(); await saveFile("item-overrides.json",m,"Update item levels from dashboard"); S.overrides=m; S.ilDraft={}; store.set("ilDraft",{}); }
+    S.busy=false; S.status="Saved to GitHub. Fetching new data now — this page refreshes by itself in a minute or two.";
+    waitForFetch();
+  }catch(e){ S.busy=false; S.status="Couldn't save: "+e.message; }
+  render();
+}
+function statusLine(){ return S.status?`<div class="note" style="color:var(--gold2);font-size:13.5px">${esc(S.status)}</div>`:""; }
+function saveButtons(kind){
+  const busy=S.busy?" disabled":"";
+  if(token()) return `<button id="${kind}Save"${busy}>Save to GitHub</button>`;
+  return `<a href="#one-click">Set up one-click saving</a>`;
+}
+function setup(){
+  const has=!!token();
+  return `<details class="picker" id="one-click"${has?"":" open"}><summary>One-click saving <span class="ok" style="text-transform:none;letter-spacing:0;font-weight:400">— ${has?"set up on this browser":"not set up"}</span></summary><div class="pk">
+    ${has?`<div class="note">This browser can save roster and item-level changes straight to GitHub. The token is stored only in this browser.</div>
+      <div class="bar"><button id="tokForget">Remove token from this browser</button></div>`
+    :`<div class="note">Do this once so <b>Save to GitHub</b> commits your changes for you:</div>
+      <ol class="note" style="line-height:1.8">
+        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
+        <li>Name it <b>CysAudit dashboard</b> and pick an expiration (up to a year).</li>
+        <li>Under <b>Repository access</b> choose <b>Only select repositories</b> → <b>cys-audit</b>.</li>
+        <li>Under <b>Permissions</b> → <b>Repository permissions</b>, set <b>Contents</b> to <b>Read and write</b>.</li>
+        <li>Click <b>Generate token</b>, copy it, and paste it here.</li></ol>
+      <div class="bar"><label class="ok" style="display:flex;flex-direction:column;gap:3px;font-size:12px">Token<input type="password" id="tokIn" placeholder="github_pat_…" autocomplete="off" style="min-width:320px"></label>
+        <button id="tokSave">Save token</button></div>`}
+    ${S.tokMsg?`<div class="note" style="color:var(--gold2)">${esc(S.tokMsg)}</div>`:""}
   </div></details>`;
 }
 
@@ -367,7 +429,10 @@ function setSpot(name,v){
 }
 function banner(){
   const n=rosterChanges();
-  return n?`<div class="err" style="margin-bottom:14px;background:#2a2312;border-color:#6a5420;color:#f0cf73">${n} roster change${n>1?"s":""} not saved yet. <a href="#raid-roster">Copy the new roster.json</a> into the repo to keep ${n>1?"them":"it"}.</div>`:"";
+  const box=t=>`<div class="err" style="margin-bottom:14px;background:#2a2312;border-color:#6a5420;color:#f0cf73;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center">${t}</div>`;
+  if(S.status) return box(`<span>${esc(S.status)}</span>`);
+  if(!n) return "";
+  return box(`<span>${n} roster change${n>1?"s":""} not saved yet.</span>${token()?`<button id="bannerSave"${S.busy?" disabled":""}>Save to GitHub</button>`:`<a href="#raid-roster">Copy the new roster.json</a> or <a href="#one-click">set up one-click saving</a>.`}`);
 }
 function picker(){
   const dr=draft(), tracked=new Map(dr.characters.map(c=>[c.name,c])), live=liveSpots();
@@ -392,15 +457,16 @@ function picker(){
   }
   const counts=`${dr.characters.filter(c=>c.group==="main").length} main · ${dr.characters.filter(c=>c.group!=="main").length} bench${n?` · ${n} unsaved`:""}`;
   return `<details class="picker" id="raid-roster"${store.get("pkOpen",true)?" open":""}><summary>Raid roster <span class="ok" style="text-transform:none;letter-spacing:0;font-weight:400">— ${counts}</span></summary><div class="pk">
-    <div class="note">Move raiders with the <b>Spot</b> column in the Raiders table, and add new ones from the guild roster below. Changes stay in this browser until you copy the new <code>roster.json</code> into the repo.</div>
+    <div class="note">Move raiders with the <b>Spot</b> column in the Raiders table, and add new ones from the guild roster below. Changes stay in this browser until you save them.</div>
     ${team?`<h2 style="margin-top:10px">Added, waiting for the next fetch</h2><div class="list"><table><thead><tr><th>Character</th><th>Class</th><th class="num">Lvl</th><th>Spot</th></tr></thead><tbody>${team}</tbody></table></div>`:""}
-    <div class="bar" style="margin-top:10px"><button id="pkCopy">Copy roster.json</button>
-      <a href="${REPO}/edit/main/roster.json" target="_blank" rel="noopener">Open roster.json on GitHub to paste it</a>
-      <button id="pkReset">Undo my changes</button></div>
-    <details style="margin-top:6px"><summary class="ok" style="cursor:pointer">Show roster.json</summary><textarea id="pkOut" readonly>${esc(JSON.stringify(dr,null,2))}</textarea></details>
+    <div class="bar" style="margin-top:10px">${n?saveButtons("pk"):""}<button id="pkReset">Undo my changes</button></div>
+    <details style="margin-top:6px"><summary class="ok" style="cursor:pointer;font-size:12px">Copy and paste by hand instead</summary>
+      <textarea id="pkOut" readonly>${esc(JSON.stringify(dr,null,2))}</textarea>
+      <div class="bar" style="margin-top:8px"><button id="pkCopy">Copy roster.json</button>
+      <a href="${REPO}/edit/main/roster.json" target="_blank" rel="noopener">Open roster.json on GitHub to paste it</a></div></details>
     <h2 style="margin-top:18px">Add from guild roster</h2>
     ${guildPart}
-    <div class="note">After committing, the next fetch (every 4 hours, or run it by hand) moves them on the dashboard and pulls new raiders' gear.</div>
+    <div class="note">Saving starts a fetch right away, which moves raiders on the dashboard and pulls new raiders' gear.</div>
   </div></details>`;
 }
 
@@ -425,6 +491,17 @@ function bind(){
   }));
   on("ilCopy","click",async()=>{const t=document.getElementById("ilOut");try{await navigator.clipboard.writeText(t.value)}catch(e){t.select();try{document.execCommand("copy")}catch(_){}}
     const b=document.getElementById("ilCopy");b.textContent="Copied";setTimeout(()=>{b.textContent="Copy item-overrides.json"},1500)});
+  on("ilSave","click",()=>doSave("il"));
+  on("pkSave","click",()=>doSave("roster"));
+  on("bannerSave","click",()=>doSave("roster"));
+  on("tokSave","click",async()=>{
+    const v=(document.getElementById("tokIn").value||"").trim(); if(!v) return;
+    store.set("ghToken",v); S.tokMsg="Checking the token…"; render();
+    try{ await gh("roster.json"); S.tokMsg="Token works. Save to GitHub buttons are ready."; }
+    catch(e){ store.set("ghToken",""); S.tokMsg=e.message; }
+    render();
+  });
+  on("tokForget","click",()=>{store.set("ghToken","");S.tokMsg="Token removed from this browser.";render()});
   on("ilClear","click",()=>{S.ilDraft={};store.set("ilDraft",{});render()});
   on("pkFilter","input",e=>{S.pkFilter=e.target.value;const pos=e.target.selectionStart;render();const el=document.getElementById("pkFilter");if(el){el.focus();el.setSelectionRange(pos,pos)}});
   on("pkLevel","change",e=>{S.pkLevel=e.target.value;render()});
