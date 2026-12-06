@@ -117,7 +117,7 @@ const S={
   enchMode:store.get("enchMode","skipHS"),  // all | skipHS
   green:store.get("green",60), yellow:store.get("yellow",55),
   sortKey:"avg", sortDir:-1, open:new Set(),
-  data:null, guild:null, draft:null, overrides:{}, ilDraft:null, pkFilter:"", pkLevel:"55", pkShow:"all"
+  data:null, guild:null, draft:null, overrides:{}, ilDraft:null, pkFilter:"", pkLevel:"55"
 };
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -170,7 +170,7 @@ function render(){
   document.getElementById("meta").innerHTML=
     `Data updated <b class="${stale?"stale":""}">${ago(updated)}</b><br><span>${new Date(updated).toLocaleString()}</span>`;
 
-  app.innerHTML = controls() + tiles(all) + mainTable(all) + heatmap(all) + missing(all) + picker();
+  app.innerHTML = banner() + controls() + tiles(all) + mainTable(all) + heatmap(all) + missing(all) + picker();
   bind();
 }
 
@@ -244,7 +244,7 @@ function row(c,span){
   const pills=(arr,k)=>arr.length?`<div class="pills">${arr.map(s=>`<span class="pill ${k}">${SLOT_SHORT[s]||s}</span>`).join("")}</div>`:`<span class="ok">—</span>`;
   const low=c.lowest?`<span class="${tier(c.lowest.ilvl)}">${c.lowest.ilvl}</span> <span class="ok">${SLOT_SHORT[c.lowest.slot]||c.lowest.slot}</span>`:"—";
   let h=`<tr class="row${open?" open":""}" data-n="${esc(c.name)}">
-    <td><b style="color:${CLASS_COLOR[c.class]||"var(--text)"}">${esc(c.name)}</b></td>
+    <td><b style="color:${CLASS_COLOR[c.class]||"var(--text)"}">${esc(c.name)}</b>${pend(c)}</td>
     <td>${cls(c.class)}</td>
     <td class="num ${c.level>=60?"":"y"}">${c.level??"—"}</td>
     <td class="num il ${tier(c.avgIlvl)}">${c.avgIlvl??"—"}${unk.length?'<span class="u" title="Some items unknown">*</span>':""}</td>
@@ -252,6 +252,12 @@ function row(c,span){
     <td class="${c.lastLogin&&Date.now()-c.lastLogin>7*864e5?"y":""}">${ago(c.lastLogin)}</td></tr>`;
   if(open) h+=`<tr class="detail"><td colspan="${span}">${detail(c)}</td></tr>`;
   return h;
+}
+function pend(c){
+  const d=draft().characters.find(x=>x.name===c.name), now=spotOf(c), next=d?spotOf(d):"none";
+  if(now===next) return "";
+  const lbl=next==="none"?"→ removed":"→ "+(SPOTS.find(([v])=>v===next)||[,""])[1];
+  return ` <span class="pill warn">${esc(lbl)}</span>`;
 }
 function detail(c){
   const en=new Set(enchList(c));
@@ -264,7 +270,9 @@ function detail(c){
       ${en.has(s)?' <span class="pill bad">no enchant</span>':""}${it.ilvl==null?` <span class="pill unk">id ${it.id}</span>`:""}</div></div>`;
   }).join("");
   return `<div class="slots">${cells}</div>
-    <div class="note"><a href="${ARMORY(c.name)}" target="_blank" rel="noopener">Blizzard armory</a> · ${esc(c.guild||"")} · ${c.group==="main"?"Main":"Bench"} ${esc(c.role)}</div>`;
+    <div class="bar" style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:10px">
+      <label class="ok" style="font-size:12px">Move to ${spotSelect(c.name,spotOf(draft().characters.find(d=>d.name===c.name)),false)}</label>
+      <span class="note" style="margin:0"><a href="${ARMORY(c.name)}" target="_blank" rel="noopener">Blizzard armory</a> · ${esc(c.guild||"")}</span></div>`;
 }
 
 function heatmap(all){
@@ -314,7 +322,7 @@ function missing(all){
       <td class="pc" title="${esc(i.who.join(", "))}">${i.who.length} · <span class="ok">${esc(i.who.slice(0,3).join(", "))}${i.who.length>3?"…":""}</span></td>
       <td><input class="il-in" type="number" min="1" max="200" inputmode="numeric" data-il="${i.id}" value="${esc(v)}" placeholder="ilvl"></td>
       <td>${saved!=null?'<span class="pill warn">in file, next fetch</span>':""}</td></tr>`}).join("");
-  return `<details class="picker"${store.get("ilOpen",true)?" open":""}><summary>Missing item levels <span class="ok" style="text-transform:none;letter-spacing:0;font-weight:400">— ${items.length} items${pending?`, ${pending} waiting for the next fetch`:""}</span></summary><div class="pk">
+  return `<details class="picker" id="missing-ilvl"${store.get("ilOpen",true)?" open":""}><summary>Missing item levels <span class="ok" style="text-transform:none;letter-spacing:0;font-weight:400">— ${items.length} items${pending?`, ${pending} waiting for the next fetch`:""}</span></summary><div class="pk">
     ${items.length?`<div class="note">These items aren't in Blizzard's item database, so they're left out of averages. Click an item to open it on Wowhead, type the Item Level from its tooltip, then copy the file below into <code>item-overrides.json</code>. Most-worn items are at the top. What you type stays in this browser until you copy it.</div>
     <div class="list"><table class="mi"><thead><tr><th>Item</th><th>ID</th><th>Slot</th><th>Worn by</th><th>Item level</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>
     <h2 style="margin-top:16px">New item-overrides.json <span class="ok" id="ilCount" style="text-transform:none;letter-spacing:0;font-weight:400">${filled} typed here</span></h2>
@@ -336,33 +344,65 @@ function draft(){
   }
   return S.draft;
 }
+const SPOTS=[["main:tank","Tank"],["main:heal","Healer"],["main:melee","Melee"],["main:ranged","Ranged"],
+  ["bench:tank","Bench · tank"],["bench:heal","Bench · healer"],["bench:melee","Bench · melee"],["bench:ranged","Bench · ranged"]];
+const spotOf=c=>c?`${c.group==="main"?"main":"bench"}:${c.role}`:"none";
+function spotSelect(name,cur,withNone){
+  const o=(v,l)=>`<option value="${v}"${v===cur?" selected":""}>${l}</option>`;
+  return `<select data-spot data-n="${esc(name)}">${withNone?o("none","Not tracked"):""}${SPOTS.map(([v,l])=>o(v,l)).join("")}${withNone?"":o("none","Remove from roster")}</select>`;
+}
+function liveSpots(){ return new Map((S.data.characters||[]).map(c=>[c.name,spotOf(c)])); }
+function rosterChanges(){
+  const live=liveSpots(), dr=new Map(draft().characters.map(c=>[c.name,spotOf(c)]));
+  let n=0; for(const [k,v] of dr) if(live.get(k)!==v) n++;
+  for(const k of live.keys()) if(!dr.has(k)) n++;
+  return n;
+}
+function setSpot(name,v){
+  const dr=draft(), i=dr.characters.findIndex(c=>c.name===name);
+  if(v==="none"){ if(i>=0) dr.characters.splice(i,1); }
+  else{ const [group,role]=v.split(":"); if(i>=0) Object.assign(dr.characters[i],{group,role}); else dr.characters.push({name,group,role}); }
+  const order=c=>(c.group==="main"?0:10)+ROLES.findIndex(([r])=>r===c.role);
+  dr.characters.sort((a,b)=>order(a)-order(b));
+  store.set("draft",dr);
+}
+function banner(){
+  const n=rosterChanges();
+  return n?`<div class="err" style="margin-bottom:14px;background:#2a2312;border-color:#6a5420;color:#f0cf73">${n} roster change${n>1?"s":""} not saved yet. <a href="#raid-roster">Copy the new roster.json</a> into the repo to keep ${n>1?"them":"it"}.</div>`:"";
+}
 function picker(){
-  if(!S.guild) return `<details class="picker"><summary>Roster picker</summary><div class="pk"><div class="note">Guild roster isn't available in this copy of the page. It's in the live version on the repo.</div></div></details>`;
-  const dr=draft(), tracked=new Map(dr.characters.map(c=>[c.name,c]));
-  const f=S.pkFilter.toLowerCase(), minL=+S.pkLevel;
-  let mem=S.guild.filter(m=>(!f||m.name.toLowerCase().includes(f))&&m.level>=minL);
-  if(S.pkShow==="tracked") mem=mem.filter(m=>tracked.has(m.name));
-  if(S.pkShow==="untracked") mem=mem.filter(m=>!tracked.has(m.name));
-  mem.sort((a,b)=>(tracked.has(b.name)-tracked.has(a.name))||b.level-a.level||a.name.localeCompare(b.name));
-  const o=(v,cur,l)=>`<option value="${v}"${v===cur?" selected":""}>${l}</option>`;
-  const rows=mem.map(m=>{const t=tracked.get(m.name);const g=t?t.group:"none";
-    return `<tr><td><span style="color:${CLASS_COLOR[m.cls]||"var(--text)"}">${esc(m.name)}</span></td><td>${cls(m.cls)}</td><td class="num">${m.level}</td><td class="num">${m.rank}</td>
-      <td><select data-pk="group" data-n="${esc(m.name)}">${o("none",g,"Not tracked")}${o("main",g,"Main")}${o("bench",g,"Bench")}</select></td>
-      <td><select data-pk="role" data-n="${esc(m.name)}"${t?"":" disabled"}>${ROLES.map(([r])=>o(r,t?.role||"melee",ROLE_ONE[r])).join("")}</select></td></tr>`}).join("");
-  const counts=`${dr.characters.filter(c=>c.group==="main").length} main · ${dr.characters.filter(c=>c.group!=="main").length} bench`;
-  return `<details class="picker"${store.get("pkOpen",false)?" open":""}><summary>Roster picker <span class="ok" style="text-transform:none;letter-spacing:0;font-weight:400">— ${counts}</span></summary><div class="pk">
-    <div class="note">Pick who CysAudit tracks from the ${S.guild.length}-member guild roster. Changes stay in this browser until you copy the new <code>roster.json</code> into the repo; the next fetch (every 4 hours, or run it by hand) pulls their gear.</div>
-    <div class="bar">
+  const dr=draft(), tracked=new Map(dr.characters.map(c=>[c.name,c])), live=liveSpots();
+  const info=new Map(); for(const m of S.guild||[]) info.set(m.name,{cls:m.cls,level:m.level});
+  for(const c of S.data.characters||[]) info.set(c.name,{cls:c.class,level:c.level});
+  const n=rosterChanges();
+  const team=dr.characters.map(c=>{const i=info.get(c.name)||{};const ch=live.get(c.name)!==spotOf(c);
+    return `<tr><td><span style="color:${CLASS_COLOR[i.cls]||"var(--text)"}">${esc(c.name)}</span>${ch?` <span class="pill warn">${live.has(c.name)?"moved":"new"}</span>`:""}</td>
+      <td>${i.cls?cls(i.cls):'<span class="ok">—</span>'}</td><td class="num">${i.level??"—"}</td><td>${spotSelect(c.name,spotOf(c),false)}</td></tr>`}).join("");
+  const removed=[...live.keys()].filter(k=>!tracked.has(k));
+  const remRows=removed.map(k=>`<tr><td><span class="ok" style="text-decoration:line-through">${esc(k)}</span> <span class="pill bad">removed</span></td><td></td><td></td><td>${spotSelect(k,"none",true)}</td></tr>`).join("");
+  let guildPart='<div class="note">Guild roster isn\'t available in this copy of the page.</div>';
+  if(S.guild){
+    const f=S.pkFilter.toLowerCase(), minL=+S.pkLevel;
+    let mem=S.guild.filter(m=>!tracked.has(m.name)&&(!f||m.name.toLowerCase().includes(f))&&m.level>=minL);
+    mem.sort((a,b)=>b.level-a.level||a.name.localeCompare(b.name));
+    const o=(v,cur,l)=>`<option value="${v}"${v===cur?" selected":""}>${l}</option>`;
+    const rows=mem.map(m=>`<tr><td><span style="color:${CLASS_COLOR[m.cls]||"var(--text)"}">${esc(m.name)}</span></td><td>${cls(m.cls)}</td><td class="num">${m.level}</td><td class="num">${m.rank}</td><td>${spotSelect(m.name,"none",true)}</td></tr>`).join("");
+    guildPart=`<div class="bar">
       <label class="ok" style="display:flex;flex-direction:column;gap:3px;font-size:12px">Search<input type="text" id="pkFilter" value="${esc(S.pkFilter)}" placeholder="Name"></label>
-      <label class="ok" style="display:flex;flex-direction:column;gap:3px;font-size:12px">Minimum level<select id="pkLevel">${["1","40","50","55","58","60"].map(v=>o(v,S.pkLevel,v==="1"?"Any":v+"+")).join("")}</select></label>
-      <label class="ok" style="display:flex;flex-direction:column;gap:3px;font-size:12px">Show<select id="pkShow">${o("all",S.pkShow,"Everyone")}${o("tracked",S.pkShow,"Tracked only")}${o("untracked",S.pkShow,"Not tracked")}</select></label>
-      <button id="pkReset">Reset to current roster</button>
-    </div>
-    <div class="list"><table><thead><tr><th>Character</th><th>Class</th><th class="num">Lvl</th><th class="num">Rank</th><th>Group</th><th>Role</th></tr></thead><tbody>${rows||'<tr><td colspan="6" class="ok">No members match.</td></tr>'}</tbody></table></div>
-    <h2 style="margin-top:16px">New roster.json</h2>
-    <textarea id="pkOut" readonly>${esc(JSON.stringify(dr,null,2))}</textarea>
-    <div class="bar" style="margin-top:8px"><button id="pkCopy">Copy roster.json</button>
-      <a href="${REPO}/edit/main/roster.json" target="_blank" rel="noopener">Open roster.json on GitHub to paste it</a></div>
+      <label class="ok" style="display:flex;flex-direction:column;gap:3px;font-size:12px">Minimum level<select id="pkLevel">${["1","40","50","55","58","60"].map(v=>o(v,S.pkLevel,v==="1"?"Any":v+"+")).join("")}</select></label></div>
+      <div class="list" style="max-height:300px"><table><thead><tr><th>Character</th><th>Class</th><th class="num">Lvl</th><th class="num">Rank</th><th>Add as</th></tr></thead><tbody>${rows||'<tr><td colspan="5" class="ok">No members match.</td></tr>'}</tbody></table></div>`;
+  }
+  const counts=`${dr.characters.filter(c=>c.group==="main").length} main · ${dr.characters.filter(c=>c.group!=="main").length} bench${n?` · ${n} unsaved`:""}`;
+  return `<details class="picker" id="raid-roster"${store.get("pkOpen",true)?" open":""}><summary>Raid roster <span class="ok" style="text-transform:none;letter-spacing:0;font-weight:400">— ${counts}</span></summary><div class="pk">
+    <div class="note">Move raiders between roles and the bench with the Spot dropdown, or open a raider in the table above and use <b>Move to</b>. Changes stay in this browser until you copy the new <code>roster.json</code> into the repo.</div>
+    <div class="list"><table><thead><tr><th>Character</th><th>Class</th><th class="num">Lvl</th><th>Spot</th></tr></thead><tbody>${team}${remRows}</tbody></table></div>
+    <div class="bar" style="margin-top:10px"><button id="pkCopy">Copy roster.json</button>
+      <a href="${REPO}/edit/main/roster.json" target="_blank" rel="noopener">Open roster.json on GitHub to paste it</a>
+      <button id="pkReset">Undo my changes</button></div>
+    <details style="margin-top:6px"><summary class="ok" style="cursor:pointer">Show roster.json</summary><textarea id="pkOut" readonly>${esc(JSON.stringify(dr,null,2))}</textarea></details>
+    <h2 style="margin-top:18px">Add from guild roster</h2>
+    ${guildPart}
+    <div class="note">After committing, the next fetch (every 4 hours, or run it by hand) moves them on the dashboard and pulls new raiders' gear.</div>
   </div></details>`;
 }
 
@@ -377,9 +417,9 @@ function bind(){
     const k=th.dataset.k; if(S.sortKey===k) S.sortDir*=-1; else {S.sortKey=k;S.sortDir=["name","cls"].includes(k)?1:-1;} render();}));
   document.querySelectorAll("#main tr.row").forEach(tr=>tr.addEventListener("click",e=>{
     if(e.target.closest("a")) return; const n=tr.dataset.n; S.open.has(n)?S.open.delete(n):S.open.add(n); render();}));
-  const dets=document.querySelectorAll("details.picker");
-  if(dets[0]) dets[0].addEventListener("toggle",()=>store.set("ilOpen",dets[0].open));
-  if(dets[1]) dets[1].addEventListener("toggle",()=>store.set("pkOpen",dets[1].open));
+  const ilD=document.getElementById("missing-ilvl"), pkD=document.getElementById("raid-roster");
+  if(ilD) ilD.addEventListener("toggle",()=>store.set("ilOpen",ilD.open));
+  if(pkD) pkD.addEventListener("toggle",()=>store.set("pkOpen",pkD.open));
   document.querySelectorAll("input[data-il]").forEach(inp=>inp.addEventListener("input",()=>{
     const dr=ilDraft(); dr[inp.dataset.il]=inp.value.trim(); store.set("ilDraft",dr);
     const out=document.getElementById("ilOut"); if(out) out.value=JSON.stringify(mergedOverrides(),null,2);
@@ -390,19 +430,13 @@ function bind(){
   on("ilClear","click",()=>{S.ilDraft={};store.set("ilDraft",{});render()});
   on("pkFilter","input",e=>{S.pkFilter=e.target.value;const pos=e.target.selectionStart;render();const el=document.getElementById("pkFilter");if(el){el.focus();el.setSelectionRange(pos,pos)}});
   on("pkLevel","change",e=>{S.pkLevel=e.target.value;render()});
-  on("pkShow","change",e=>{S.pkShow=e.target.value;render()});
   on("pkReset","click",()=>{S.draft=null;store.set("draft",null);render()});
   on("pkCopy","click",async()=>{const t=document.getElementById("pkOut");try{await navigator.clipboard.writeText(t.value)}catch(e){t.select();try{document.execCommand("copy")}catch(_){}}
     const b=document.getElementById("pkCopy");b.textContent="Copied";setTimeout(()=>{b.textContent="Copy roster.json"},1500)});
-  document.querySelectorAll("select[data-pk]").forEach(sel=>sel.addEventListener("change",()=>{
-    const dr=draft(), n=sel.dataset.n, i=dr.characters.findIndex(c=>c.name===n);
-    if(sel.dataset.pk==="group"){
-      if(sel.value==="none"){ if(i>=0) dr.characters.splice(i,1); }
-      else if(i>=0) dr.characters[i].group=sel.value;
-      else dr.characters.push({name:n,group:sel.value,role:"melee"});
-    } else if(i>=0) dr.characters[i].role=sel.value;
-    store.set("draft",dr); render();
-  }));
+  document.querySelectorAll("select[data-spot]").forEach(sel=>{
+    sel.addEventListener("click",e=>e.stopPropagation());
+    sel.addEventListener("change",()=>{setSpot(sel.dataset.n,sel.value);render()});
+  });
 }
 
 load();
