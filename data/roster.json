@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T13:23:31.554Z",
+  "updated": "2026-12-06T14:03:06.477Z",
   "region": "us",
-  "raidAvg": 56.5,
+  "raidAvg": 56,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -540,15 +540,18 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796519564000,
-      "avgIlvl": 59.5,
+      "lastLogin": 1796564473000,
+      "avgIlvl": 54.6,
       "lowest": {
-        "slot": "SHOULDER",
-        "ilvl": 52,
-        "name": "Earthslag Shoulders"
+        "slot": "HANDS",
+        "ilvl": 40,
+        "name": "Prefect's Gauntlet"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [],
+      "unknownIlvlSlots": [
+        "BACK",
+        "MAIN_HAND"
+      ],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
@@ -562,10 +565,10 @@
       ],
       "slots": {
         "HEAD": {
-          "name": "Grand Crusader's Helm",
-          "id": 18718,
+          "name": "Helm of the New Moon",
+          "id": 22407,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 61,
           "enchanted": false,
           "inventoryType": "HEAD"
         },
@@ -578,10 +581,10 @@
           "inventoryType": "NECK"
         },
         "SHOULDER": {
-          "name": "Earthslag Shoulders",
-          "id": 11632,
+          "name": "Prefect's Pauldrons",
+          "id": 250579,
           "quality": "RARE",
-          "ilvl": 52,
+          "ilvl": 47,
           "enchanted": false,
           "inventoryType": "SHOULDER"
         },
@@ -594,50 +597,50 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Blessed Plate Chest",
-          "id": 250594,
-          "quality": "UNCOMMON",
-          "ilvl": 61,
+          "name": "Robes of the Exalted",
+          "id": 13346,
+          "quality": "RARE",
+          "ilvl": 63,
           "enchanted": false,
-          "inventoryType": "CHEST"
+          "inventoryType": "ROBE"
         },
         "WAIST": {
-          "name": "Lightforge Belt",
-          "id": 16723,
+          "name": "Prefect's Waistguard",
+          "id": 250574,
           "quality": "RARE",
-          "ilvl": 58,
+          "ilvl": 55,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
         "LEGS": {
-          "name": "Lightforge Legplates",
-          "id": 16728,
+          "name": "Jinxed Hoodoo Kilt",
+          "id": 9474,
           "quality": "RARE",
-          "ilvl": 61,
+          "ilvl": 49,
           "enchanted": false,
           "inventoryType": "LEGS"
         },
         "FEET": {
-          "name": "Lightforge Boots",
-          "id": 16725,
+          "name": "Prefect's Sabatons",
+          "id": 250564,
           "quality": "RARE",
-          "ilvl": 59,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Vambraces of the Sadist",
-          "id": 13400,
+          "name": "Prefect's Wristguards",
+          "id": 250584,
           "quality": "RARE",
-          "ilvl": 59,
+          "ilvl": 50,
           "enchanted": false,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Theramore Defender's Gauntlets",
-          "id": 279825,
-          "quality": "UNCOMMON",
-          "ilvl": 55,
+          "name": "Prefect's Gauntlet",
+          "id": 250569,
+          "quality": "RARE",
+          "ilvl": 40,
           "enchanted": false,
           "inventoryType": "HAND"
         },
@@ -650,10 +653,10 @@
           "inventoryType": "FINGER"
         },
         "FINGER_2": {
-          "name": "Jereman's Bauble",
-          "id": 275738,
+          "name": "Chivalrous Signet",
+          "id": 20505,
           "quality": "RARE",
-          "ilvl": 61,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
@@ -674,20 +677,28 @@
           "inventoryType": "TRINKET"
         },
         "BACK": {
-          "name": "Pale Moon Cloak",
-          "id": 18734,
+          "name": "Soulwoven Drape",
+          "id": 276072,
           "quality": "RARE",
-          "ilvl": 62,
+          "ilvl": null,
           "enchanted": false,
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
-          "name": "Demonshear",
-          "id": 13348,
+          "name": "Masterwork Crimson Hammer",
+          "id": 276404,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": null,
           "enchanted": false,
-          "inventoryType": "TWOHWEAPON"
+          "inventoryType": "WEAPONMAINHAND"
+        },
+        "OFF_HAND": {
+          "name": "Sunderbark Vigil",
+          "id": 276754,
+          "quality": "RARE",
+          "ilvl": 55,
+          "enchanted": false,
+          "inventoryType": "SHIELD"
         },
         "RANGED": {
           "name": "Libram of Divinity",
@@ -1432,17 +1443,14 @@
       "spec": null,
       "guild": "Forever In Exile",
       "lastLogin": 1796534143000,
-      "avgIlvl": 48.7,
+      "avgIlvl": 48.3,
       "lowest": {
         "slot": "RANGED",
         "ilvl": 16,
         "name": "Idol of Shifting Tides"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [
-        "MAIN_HAND",
-        "OFF_HAND"
-      ],
+      "unknownIlvlSlots": [],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
@@ -1575,7 +1583,7 @@
           "name": "Grove Subjugator's Blade",
           "id": 287034,
           "quality": "RARE",
-          "ilvl": null,
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "WEAPON"
         },
@@ -1583,7 +1591,7 @@
           "name": "Raptor's Gaze",
           "id": 273027,
           "quality": "RARE",
-          "ilvl": null,
+          "ilvl": 31,
           "enchanted": false,
           "inventoryType": "HOLDABLE"
         },
@@ -2078,16 +2086,14 @@
       "spec": null,
       "guild": "Forever In Exile",
       "lastLogin": 1796543593000,
-      "avgIlvl": 48.9,
+      "avgIlvl": 49.3,
       "lowest": {
         "slot": "SHOULDER",
         "ilvl": 36,
         "name": "Berylline Pads"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [
-        "WRIST"
-      ],
+      "unknownIlvlSlots": [],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
@@ -2167,7 +2173,7 @@
           "name": "Verek's Loyal Wraps",
           "id": 276884,
           "quality": "RARE",
-          "ilvl": null,
+          "ilvl": 56,
           "enchanted": false,
           "inventoryType": "WRIST"
         },
