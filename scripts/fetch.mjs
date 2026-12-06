@@ -63,15 +63,32 @@ function slugify(name) {
   return encodeURIComponent(name.trim().toLowerCase().replace(/\s+/g, "-"));
 }
 
+const itemErrors = [];
+async function getJson(url) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
+    if (res.ok) return res.json();
+    if (res.status === 429 || res.status >= 500) { await new Promise((r) => setTimeout(r, 1000 * (attempt + 1))); continue; }
+    return { error: res.status };
+  }
+  return { error: "retries" };
+}
+
 async function itemLevel(item) {
   if (item.level?.value) return item.level.value; // if Blizzard still sends it
   const id = item.item?.id;
   if (!id) return null;
-  if (cache[id] !== undefined) return cache[id];
-  const data = await api(`/data/wow/item/${id}`, STATIC_NS);
-  const lvl = data.error ? null : (data.level ?? null);
-  cache[id] = lvl;
-  return lvl;
+  if (cache[id] != null) return cache[id];
+  // Try the exact versioned link Blizzard gives first, then the plain alias.
+  const urls = [];
+  if (item.item?.key?.href) urls.push(item.item.key.href + "&locale=en_US");
+  urls.push(`${API}/data/wow/item/${id}?namespace=${STATIC_NS}&locale=en_US`);
+  for (const url of urls) {
+    const data = await getJson(url);
+    if (!data.error && data.level != null) { cache[id] = data.level; return data.level; }
+    itemErrors.push({ id, name: item.name?.en_US ?? item.name, url: url.replace(/access_token=[^&]*/, ""), error: data.error ?? "no level field", keys: data.error ? undefined : Object.keys(data) });
+  }
+  return null;
 }
 
 const results = [];
@@ -144,4 +161,6 @@ const raidAvg = main.length ? Math.round((main.reduce((a, r) => a + r.avgIlvl, 0
 
 await writeFile(new URL("roster.json", DATA), JSON.stringify({ updated: new Date().toISOString(), region, raidAvg, characters: results }, null, 2));
 await writeFile(CACHE_FILE, JSON.stringify(cache, null, 2));
+await writeFile(new URL("item-errors.json", RAW), JSON.stringify(itemErrors, null, 2));
+if (itemErrors.length) console.log(`Item lookups that failed: ${itemErrors.length} (see data/raw/item-errors.json)`);
 console.log(`Raid average (main roster): ${raidAvg}`);
