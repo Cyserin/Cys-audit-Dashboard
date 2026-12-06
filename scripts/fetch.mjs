@@ -34,6 +34,9 @@ const ENCHANT_SLOTS = ["HEAD", "SHOULDER", "BACK", "CHEST", "WRIST", "HANDS", "L
 await mkdir(RAW, { recursive: true });
 
 let cache = {};
+// Hand-entered item levels for items Blizzard's API can't find: { "itemId": ilvl }
+let overrides = {};
+try { overrides = JSON.parse(await readFile(new URL("item-overrides.json", ROOT), "utf8")); } catch {}
 try { cache = JSON.parse(await readFile(CACHE_FILE, "utf8")); } catch {}
 
 async function getToken() {
@@ -78,15 +81,20 @@ async function itemLevel(item) {
   if (item.level?.value) return item.level.value; // if Blizzard still sends it
   const id = item.item?.id;
   if (!id) return null;
+  if (overrides[id] != null) return overrides[id];
   if (cache[id] != null) return cache[id];
   // Try the exact versioned link Blizzard gives first, then the plain alias.
   const urls = [];
   if (item.item?.key?.href) urls.push(item.item.key.href + "&locale=en_US");
   urls.push(`${API}/data/wow/item/${id}?namespace=${STATIC_NS}&locale=en_US`);
+  // Fallbacks: Forever's item database is missing many items, but most
+  // Forever items share IDs with Classic Era / Season of Discovery.
+  urls.push(`${API}/data/wow/item/${id}?namespace=static-classic1x-${region}&locale=en_US`);
+  urls.push(`${API}/data/wow/item/${id}?namespace=static-classic-${region}&locale=en_US`);
   for (const url of urls) {
     const data = await getJson(url);
     if (!data.error && data.level != null) { cache[id] = data.level; return data.level; }
-    itemErrors.push({ id, name: item.name?.en_US ?? item.name, url: url.replace(/access_token=[^&]*/, ""), error: data.error ?? "no level field", keys: data.error ? undefined : Object.keys(data) });
+    if (url === urls[urls.length - 1]) itemErrors.push({ id, name: item.name?.en_US ?? item.name, url: url.replace(/access_token=[^&]*/, ""), error: data.error ?? "no level field", keys: data.error ? undefined : Object.keys(data) });
   }
   return null;
 }
