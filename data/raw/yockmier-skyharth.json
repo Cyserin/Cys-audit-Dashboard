@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 49,
-    "experience": 13935,
+    "experience": 66012,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/yockmier-skyharth/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/yockmier-skyharth/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796486489000,
+    "last_login_timestamp": 1796644915000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/yockmier-skyharth/specializations?namespace=profile-forever-us"
     },
@@ -219,33 +219,33 @@
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 46,
+          "display_string": "Durability 46 / 50"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9641?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17772?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9641
+          "id": 17772
         },
         "slot": {
           "type": "NECK",
           "name": "Neck"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Lifeblood Amulet",
+        "name": "Zealous Shadowshard Pendant",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9641?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17772?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9641
+          "id": 17772
         },
         "item_class": {
           "key": {
@@ -272,29 +272,29 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
             },
             "value": 14,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+14 Attack Power",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "HEALTH_REGEN",
-              "name": "Health Per 5 Sec."
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
             },
-            "value": 8,
-            "is_equip_bonus": true,
+            "value": 6,
             "display": {
-              "display_string": "+8 Health Per 5 Sec.",
+              "display_string": "+6 Shadow Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -305,18 +305,12 @@
           }
         ],
         "sell_price": {
-          "value": 11217,
+          "value": 6001,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "12",
-            "copper": "17"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 45,
-            "display_string": "Requires Level 45"
+            "gold": "0",
+            "silver": "60",
+            "copper": "1"
           }
         },
         "is_subclass_hidden": true
@@ -445,8 +439,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 57,
+          "display_string": "Durability 57 / 60"
         }
       },
       {
@@ -637,16 +631,16 @@
           }
         },
         "durability": {
-          "value": 84,
-          "display_string": "Durability 84 / 85"
+          "value": 78,
+          "display_string": "Durability 78 / 85"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279854?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17778?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279854
+          "id": 17778
         },
         "slot": {
           "type": "WAIST",
@@ -658,12 +652,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Twilight Initiate's Belt",
+        "name": "Sagebrush Girdle",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279854?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17778?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279854
+          "id": 17778
         },
         "item_class": {
           "key": {
@@ -688,9 +682,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 70,
+          "value": 74,
           "display": {
-            "display_string": "70 Armor",
+            "display_string": "74 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -700,6 +694,22 @@
           }
         },
         "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 9,
+            "display": {
+              "display_string": "+9 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "AGILITY",
@@ -715,37 +725,20 @@
                 "a": 1
               }
             }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
           }
         ],
         "sell_price": {
-          "value": 4343,
+          "value": 5503,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "43",
-            "copper": "43"
+            "silver": "55",
+            "copper": "3"
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -890,8 +883,8 @@
           }
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 75"
+          "value": 70,
+          "display_string": "Durability 70 / 75"
         }
       },
       {
@@ -1013,8 +1006,8 @@
           }
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 45"
+          "value": 39,
+          "display_string": "Durability 39 / 45"
         }
       },
       {
@@ -1126,8 +1119,8 @@
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1249,8 +1242,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1355,9 +1348,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/276899?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/2933?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276899
+          "id": 2933
         },
         "slot": {
           "type": "FINGER_2",
@@ -1369,12 +1362,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Knucklebound Thimble",
+        "name": "Seal of Wrynn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/276899?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/2933?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276899
+          "id": 2933
         },
         "item_class": {
           "key": {
@@ -1398,15 +1391,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 8,
+            "value": 4,
             "display": {
-              "display_string": "+8 Stamina",
+              "display_string": "+4 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1417,30 +1411,61 @@
           },
           {
             "type": {
-              "type": "HEALTH_REGEN",
-              "name": "Health Per 5 Sec."
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 9,
-            "is_equip_bonus": true,
+            "value": 3,
             "display": {
-              "display_string": "+9 Health Per 5 Sec.",
+              "display_string": "+3 Agility",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "EXTRA_ARMOR",
-              "name": "Bonus Armor"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 50,
+            "value": 3,
+            "display": {
+              "display_string": "+3 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 3,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+50 Bonus Armor",
+              "display_string": "+3 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1451,12 +1476,12 @@
           }
         ],
         "sell_price": {
-          "value": 4399,
+          "value": 2371,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "43",
-            "copper": "99"
+            "silver": "23",
+            "copper": "71"
           }
         },
         "is_subclass_hidden": true
@@ -1594,9 +1619,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6449?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17739?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6449
+          "id": 17739
         },
         "slot": {
           "type": "BACK",
@@ -1608,12 +1633,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Glowing Lizardscale Cloak",
+        "name": "Grovekeeper's Drape",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6449?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17739?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6449
+          "id": 17739
         },
         "item_class": {
           "key": {
@@ -1638,9 +1663,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 20,
+          "value": 37,
           "display": {
-            "display_string": "20 Armor",
+            "display_string": "37 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1652,12 +1677,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 6,
+            "value": 12,
             "display": {
-              "display_string": "+6 Agility",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1671,9 +1696,9 @@
               "type": "NATURE_RESISTANCE",
               "name": "Nature Resistance"
             },
-            "value": 2,
+            "value": 10,
             "display": {
-              "display_string": "+2 Nature Resistance",
+              "display_string": "+10 Nature Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1683,19 +1708,31 @@
             }
           }
         ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1294786?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Resist Charm 05",
+              "id": 1294786
+            },
+            "description": "Equip: Reduces the hit chance of Charm effects against you by 5%."
+          }
+        ],
         "sell_price": {
-          "value": 765,
+          "value": 9541,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "7",
-            "copper": "65"
+            "silver": "95",
+            "copper": "41"
           }
         },
         "requirements": {
           "level": {
-            "value": 18,
-            "display_string": "Requires Level 18"
+            "value": 47,
+            "display_string": "Requires Level 47"
           }
         },
         "is_subclass_hidden": true
@@ -1806,8 +1843,8 @@
         },
         "description": "That's more like it!",
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 98,
+          "display_string": "Durability 98 / 100"
         }
       },
       {
