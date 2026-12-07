@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796653370000,
+    "last_login_timestamp": 1796673174000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -242,8 +242,8 @@
           }
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 80"
+          "value": 60,
+          "display_string": "Durability 60 / 80"
         }
       },
       {
@@ -603,8 +603,8 @@
           "display_string": "Battlegear of Valor (1/8)"
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 80"
+          "value": 61,
+          "display_string": "Durability 61 / 80"
         }
       },
       {
@@ -796,8 +796,8 @@
           }
         },
         "durability": {
-          "value": 105,
-          "display_string": "Durability 105 / 135"
+          "value": 104,
+          "display_string": "Durability 104 / 135"
         }
       },
       {
@@ -1060,8 +1060,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 45"
+          "value": 31,
+          "display_string": "Durability 31 / 45"
         }
       },
       {
@@ -1351,8 +1351,8 @@
           }
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 65"
+          "value": 45,
+          "display_string": "Durability 45 / 65"
         }
       },
       {
@@ -1615,8 +1615,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 45"
+          "value": 30,
+          "display_string": "Durability 30 / 45"
         }
       },
       {
@@ -1897,8 +1897,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 55"
+          "value": 41,
+          "display_string": "Durability 41 / 55"
         }
       },
       {
@@ -2407,21 +2407,21 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/6660?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12940
+          "id": 6660
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Weapon Chain - Immune Disarm",
+            "display_string": "Enchanted: Recovery",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/6041?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273628?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Steel Weapon Chain",
-              "id": 6041
+              "name": "Enchant Weapon - Recovery",
+              "id": 273628
             },
-            "enchantment_id": 37,
+            "enchantment_id": 8721,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -2433,17 +2433,16 @@
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Dal'Rend's Sacred Charge",
+        "name": "Julie's Dagger",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12940?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/6660?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12940
+          "id": 6660
         },
         "item_class": {
           "key": {
@@ -2454,128 +2453,68 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Sword",
-          "id": 7
+          "name": "Dagger",
+          "id": 15
         },
         "inventory_type": {
-          "type": "WEAPONMAINHAND",
-          "name": "Main Hand"
+          "type": "WEAPON",
+          "name": "One-Hand"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "weapon": {
           "damage": {
-            "min_value": 81,
-            "max_value": 151,
-            "display_string": "81 - 151 Damage",
+            "min_value": 33,
+            "max_value": 62,
+            "display_string": "33 - 62 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2800,
-            "display_string": "Speed 2.80"
+            "value": 1300,
+            "display_string": "Speed 1.30"
           },
           "dps": {
-            "value": 41.42857,
-            "display_string": "(41.4 damage per second)"
+            "value": 36.53846,
+            "display_string": "(36.5 damage per second)"
           }
         },
-        "stats": [
+        "spells": [
           {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/8348?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Julie's Blessing",
+              "id": 8348
             },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 14,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+14 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
+            "description": "Chance on hit: Heals wielder of 78 damage over 12 sec."
           }
         ],
         "sell_price": {
-          "value": 57582,
+          "value": 36157,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "5",
-            "silver": "75",
-            "copper": "82"
+            "gold": "3",
+            "silver": "61",
+            "copper": "57"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 50,
+            "display_string": "Requires Level 50"
           }
         },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Dal'Rend's Arms",
-            "id": 41
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Dal'Rend's Sacred Charge",
-                "id": 12940
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Dal'Rend's Tribal Guardian",
-                "id": 12939
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(2) Set: +50 Attack Power.",
-              "required_count": 2
-            }
-          ],
-          "display_string": "Dal'Rend's Arms (1/2)"
-        },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 90"
+          "value": 60,
+          "display_string": "Durability 60 / 65"
         }
       },
       {
@@ -2732,8 +2671,8 @@
           }
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 100"
+          "value": 67,
+          "display_string": "Durability 67 / 100"
         }
       },
       {
@@ -3198,43 +3137,6 @@
           }
         ],
         "display_string": "Battlegear of Heroism (3/8)"
-      },
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Dal'Rend's Arms",
-          "id": 41
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Dal'Rend's Sacred Charge",
-              "id": 12940
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Dal'Rend's Tribal Guardian",
-              "id": 12939
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +50 Attack Power.",
-            "required_count": 2
-          }
-        ],
-        "display_string": "Dal'Rend's Arms (1/2)"
       }
     ]
   }

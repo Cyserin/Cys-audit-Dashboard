@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T15:14:24.822Z",
+  "updated": "2026-12-07T21:50:24.647Z",
   "region": "us",
-  "raidAvg": 57.5,
+  "raidAvg": 57.4,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -11,8 +11,8 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796618713000,
-      "avgIlvl": 60,
+      "lastLogin": 1796663203000,
+      "avgIlvl": 59.7,
       "lowest": {
         "slot": "BACK",
         "ilvl": 52,
@@ -26,6 +26,7 @@
         "BACK",
         "CHEST",
         "WRIST",
+        "HANDS",
         "MAIN_HAND"
       ],
       "slots": {
@@ -70,10 +71,10 @@
           "inventoryType": "CHEST"
         },
         "WAIST": {
-          "name": "Lightforge Belt",
-          "id": 16723,
+          "name": "Soulforge Waistguard",
+          "id": 226986,
           "quality": "RARE",
-          "ilvl": 58,
+          "ilvl": 65,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
@@ -102,11 +103,11 @@
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Lightforge Gauntlets",
-          "id": 16724,
-          "quality": "RARE",
-          "ilvl": 59,
-          "enchanted": true,
+          "name": "Soulforge Handguards",
+          "id": 226990,
+          "quality": "EPIC",
+          "ilvl": 55,
+          "enchanted": false,
           "inventoryType": "HAND"
         },
         "FINGER_1": {
@@ -126,10 +127,10 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Seal of the Dawn",
-          "id": 13209,
+          "name": "Fingerbreaker Stamp",
+          "id": 276743,
           "quality": "RARE",
-          "ilvl": 61,
+          "ilvl": 53,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -191,8 +192,8 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796653370000,
-      "avgIlvl": 61,
+      "lastLogin": 1796673174000,
+      "avgIlvl": 60.5,
       "lowest": {
         "slot": "TRINKET_2",
         "ilvl": 52,
@@ -329,12 +330,12 @@
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
-          "name": "Dal'Rend's Sacred Charge",
-          "id": 12940,
+          "name": "Julie's Dagger",
+          "id": 6660,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 55,
           "enchanted": true,
-          "inventoryType": "WEAPONMAINHAND"
+          "inventoryType": "WEAPON"
         },
         "OFF_HAND": {
           "name": "Husk of Nerub'enkan",
@@ -549,8 +550,8 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796652406000,
-      "avgIlvl": 59.7,
+      "lastLogin": 1796664743000,
+      "avgIlvl": 59.9,
       "lowest": {
         "slot": "SHOULDER",
         "ilvl": 52,
@@ -635,18 +636,18 @@
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Lightforge Bracers",
-          "id": 16722,
+          "name": "Soulforge Bracers",
+          "id": 226970,
           "quality": "RARE",
-          "ilvl": 57,
+          "ilvl": 65,
           "enchanted": false,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Heartflame Gauntlets",
-          "id": 280028,
+          "name": "Lightforge Gauntlets",
+          "id": 16724,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 59,
           "enchanted": false,
           "inventoryType": "HAND"
         },
@@ -1611,7 +1612,7 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796612884000,
+      "lastLogin": 1796679062000,
       "avgIlvl": 55.9,
       "lowest": {
         "slot": "RANGED",
@@ -1948,7 +1949,7 @@
       "class": "Mage",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796627004000,
+      "lastLogin": 1796675960000,
       "avgIlvl": 61.9,
       "lowest": {
         "slot": "MAIN_HAND",
@@ -3561,19 +3562,23 @@
       "name": "Nemesis Dots",
       "group": "bench",
       "role": "ranged",
-      "level": 43,
+      "level": 44,
       "class": "Warlock",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796617795000,
-      "avgIlvl": 38.5,
+      "lastLogin": 1796676623000,
+      "avgIlvl": 37.1,
       "lowest": {
-        "slot": "FINGER_2",
-        "ilvl": 26,
-        "name": "Dark Horde Band"
+        "slot": "LEGS",
+        "ilvl": 30,
+        "name": "Silver-thread Pants"
       },
-      "emptySlots": [],
-      "unknownIlvlSlots": [],
+      "emptySlots": [
+        "OFF_HAND"
+      ],
+      "unknownIlvlSlots": [
+        "NECK"
+      ],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
@@ -3594,10 +3599,10 @@
           "inventoryType": "HEAD"
         },
         "NECK": {
-          "name": "Explorers' League Commendation",
-          "id": 7746,
+          "name": "Curio-Adorned Necklace",
+          "id": 279850,
           "quality": "RARE",
-          "ilvl": 41,
+          "ilvl": null,
           "enchanted": false,
           "inventoryType": "NECK"
         },
@@ -3674,10 +3679,10 @@
           "inventoryType": "FINGER"
         },
         "FINGER_2": {
-          "name": "Dark Horde Band",
-          "id": 273806,
+          "name": "Purified Ring",
+          "id": 270081,
           "quality": "RARE",
-          "ilvl": 26,
+          "ilvl": 44,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
@@ -3712,14 +3717,6 @@
           "ilvl": 45,
           "enchanted": true,
           "inventoryType": "WEAPONMAINHAND"
-        },
-        "OFF_HAND": {
-          "name": "Salve and Salvation",
-          "id": 276898,
-          "quality": "RARE",
-          "ilvl": 38,
-          "enchanted": false,
-          "inventoryType": "HOLDABLE"
         },
         "RANGED": {
           "name": "Goblin Igniter",
