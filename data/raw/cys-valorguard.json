@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796588789000,
+    "last_login_timestamp": 1796610038000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -242,8 +242,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 63,
+          "display_string": "Durability 63 / 80"
         }
       },
       {
@@ -358,26 +358,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20517?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16733?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20517
+          "id": 16733
         },
         "slot": {
           "type": "SHOULDER",
           "name": "Shoulders"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Razorsteel Shoulders",
+        "name": "Spaulders of Valor",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20517?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16733?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20517
+          "id": 16733
         },
         "item_class": {
           "key": {
@@ -402,9 +402,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 410,
+          "value": 470,
           "display": {
-            "display_string": "410 Armor",
+            "display_string": "470 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -416,12 +416,28 @@
         "stats": [
           {
             "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 9,
+            "display": {
+              "display_string": "+9 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 10,
+            "value": 11,
             "display": {
-              "display_string": "+10 Strength",
+              "display_string": "+11 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -435,9 +451,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 10,
+            "value": 17,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+17 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -448,13 +464,13 @@
           },
           {
             "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
-            "value": 10,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Hit",
+              "display_string": "+4 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -464,30 +480,131 @@
             }
           }
         ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1300680?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Razorsteel",
-              "id": 1300680
-            },
-            "description": "Equip: When struck in combat, inflicts 3 Physical damage to the attacker."
-          }
-        ],
         "sell_price": {
-          "value": 16666,
+          "value": 26064,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "66",
-            "copper": "66"
+            "gold": "2",
+            "silver": "60",
+            "copper": "64"
           }
         },
+        "requirements": {
+          "level": {
+            "value": 55,
+            "display_string": "Requires Level 55"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/189?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Battlegear of Valor",
+            "id": 189
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16736?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Belt of Valor",
+                "id": 16736
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16734?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Boots of Valor",
+                "id": 16734
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16735?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bracers of Valor",
+                "id": 16735
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16730?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Breastplate of Valor",
+                "id": 16730
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16737?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Gauntlets of Valor",
+                "id": 16737
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16731?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Helm of Valor",
+                "id": 16731
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16732?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Legplates of Valor",
+                "id": 16732
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16733?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Spaulders of Valor",
+                "id": 16733
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: +8 All Resistances.",
+              "required_count": 2
+            },
+            {
+              "display_string": "(3) Set: +15 Strength.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 15 health per 5 sec.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Battlegear of Valor (1/8)"
+        },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 73,
+          "display_string": "Durability 73 / 80"
         }
       },
       {
@@ -546,43 +663,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10845?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/15413?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10845
+          "id": 15413
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Stamina +5 and Armor +40",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/15564?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Rugged Armor Kit",
-              "id": 15564
-            },
-            "enchantment_id": 8490,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Warrior's Embrace",
+        "name": "Ornate Adamantium Breastplate",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10845?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/15413?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10845
+          "id": 15413
         },
         "item_class": {
           "key": {
@@ -607,9 +707,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 567,
+          "value": 657,
           "display": {
-            "display_string": "567 Armor",
+            "display_string": "657 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -621,12 +721,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 6,
+            "value": 9,
             "display": {
-              "display_string": "+6 Agility",
+              "display_string": "+9 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -640,9 +740,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 14,
+            "value": 22,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+22 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -656,10 +756,10 @@
               "type": "DEFENSE_SKILL_RATING",
               "name": "Defense"
             },
-            "value": 8,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Defense",
+              "display_string": "+10 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -670,13 +770,13 @@
           },
           {
             "type": {
-              "type": "DODGE_RATING",
-              "name": "Dodge"
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
             },
-            "value": 18,
+            "value": 150,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Dodge",
+              "display_string": "+150 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -687,23 +787,17 @@
           }
         ],
         "sell_price": {
-          "value": 25016,
+          "value": 40307,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "50",
-            "copper": "16"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 49,
-            "display_string": "Requires Level 49"
+            "gold": "4",
+            "silver": "3",
+            "copper": "7"
           }
         },
         "durability": {
-          "value": 135,
-          "display_string": "Durability 135 / 135"
+          "value": 116,
+          "display_string": "Durability 116 / 135"
         }
       },
       {
@@ -966,8 +1060,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 37,
+          "display_string": "Durability 37 / 45"
         }
       },
       {
@@ -1112,8 +1206,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 85,
+          "display_string": "Durability 85 / 100"
         }
       },
       {
@@ -1257,8 +1351,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 58,
+          "display_string": "Durability 58 / 65"
         }
       },
       {
@@ -1521,8 +1615,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 38,
+          "display_string": "Durability 38 / 45"
         }
       },
       {
@@ -1803,16 +1897,16 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 49,
+          "display_string": "Durability 49 / 55"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274642?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/2246?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274642
+          "id": 2246
         },
         "slot": {
           "type": "FINGER_1",
@@ -1821,15 +1915,15 @@
         "quantity": 1,
         "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Blood Ritual Ring",
+        "name": "Myrmidon's Signet",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274642?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/2246?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274642
+          "id": 2246
         },
         "item_class": {
           "key": {
@@ -1850,19 +1944,19 @@
           "name": "Finger"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 13,
+            "value": 7,
             "display": {
-              "display_string": "+13 Stamina",
+              "display_string": "+7 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1873,35 +1967,50 @@
           },
           {
             "type": {
-              "type": "DEFENSE_SKILL_RATING",
-              "name": "Defense"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 3,
-            "is_equip_bonus": true,
+            "value": 11,
             "display": {
-              "display_string": "+3 Defense",
+              "display_string": "+11 Strength",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 17,
+            "display": {
+              "display_string": "+17 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 9607,
+          "value": 30000,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "96",
-            "copper": "7"
+            "gold": "3",
+            "silver": "0",
+            "copper": "0"
           }
         },
         "requirements": {
           "level": {
-            "value": 43,
-            "display_string": "Requires Level 43"
+            "value": 53,
+            "display_string": "Requires Level 53"
           }
         },
         "is_subclass_hidden": true
@@ -2024,13 +2133,93 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13965
+        },
+        "slot": {
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Blackhand's Breadth",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13965
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
+            },
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/276337?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 276337
         },
         "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
         },
         "quantity": 1,
         "context": 11,
@@ -2138,86 +2327,6 @@
             "gold": "1",
             "silver": "54",
             "copper": "84"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13965
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Blackhand's Breadth",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13965
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Increased Critical 1 - Melee and Ranged",
-              "id": 1318954
-            },
-            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
-          },
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Blackhand's Breadth",
-              "id": 1318944
-            },
-            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 23033,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
           }
         },
         "is_subclass_hidden": true
@@ -2484,8 +2593,8 @@
           "display_string": "Dal'Rend's Arms (1/2)"
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 79,
+          "display_string": "Durability 79 / 90"
         }
       },
       {
@@ -2642,8 +2751,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 69,
+          "display_string": "Durability 69 / 100"
         }
       },
       {
@@ -2891,6 +3000,113 @@
       }
     ],
     "equipped_item_sets": [
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/189?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Battlegear of Valor",
+          "id": 189
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16736?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Belt of Valor",
+              "id": 16736
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16734?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Boots of Valor",
+              "id": 16734
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16735?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Bracers of Valor",
+              "id": 16735
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16730?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Breastplate of Valor",
+              "id": 16730
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16737?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Gauntlets of Valor",
+              "id": 16737
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16731?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Helm of Valor",
+              "id": 16731
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16732?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Legplates of Valor",
+              "id": 16732
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16733?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Spaulders of Valor",
+              "id": 16733
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: +8 All Resistances.",
+            "required_count": 2
+          },
+          {
+            "display_string": "(3) Set: +15 Strength.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+            "required_count": 5
+          },
+          {
+            "display_string": "(6) Set: Restores 15 health per 5 sec.",
+            "required_count": 6
+          }
+        ],
+        "display_string": "Battlegear of Valor (1/8)"
+      },
       {
         "item_set": {
           "key": {

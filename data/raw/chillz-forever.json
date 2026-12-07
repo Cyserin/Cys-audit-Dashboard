@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/chillz-forever/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796584165000,
+    "last_login_timestamp": 1796610648000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/chillz-forever/specializations?namespace=profile-forever-us"
     },
@@ -120,26 +120,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18727?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18727
+          "id": 226935
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Crimson Felt Hat",
+        "name": "Sorcerer's Crown",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18727?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226935?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18727
+          "id": 226935
         },
         "item_class": {
           "key": {
@@ -164,9 +164,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 68,
+          "value": 75,
           "display": {
-            "display_string": "68 Armor",
+            "display_string": "75 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -181,9 +181,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 10,
+            "value": 25,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+25 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -197,9 +197,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 8,
+            "value": 12,
             "display": {
-              "display_string": "+8 Stamina",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -210,13 +210,13 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 30,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+30 Spell Power",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -227,13 +227,30 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 10,
+            "value": 21,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spirit",
+              "display_string": "+21 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_PENETRATION",
+              "name": "Spell Piercing"
+            },
+            "value": 3,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+3 Spell Piercing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -244,19 +261,146 @@
           }
         ],
         "sell_price": {
-          "value": 14211,
+          "value": 20561,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "42",
-            "copper": "11"
+            "gold": "2",
+            "silver": "5",
+            "copper": "61"
           }
         },
         "requirements": {
-          "level": {
-            "value": 54,
-            "display_string": "Requires Level 54"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mage",
+                "id": 8
+              }
+            ],
+            "display_string": "Classes: Mage"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1671?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Sorcerer's Regalia",
+            "id": 1671
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226931?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Sandals",
+                "id": 226931
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Robes",
+                "id": 226932
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226930?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Gauntlets",
+                "id": 226930
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Crown",
+                "id": 226935
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226933?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Leggings",
+                "id": 226933
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226936?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Mantle",
+                "id": 226936
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226934?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Belt",
+                "id": 226934
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226929?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Bindings",
+                "id": 226929
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
+            }
+          ],
+          "display_string": "Sorcerer's Regalia (8/8)"
         },
         "transmog": {
           "item": {
@@ -270,8 +414,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 50"
+          "value": 56,
+          "display_string": "Durability 56 / 60"
         }
       },
       {
@@ -553,11 +697,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226944?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Chest",
-                "id": 226944
-              }
+                "name": "Sorcerer's Robes",
+                "id": 226932
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -572,11 +717,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226941?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Helm",
-                "id": 226941
-              }
+                "name": "Sorcerer's Crown",
+                "id": 226935
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -646,7 +792,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Sorcerer's Regalia (6/8)"
+          "display_string": "Sorcerer's Regalia (8/8)"
         },
         "transmog": {
           "item": {
@@ -668,8 +814,8 @@
           "second_item_modified_appearance_id": 157370
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 50"
+          "value": 48,
+          "display_string": "Durability 48 / 50"
         }
       },
       {
@@ -728,26 +874,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16688
+          "id": 226932
         },
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Magister's Robes",
+        "name": "Sorcerer's Robes",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16688?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226932?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16688
+          "id": 226932
         },
         "item_class": {
           "key": {
@@ -772,9 +918,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 89,
+          "value": 93,
           "display": {
-            "display_string": "89 Armor",
+            "display_string": "93 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -789,9 +935,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 28,
+            "value": 25,
             "display": {
-              "display_string": "+28 Intellect",
+              "display_string": "+25 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -805,9 +951,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 9,
+            "value": 14,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+14 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -821,10 +967,27 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 12,
+            "value": 16,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spell Power",
+              "display_string": "+16 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_PENETRATION",
+              "name": "Spell Piercing"
+            },
+            "value": 5,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+5 Spell Piercing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -838,10 +1001,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 8,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spirit",
+              "display_string": "+11 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -852,126 +1015,146 @@
           }
         ],
         "sell_price": {
-          "value": 23033,
+          "value": 27123,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "30",
-            "copper": "33"
+            "silver": "71",
+            "copper": "23"
           }
         },
         "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mage",
+                "id": 8
+              }
+            ],
+            "display_string": "Classes: Mage"
           }
         },
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1671?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Magister's Regalia",
-            "id": 181
+            "name": "Sorcerer's Regalia",
+            "id": 1671
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226931?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Magister's Belt",
-                "id": 16685
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Magister's Bindings",
-                "id": 16683
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Magister's Crown",
-                "id": 16686
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Magister's Gloves",
-                "id": 16684
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Magister's Leggings",
-                "id": 16687
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Magister's Mantle",
-                "id": 16689
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Magister's Robes",
-                "id": 16688
+                "name": "Sorcerer's Sandals",
+                "id": 226931
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Magister's Boots",
-                "id": 16682
-              }
+                "name": "Sorcerer's Robes",
+                "id": 226932
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226930?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Gauntlets",
+                "id": 226930
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Crown",
+                "id": 226935
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226933?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Leggings",
+                "id": 226933
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226936?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Mantle",
+                "id": 226936
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226934?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Belt",
+                "id": 226934
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226929?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sorcerer's Bindings",
+                "id": 226929
+              },
+              "is_equipped": true
             }
           ],
           "effects": [
             {
-              "display_string": "(2) Set: +8 All Resistances.",
-              "required_count": 2
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
             },
             {
-              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-              "required_count": 3
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
-              "required_count": 5
+              "display_string": "Set: When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Magister's Regalia (1/8)"
+          "display_string": "Sorcerer's Regalia (8/8)"
         },
         "transmog": {
           "item": {
@@ -985,8 +1168,8 @@
           "item_modified_appearance_id": 162343
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 80"
+          "value": 97,
+          "display_string": "Durability 97 / 100"
         }
       },
       {
@@ -1160,11 +1343,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226944?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Chest",
-                "id": 226944
-              }
+                "name": "Sorcerer's Robes",
+                "id": 226932
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1179,11 +1363,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226941?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Helm",
-                "id": 226941
-              }
+                "name": "Sorcerer's Crown",
+                "id": 226935
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1253,11 +1438,11 @@
               "is_active": true
             }
           ],
-          "display_string": "Sorcerer's Regalia (6/8)"
+          "display_string": "Sorcerer's Regalia (8/8)"
         },
         "durability": {
-          "value": 13,
-          "display_string": "Durability 13 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1448,11 +1633,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226944?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Chest",
-                "id": 226944
-              }
+                "name": "Sorcerer's Robes",
+                "id": 226932
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1467,11 +1653,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226941?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Helm",
-                "id": 226941
-              }
+                "name": "Sorcerer's Crown",
+                "id": 226935
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1541,11 +1728,11 @@
               "is_active": true
             }
           ],
-          "display_string": "Sorcerer's Regalia (6/8)"
+          "display_string": "Sorcerer's Regalia (8/8)"
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 65"
+          "value": 64,
+          "display_string": "Durability 64 / 65"
         }
       },
       {
@@ -1719,11 +1906,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226944?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Chest",
-                "id": 226944
-              }
+                "name": "Sorcerer's Robes",
+                "id": 226932
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1738,11 +1926,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226941?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Helm",
-                "id": 226941
-              }
+                "name": "Sorcerer's Crown",
+                "id": 226935
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1812,7 +2001,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Sorcerer's Regalia (6/8)"
+          "display_string": "Sorcerer's Regalia (8/8)"
         },
         "transmog": {
           "item": {
@@ -1826,8 +2015,8 @@
           "item_modified_appearance_id": 158556
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -2001,11 +2190,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226944?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Chest",
-                "id": 226944
-              }
+                "name": "Sorcerer's Robes",
+                "id": 226932
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2020,11 +2210,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226941?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Helm",
-                "id": 226941
-              }
+                "name": "Sorcerer's Crown",
+                "id": 226935
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2094,11 +2285,11 @@
               "is_active": true
             }
           ],
-          "display_string": "Sorcerer's Regalia (6/8)"
+          "display_string": "Sorcerer's Regalia (8/8)"
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -2289,11 +2480,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226944?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Chest",
-                "id": 226944
-              }
+                "name": "Sorcerer's Robes",
+                "id": 226932
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2308,11 +2500,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226941?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sorcerer's Helm",
-                "id": 226941
-              }
+                "name": "Sorcerer's Crown",
+                "id": 226935
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2382,7 +2575,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Sorcerer's Regalia (6/8)"
+          "display_string": "Sorcerer's Regalia (8/8)"
         },
         "transmog": {
           "item": {
@@ -2396,8 +2589,8 @@
           "item_modified_appearance_id": 159431
         },
         "durability": {
-          "value": 21,
-          "display_string": "Durability 21 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2803,26 +2996,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12968?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272411?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12968
+          "id": 272411
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Frostweaver Cape",
+        "name": "Arcanoweave Cloak",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12968?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272411?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12968
+          "id": 272411
         },
         "item_class": {
           "key": {
@@ -2847,9 +3040,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 45,
+          "value": 46,
           "display": {
-            "display_string": "45 Armor",
+            "display_string": "46 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2864,9 +3057,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 13,
+            "value": 8,
             "display": {
-              "display_string": "+13 Intellect",
+              "display_string": "+8 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2877,12 +3070,13 @@
           },
           {
             "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
             "value": 10,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Frost Resistance",
+              "display_string": "+10 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2893,13 +3087,13 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_FROST_DAMAGE_DONE",
-              "name": "Frost Damage"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 13,
+            "value": 16,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+13 Frost Damage",
+              "display_string": "+16 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2910,18 +3104,18 @@
           }
         ],
         "sell_price": {
-          "value": 17274,
+          "value": 16460,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "72",
-            "copper": "74"
+            "silver": "64",
+            "copper": "60"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "transmog": {
@@ -3043,8 +3237,8 @@
         },
         "description": "Diabolical runes adorn the blade.",
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -3278,8 +3472,8 @@
           }
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       }
     ],
@@ -3306,11 +3500,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226944?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226932?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Sorcerer's Chest",
-              "id": 226944
-            }
+              "name": "Sorcerer's Robes",
+              "id": 226932
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3325,11 +3520,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226941?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226935?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Sorcerer's Helm",
-              "id": 226941
-            }
+              "name": "Sorcerer's Crown",
+              "id": 226935
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3399,114 +3595,7 @@
             "is_active": true
           }
         ],
-        "display_string": "Sorcerer's Regalia (6/8)"
-      },
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Magister's Regalia",
-          "id": 181
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Magister's Belt",
-              "id": 16685
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Magister's Bindings",
-              "id": 16683
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Magister's Crown",
-              "id": 16686
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Magister's Gloves",
-              "id": 16684
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Magister's Leggings",
-              "id": 16687
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Magister's Mantle",
-              "id": 16689
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Magister's Robes",
-              "id": 16688
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Magister's Boots",
-              "id": 16682
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +8 All Resistances.",
-            "required_count": 2
-          },
-          {
-            "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-            "required_count": 6
-          }
-        ],
-        "display_string": "Magister's Regalia (1/8)"
+        "display_string": "Sorcerer's Regalia (8/8)"
       }
     ]
   }

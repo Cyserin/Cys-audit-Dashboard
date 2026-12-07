@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796592848000,
+    "last_login_timestamp": 1796612883000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -515,8 +515,8 @@
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1312,8 +1312,8 @@
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1460,8 +1460,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1798,26 +1798,29 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274035?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10098?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274035
+          "id": 10098
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
+        "bonus_list": [
+          12728
+        ],
         "quality": {
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Staghide Drape",
+        "name": "Councillor's Cloak of Agility",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274035?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10098?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274035
+          "id": 10098
         },
         "item_class": {
           "key": {
@@ -1838,13 +1841,13 @@
           "name": "Back"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 37,
+          "value": 34,
           "display": {
-            "display_string": "37 Armor",
+            "display_string": "34 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1859,58 +1862,31 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 7,
+            "value": 13,
             "display": {
-              "display_string": "+7 Agility",
+              "display_string": "+13 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
                 "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 8,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+8 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 11142,
+          "value": 8736,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "11",
-            "copper": "42"
+            "gold": "0",
+            "silver": "87",
+            "copper": "36"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 48,
+            "display_string": "Requires Level 48"
           }
         },
         "is_subclass_hidden": true
@@ -1924,7 +1900,7 @@
         },
         "enchantments": [
           {
-            "display_string": "Instant Poison V (84 |4Charge:Charges;)",
+            "display_string": "Instant Poison V (129 |4Charge:Charges;)",
             "source_item": {
               "key": {
                 "href": "https://us.api.blizzard.com/data/wow/item/8927?namespace=static-1.60.1_70399-forever-us"
@@ -1936,7 +1912,7 @@
             "enchantment_slot": {
               "id": 8
             },
-            "charges": 84
+            "charges": 129
           }
         ],
         "slot": {
@@ -2067,8 +2043,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2078,23 +2054,6 @@
           },
           "id": 4091
         },
-        "enchantments": [
-          {
-            "display_string": "Instant Poison V (134 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8927?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison V",
-              "id": 8927
-            },
-            "enchantment_id": 624,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 134
-          }
-        ],
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"

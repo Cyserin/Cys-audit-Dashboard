@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 47,
-    "experience": 118262,
+    "level": 49,
+    "experience": 3080,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796575510000,
+    "last_login_timestamp": 1796609403000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/specializations?namespace=profile-forever-us"
     },
@@ -686,9 +686,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/277224?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19125?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 277224
+          "id": 19125
         },
         "slot": {
           "type": "WAIST",
@@ -700,12 +700,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Kurzen Headshrinker's Cinch",
+        "name": "Seared Mail Girdle",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/277224?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19125?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 277224
+          "id": 19125
         },
         "item_class": {
           "key": {
@@ -716,10 +716,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "WAIST",
@@ -730,9 +730,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 57,
+          "value": 151,
           "display": {
-            "display_string": "57 Armor",
+            "display_string": "151 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -744,12 +744,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 8,
+            "value": 12,
             "display": {
-              "display_string": "+8 Stamina",
+              "display_string": "+12 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -760,34 +760,33 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 5,
-            "is_equip_bonus": true,
+            "value": 7,
             "display": {
-              "display_string": "+5 Spell Power",
+              "display_string": "+7 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 1856,
+          "value": 6652,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "18",
-            "copper": "56"
+            "silver": "66",
+            "copper": "52"
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -892,8 +891,8 @@
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1503,9 +1502,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 270276
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1517,12 +1516,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Carrot on a Stick",
+        "name": "Cleansed Vilebranch Icon",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 270276
         },
         "item_class": {
           "key": {
@@ -1547,25 +1546,44 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318004?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mount Speed",
-              "id": 13587
+              "name": "Stolen Power",
+              "id": 1318004
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 9576,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "silver": "95",
+            "copper": "76"
           }
         },
         "is_subclass_hidden": true
@@ -1573,26 +1591,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274648?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270275?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274648
+          "id": 270275
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "The Desert Rose",
+        "name": "Cleansed Vilebranch Medallion",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274648?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270275?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274648
+          "id": 270275
         },
         "item_class": {
           "key": {
@@ -1617,31 +1635,44 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1294646?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318001?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "The Desert Rose",
-              "id": 1294646
+              "name": "Authority",
+              "id": 1318001
             },
-            "description": "Equip: Increases mount speed by 7% in Desert areas."
+            "description": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
           }
         ],
         "sell_price": {
-          "value": 9095,
+          "value": 9540,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "90",
-            "copper": "95"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 42,
-            "display_string": "Requires Level 42"
+            "silver": "95",
+            "copper": "40"
           }
         },
         "is_subclass_hidden": true
