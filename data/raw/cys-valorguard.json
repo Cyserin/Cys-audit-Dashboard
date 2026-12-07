@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796610038000,
+    "last_login_timestamp": 1796629801000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -242,8 +242,8 @@
           }
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 80"
+          "value": 61,
+          "display_string": "Durability 61 / 80"
         }
       },
       {
@@ -603,8 +603,8 @@
           "display_string": "Battlegear of Valor (1/8)"
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 80"
+          "value": 62,
+          "display_string": "Durability 62 / 80"
         }
       },
       {
@@ -796,8 +796,8 @@
           }
         },
         "durability": {
-          "value": 116,
-          "display_string": "Durability 116 / 135"
+          "value": 105,
+          "display_string": "Durability 105 / 135"
         }
       },
       {
@@ -1060,8 +1060,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 45"
+          "value": 32,
+          "display_string": "Durability 32 / 45"
         }
       },
       {
@@ -1206,8 +1206,8 @@
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 100"
+          "value": 76,
+          "display_string": "Durability 76 / 100"
         }
       },
       {
@@ -1351,8 +1351,8 @@
           }
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 65"
+          "value": 47,
+          "display_string": "Durability 47 / 65"
         }
       },
       {
@@ -1615,8 +1615,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 45"
+          "value": 31,
+          "display_string": "Durability 31 / 45"
         }
       },
       {
@@ -1897,8 +1897,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 55"
+          "value": 42,
+          "display_string": "Durability 42 / 55"
         }
       },
       {
@@ -2213,9 +2213,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/276337?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/20130?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276337
+          "id": 20130
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2224,15 +2224,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Thaelemaches' Talisman",
+        "name": "Diamond Flask",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/276337?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/20130?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276337
+          "id": 20130
         },
         "item_class": {
           "key": {
@@ -2256,79 +2256,43 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 18,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+18 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
-            },
-            "value": 6,
-            "display": {
-              "display_string": "+6 Fire Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SHADOW_RESISTANCE",
-              "name": "Shadow Resistance"
-            },
-            "value": 6,
-            "display": {
-              "display_string": "+6 Shadow Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "unique_equipped": "Unique",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1299440?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/363881?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Demonbane",
-              "id": 1299440
+              "name": "CHUG! CHUG! CHUG! CHUG!",
+              "id": 363881
             },
-            "description": "Use: Fear all Demons within 15 yds for 6 sec. (5 Min Cooldown)"
+            "description": "Use: Restores 1,120 Health over 5 sec. This healing is strongest at first. If finished, gain 20 Strength for 1 min. (6 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 15484,
+          "value": 12722,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "54",
-            "copper": "84"
+            "silver": "27",
+            "copper": "22"
           }
         },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Warrior",
+                "id": 1
+              }
+            ],
+            "display_string": "Classes: Warrior"
+          }
+        },
+        "description": "Served on the rocks.",
         "is_subclass_hidden": true
       },
       {
@@ -2447,6 +2411,23 @@
           },
           "id": 12940
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Weapon Chain - Immune Disarm",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/6041?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Steel Weapon Chain",
+              "id": 6041
+            },
+            "enchantment_id": 37,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2593,8 +2574,8 @@
           "display_string": "Dal'Rend's Arms (1/2)"
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 90"
+          "value": 69,
+          "display_string": "Durability 69 / 90"
         }
       },
       {
@@ -2880,8 +2861,8 @@
           }
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 63,
+          "display_string": "Durability 63 / 75"
         }
       },
       {

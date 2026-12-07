@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 41,
-    "experience": 37627,
+    "level": 42,
+    "experience": 11556,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796597326000,
+    "last_login_timestamp": 1796615906000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/specializations?namespace=profile-forever-us"
     },
@@ -1541,26 +1541,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279835?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/274613?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279835
+          "id": 274613
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Vine Pruner's Cloak",
+        "name": "Priestess Cloak",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279835?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274613?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279835
+          "id": 274613
         },
         "item_class": {
           "key": {
@@ -1585,9 +1585,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 24,
+          "value": 29,
           "display": {
-            "display_string": "24 Armor",
+            "display_string": "29 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1599,12 +1599,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 6,
+            "value": 9,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+9 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1615,13 +1615,13 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
-            "value": 5,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Spell Power",
+              "display_string": "+4 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1632,13 +1632,30 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_SPELL_DAMAGE_VS_ELEMENTAL,",
-              "name": "Spell Damage Vs Elementals"
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
             },
-            "value": 5,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Spell Damage Vs Elementals",
+              "display_string": "+11 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 4,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+4 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1649,12 +1666,18 @@
           }
         ],
         "sell_price": {
-          "value": 2360,
+          "value": 4054,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "23",
-            "copper": "60"
+            "silver": "40",
+            "copper": "54"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 35,
+            "display_string": "Requires Level 35"
           }
         },
         "is_subclass_hidden": true

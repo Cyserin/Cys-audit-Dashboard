@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 29,
-    "experience": 12577,
+    "level": 30,
+    "experience": 6349,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cazieri-silverwind/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cazieri-silverwind/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796595730000,
+    "last_login_timestamp": 1796615941000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cazieri-silverwind/specializations?namespace=profile-forever-us"
     },
@@ -313,8 +313,8 @@
           }
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 40"
+          "value": 27,
+          "display_string": "Durability 27 / 40"
         }
       },
       {
@@ -480,32 +480,33 @@
           }
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 75"
+          "value": 45,
+          "display_string": "Durability 45 / 75"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/253885?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/271769?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 253885
+          "id": 271769
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Novice Arcanist's Sash",
+        "name": "Daewyn's Girdle",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/253885?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/271769?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 253885
+          "id": 271769
         },
         "item_class": {
           "key": {
@@ -530,9 +531,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 17,
+          "value": 25,
           "display": {
-            "display_string": "17 Armor",
+            "display_string": "25 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -544,45 +545,30 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 4,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Spell Power",
+              "display_string": "+7 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -593,23 +579,17 @@
           }
         ],
         "sell_price": {
-          "value": 174,
+          "value": 1194,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "1",
-            "copper": "74"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 10,
-            "display_string": "Requires Level 10"
+            "silver": "11",
+            "copper": "94"
           }
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 20"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -737,8 +717,8 @@
           }
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 40"
+          "value": 24,
+          "display_string": "Durability 24 / 40"
         }
       },
       {
@@ -861,8 +841,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 35"
+          "value": 19,
+          "display_string": "Durability 19 / 35"
         }
       },
       {
@@ -968,8 +948,8 @@
           }
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 20"
+          "value": 10,
+          "display_string": "Durability 10 / 20"
         }
       },
       {
@@ -1075,33 +1055,33 @@
           }
         },
         "durability": {
-          "value": 18,
-          "display_string": "Durability 18 / 20"
+          "value": 13,
+          "display_string": "Durability 13 / 20"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/5622?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/273030?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 5622
+          "id": 273030
         },
         "slot": {
           "type": "FINGER_1",
           "name": "Ring 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Clergy Ring",
+        "name": "Ring of Power Regulation",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/5622?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/273030?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 5622
+          "id": 273030
         },
         "item_class": {
           "key": {
@@ -1125,32 +1105,34 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
             },
-            "value": 1,
+            "value": 3,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+1 Stamina",
+              "display_string": "+3 Mana Regeneration per 5 sec",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 3,
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Spirit",
+              "display_string": "+6 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1161,12 +1143,18 @@
           }
         ],
         "sell_price": {
-          "value": 556,
+          "value": 2920,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "5",
-            "copper": "56"
+            "silver": "29",
+            "copper": "20"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 28,
+            "display_string": "Requires Level 28"
           }
         },
         "is_subclass_hidden": true
@@ -1388,9 +1376,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/2042?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/271767?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 2042
+          "id": 271767
         },
         "slot": {
           "type": "MAIN_HAND",
@@ -1402,12 +1390,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Staff of Westfall",
+        "name": "Healer's Staff",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/2042?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/271767?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 2042
+          "id": 271767
         },
         "item_class": {
           "key": {
@@ -1433,32 +1421,32 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 36,
-            "max_value": 55,
-            "display_string": "36 - 55 Damage",
+            "min_value": 43,
+            "max_value": 65,
+            "display_string": "43 - 65 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3000,
-            "display_string": "Speed 3.00"
+            "value": 2600,
+            "display_string": "Speed 2.60"
           },
           "dps": {
-            "value": 15.166665,
-            "display_string": "(15.2 damage per second)"
+            "value": 20.76923,
+            "display_string": "(20.8 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 5,
+            "value": 12,
             "display": {
-              "display_string": "+5 Intellect",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1469,13 +1457,13 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
             },
-            "value": 6,
+            "value": 5,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spirit",
+              "display_string": "+5 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1485,30 +1473,18 @@
             }
           }
         ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1292011?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Staff of Westfall",
-              "id": 1292011
-            },
-            "description": "Equip: Movement speed increased by 2% in Elwynn Forest, Westfall, Redridge Mountains, and the Deadmines."
-          }
-        ],
         "sell_price": {
-          "value": 3604,
+          "value": 8889,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "36",
-            "copper": "4"
+            "silver": "88",
+            "copper": "89"
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1622,8 +1598,8 @@
           }
         },
         "durability": {
-          "value": 51,
-          "display_string": "Durability 51 / 65"
+          "value": 38,
+          "display_string": "Durability 38 / 65"
         }
       }
     ]

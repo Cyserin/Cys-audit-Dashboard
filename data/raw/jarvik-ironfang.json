@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796595182000,
+    "last_login_timestamp": 1796615501000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -250,8 +250,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 70"
+          "value": 60,
+          "display_string": "Durability 60 / 70"
         }
       },
       {
@@ -374,9 +374,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10783?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10783
+          "id": 16679
         },
         "slot": {
           "type": "SHOULDER",
@@ -384,19 +384,16 @@
         },
         "quantity": 1,
         "context": 1,
-        "bonus_list": [
-          13019
-        ],
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Atal'ai Spaulders of Agility",
+        "name": "Beaststalker's Mantle",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10783?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16679?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10783
+          "id": 16679
         },
         "item_class": {
           "key": {
@@ -407,10 +404,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "SHOULDER",
@@ -421,9 +418,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 113,
+          "value": 266,
           "display": {
-            "display_string": "113 Armor",
+            "display_string": "266 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -435,12 +432,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 19,
+            "value": 7,
             "display": {
-              "display_string": "+19 Agility",
+              "display_string": "+7 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -451,13 +448,45 @@
           },
           {
             "type": {
-              "type": "EXTRA_ARMOR",
-              "name": "Bonus Armor"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 80,
+            "value": 11,
+            "display": {
+              "display_string": "+11 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 17,
+            "display": {
+              "display_string": "+17 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+80 Bonus Armor",
+              "display_string": "+7 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -468,42 +497,160 @@
           }
         ],
         "sell_price": {
-          "value": 11959,
+          "value": 22483,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "19",
-            "copper": "59"
+            "gold": "2",
+            "silver": "24",
+            "copper": "83"
           }
         },
         "requirements": {
           "level": {
-            "value": 47,
-            "display_string": "Requires Level 47"
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Beaststalker Armor",
+            "id": 186
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Belt",
+                "id": 16680
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Boots",
+                "id": 16675
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Bindings",
+                "id": 16681
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Cap",
+                "id": 16677
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Tunic",
+                "id": 16674
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Pants",
+                "id": 16678
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Mantle",
+                "id": 16679
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Gloves",
+                "id": 16676
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: +30 Attack Power.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+              "required_count": 5,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 6,
+              "is_active": true
+            }
+          ],
+          "display_string": "Beaststalker Armor (7/8)"
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/279181?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/134112?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Veteran Adventurer's Shoulderpads",
-            "id": 279181
+            "name": "Hidden Shoulder",
+            "id": 134112
           },
-          "display_string": "Transmogrified to:\nVeteran Adventurer's Shoulderpads\nVeteran Adventurer's Shoulderpads",
-          "item_modified_appearance_id": 310905,
+          "display_string": "Transmogrified to:\nHidden Shoulder\nHidden Shoulder",
+          "item_modified_appearance_id": 77343,
           "second_item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/279181?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/134112?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Veteran Adventurer's Shoulderpads",
-            "id": 279181
+            "name": "Hidden Shoulder",
+            "id": 134112
           },
-          "second_item_modified_appearance_id": 310905
+          "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 13,
-          "display_string": "Durability 13 / 60"
+          "value": 67,
+          "display_string": "Durability 67 / 70"
         }
       },
       {
@@ -566,9 +713,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11820?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11820
+          "id": 16674
         },
         "slot": {
           "type": "CHEST",
@@ -580,12 +727,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Royal Decorated Armor",
+        "name": "Beaststalker's Tunic",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11820?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16674?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11820
+          "id": 16674
         },
         "item_class": {
           "key": {
@@ -610,9 +757,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 344,
+          "value": 370,
           "display": {
-            "display_string": "344 Armor",
+            "display_string": "370 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -624,12 +771,28 @@
         "stats": [
           {
             "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 13,
+            "display": {
+              "display_string": "+13 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 12,
+            "value": 21,
             "display": {
-              "display_string": "+12 Agility",
+              "display_string": "+21 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -643,9 +806,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 9,
+            "value": 8,
             "display": {
-              "display_string": "+9 Strength",
+              "display_string": "+8 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -659,9 +822,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 26,
+            "value": 16,
             "display": {
-              "display_string": "+26 Stamina",
+              "display_string": "+16 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -669,22 +832,157 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 27070,
+          "value": 34549,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "70",
-            "copper": "70"
+            "gold": "3",
+            "silver": "45",
+            "copper": "49"
           }
         },
         "requirements": {
           "level": {
-            "value": 53,
-            "display_string": "Requires Level 53"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Beaststalker Armor",
+            "id": 186
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Belt",
+                "id": 16680
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Boots",
+                "id": 16675
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Bindings",
+                "id": 16681
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Cap",
+                "id": 16677
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Tunic",
+                "id": 16674
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Pants",
+                "id": 16678
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Mantle",
+                "id": 16679
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Gloves",
+                "id": 16676
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: +30 Attack Power.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+              "required_count": 5,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 6,
+              "is_active": true
+            }
+          ],
+          "display_string": "Beaststalker Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -698,8 +996,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 120"
+          "value": 104,
+          "display_string": "Durability 104 / 120"
         }
       },
       {
@@ -913,7 +1211,8 @@
                 },
                 "name": "Beaststalker's Tunic",
                 "id": 16674
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -932,7 +1231,8 @@
                 },
                 "name": "Beaststalker's Mantle",
                 "id": 16679
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -967,11 +1267,12 @@
               "is_active": true
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Beaststalker Armor (5/8)"
+          "display_string": "Beaststalker Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -985,8 +1286,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 40"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -1200,7 +1501,8 @@
                 },
                 "name": "Beaststalker's Tunic",
                 "id": 16674
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1219,7 +1521,8 @@
                 },
                 "name": "Beaststalker's Mantle",
                 "id": 16679
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1254,11 +1557,12 @@
               "is_active": true
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Beaststalker Armor (5/8)"
+          "display_string": "Beaststalker Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -1272,8 +1576,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 77,
-          "display_string": "Durability 77 / 90"
+          "value": 81,
+          "display_string": "Durability 81 / 90"
         }
       },
       {
@@ -1454,7 +1758,8 @@
                 },
                 "name": "Beaststalker's Tunic",
                 "id": 16674
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1473,7 +1778,8 @@
                 },
                 "name": "Beaststalker's Mantle",
                 "id": 16679
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1508,11 +1814,12 @@
               "is_active": true
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Beaststalker Armor (5/8)"
+          "display_string": "Beaststalker Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -1526,8 +1833,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 60"
+          "value": 55,
+          "display_string": "Durability 55 / 60"
         }
       },
       {
@@ -1692,7 +1999,8 @@
                 },
                 "name": "Beaststalker's Tunic",
                 "id": 16674
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1711,7 +2019,8 @@
                 },
                 "name": "Beaststalker's Mantle",
                 "id": 16679
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1746,11 +2055,12 @@
               "is_active": true
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Beaststalker Armor (5/8)"
+          "display_string": "Beaststalker Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -1764,8 +2074,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 40"
+          "value": 33,
+          "display_string": "Durability 33 / 40"
         }
       },
       {
@@ -1963,7 +2273,8 @@
                 },
                 "name": "Beaststalker's Tunic",
                 "id": 16674
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1982,7 +2293,8 @@
                 },
                 "name": "Beaststalker's Mantle",
                 "id": 16679
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2017,11 +2329,12 @@
               "is_active": true
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Beaststalker Armor (5/8)"
+          "display_string": "Beaststalker Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -2035,8 +2348,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 40"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -2302,9 +2615,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19991?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19991
+          "id": 13209
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2316,12 +2629,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Devilsaur Eye",
+        "name": "Seal of the Dawn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19991?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19991
+          "id": 13209
         },
         "item_class": {
           "key": {
@@ -2345,61 +2658,19 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 16,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+16 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24352?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devilsaur Glare",
-              "id": 24352
+              "name": "Seal of the Dawn",
+              "id": 23930
             },
-            "description": "Use: Your next melee or ranged attack within 10 sec will Root the target for 2.5 sec. The duration of this effect is doubled if the target was moving. Only works against Beasts. (5 Min Cooldown)"
+            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
-        "sell_price": {
-          "value": 12722,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
-          }
-        },
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Hunter",
-                "id": 3
-              }
-            ],
-            "display_string": "Classes: Hunter"
-          }
-        },
         "is_subclass_hidden": true
       },
       {
@@ -2650,8 +2921,8 @@
           "item_modified_appearance_id": 309085
         },
         "durability": {
-          "value": 98,
-          "display_string": "Durability 98 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -2781,8 +3052,8 @@
           "item_modified_appearance_id": 309085
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 75"
+          "value": 61,
+          "display_string": "Durability 61 / 75"
         }
       },
       {
@@ -2909,7 +3180,8 @@
               },
               "name": "Beaststalker's Tunic",
               "id": 16674
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2928,7 +3200,8 @@
               },
               "name": "Beaststalker's Mantle",
               "id": 16679
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2963,11 +3236,12 @@
             "is_active": true
           },
           {
-            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-            "required_count": 6
+            "display_string": "Set: Restores 8 mana per 5 sec.",
+            "required_count": 6,
+            "is_active": true
           }
         ],
-        "display_string": "Beaststalker Armor (5/8)"
+        "display_string": "Beaststalker Armor (7/8)"
       }
     ]
   }

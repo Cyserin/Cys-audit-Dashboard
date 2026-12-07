@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796594404000,
+    "last_login_timestamp": 1796622987000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/specializations?namespace=profile-forever-us"
     },
@@ -226,8 +226,8 @@
           }
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -457,8 +457,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -822,50 +822,33 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279878?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/280025?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279878
+          "id": 280025
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Stamina +5 and Armor +40",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/15564?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Rugged Armor Kit",
-              "id": 15564
-            },
-            "enchantment_id": 8490,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "LEGS",
           "name": "Legs"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Apprentice Sorcerer's Slacks",
+        "name": "Leggings of Curation",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279878?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280025?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279878
+          "id": 280025
         },
         "item_class": {
           "key": {
@@ -890,9 +873,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 52,
+          "value": 78,
           "display": {
-            "display_string": "52 Armor",
+            "display_string": "78 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -904,12 +887,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 9,
+            "value": 19,
             "display": {
-              "display_string": "+9 Intellect",
+              "display_string": "+19 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -920,13 +903,13 @@
           },
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
             },
-            "value": 8,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spell Damage",
+              "display_string": "+7 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -937,13 +920,13 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 17,
+            "value": 22,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+17 Spirit",
+              "display_string": "+22 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -954,17 +937,23 @@
           }
         ],
         "sell_price": {
-          "value": 5864,
+          "value": 23116,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "58",
-            "copper": "64"
+            "gold": "2",
+            "silver": "31",
+            "copper": "16"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1070,8 +1059,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1201,8 +1190,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1309,8 +1298,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -2106,8 +2095,8 @@
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
