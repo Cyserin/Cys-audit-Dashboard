@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796590289000,
+    "last_login_timestamp": 1796601173000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -294,8 +294,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 80"
+          "value": 28,
+          "display_string": "Durability 28 / 80"
         }
       },
       {
@@ -659,8 +659,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 80"
+          "value": 20,
+          "display_string": "Durability 20 / 80"
         }
       },
       {
@@ -896,8 +896,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 88,
-          "display_string": "Durability 88 / 135"
+          "value": 29,
+          "display_string": "Durability 29 / 135"
         }
       },
       {
@@ -1180,8 +1180,8 @@
           "item_modified_appearance_id": 161814
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 45"
+          "value": 13,
+          "display_string": "Durability 13 / 45"
         }
       },
       {
@@ -1331,8 +1331,8 @@
           "item_modified_appearance_id": 161816
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 100"
+          "value": 31,
+          "display_string": "Durability 31 / 100"
         }
       },
       {
@@ -1599,8 +1599,8 @@
           "item_modified_appearance_id": 161815
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 65"
+          "value": 16,
+          "display_string": "Durability 16 / 65"
         }
       },
       {
@@ -1860,8 +1860,8 @@
           "display_string": "Soulforge Armor (1/8)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 45"
+          "value": 18,
+          "display_string": "Durability 18 / 45"
         }
       },
       {
@@ -2144,8 +2144,8 @@
           "item_modified_appearance_id": 161809
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 45"
+          "value": 17,
+          "display_string": "Durability 17 / 45"
         }
       },
       {
@@ -2399,26 +2399,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/276743?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 276743
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Seal of the Dawn",
+        "name": "Fingerbreaker Stamp",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/276743?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 276743
         },
         "item_class": {
           "key": {
@@ -2442,19 +2442,53 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1314784?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Seal of the Dawn",
-              "id": 23930
+              "name": "Fingerbreaker Stamp",
+              "id": 1314784
             },
-            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Equip: Increases Strength by 38 while affected by a Bleed."
           }
         ],
+        "sell_price": {
+          "value": 12930,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "29",
+            "copper": "30"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 48,
+            "display_string": "Requires Level 48"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2812,8 +2846,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 90"
+          "value": 21,
+          "display_string": "Durability 21 / 90"
         }
       },
       {
@@ -2966,8 +3000,8 @@
           "item_modified_appearance_id": 158373
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 120"
+          "value": 31,
+          "display_string": "Durability 31 / 120"
         }
       },
       {

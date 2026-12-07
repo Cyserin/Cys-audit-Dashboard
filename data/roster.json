@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T22:45:52.212Z",
+  "updated": "2026-12-07T01:10:33.573Z",
   "region": "us",
-  "raidAvg": 56.3,
+  "raidAvg": 56.4,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -11,15 +11,17 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796590289000,
-      "avgIlvl": 59.9,
+      "lastLogin": 1796601173000,
+      "avgIlvl": 59.8,
       "lowest": {
         "slot": "BACK",
         "ilvl": 52,
         "name": "Cloak of the Tidemistress"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [],
+      "unknownIlvlSlots": [
+        "TRINKET_1"
+      ],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
@@ -125,10 +127,10 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Seal of the Dawn",
-          "id": 13209,
+          "name": "Fingerbreaker Stamp",
+          "id": 276743,
           "quality": "RARE",
-          "ilvl": 61,
+          "ilvl": null,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -713,6 +715,179 @@
           "ilvl": 65,
           "enchanted": false,
           "inventoryType": "RELIC"
+        }
+      }
+    },
+    {
+      "name": "Lucian Dawnsworn",
+      "group": "main",
+      "role": "heal",
+      "level": 60,
+      "class": "Paladin",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796604193000,
+      "avgIlvl": 57.2,
+      "lowest": {
+        "slot": "SHOULDER",
+        "ilvl": 47,
+        "name": "Prefect's Pauldrons"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "WRIST",
+        "HANDS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Bad Hat",
+          "id": 260212,
+          "quality": "RARE",
+          "ilvl": 56,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Will of the Martyr",
+          "id": 17044,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Prefect's Pauldrons",
+          "id": 250579,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Stylish Blue Shirt",
+          "id": 6384,
+          "quality": "COMMON",
+          "ilvl": 25,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Crownroar Chestplate",
+          "id": 280027,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": true,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Lightforge Belt",
+          "id": 16723,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Heavy Lamellar Leggings of Healing",
+          "id": 10244,
+          "quality": "UNCOMMON",
+          "ilvl": 54,
+          "enchanted": true,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Lightforge Boots",
+          "id": 16725,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Soulforge Bracers",
+          "id": 226970,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Heartflame Gauntlets",
+          "id": 280028,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Chivalrous Signet",
+          "id": 20505,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Magni's Will",
+          "id": 12548,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Cleansed Vilebranch Icon",
+          "id": 270276,
+          "quality": "UNCOMMON",
+          "ilvl": 51,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Cleansed Vilebranch Medallion",
+          "id": 270275,
+          "quality": "UNCOMMON",
+          "ilvl": 51,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Crusader's Cloak of Healing",
+          "id": 10194,
+          "quality": "UNCOMMON",
+          "ilvl": 50,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Hammer of the Grand Crusader",
+          "id": 18717,
+          "quality": "RARE",
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Libram of Truth",
+          "id": 22400,
+          "quality": "RARE",
+          "ilvl": 57,
+          "enchanted": false,
+          "inventoryType": "RELIC"
+        },
+        "TABARD": {
+          "name": "Farholde Keep Tabard",
+          "id": 275042,
+          "quality": "COMMON",
+          "ilvl": 20,
+          "enchanted": false,
+          "inventoryType": "TABARD"
         }
       }
     },
@@ -2139,7 +2314,7 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796531074000,
+      "lastLogin": 1796597326000,
       "avgIlvl": 30.1,
       "lowest": {
         "slot": "RANGED",
@@ -2158,7 +2333,8 @@
         "WRIST",
         "HANDS",
         "LEGS",
-        "FEET"
+        "FEET",
+        "MAIN_HAND"
       ],
       "slots": {
         "HEAD": {
@@ -2278,7 +2454,7 @@
           "id": 271767,
           "quality": "RARE",
           "ilvl": 33,
-          "enchanted": true,
+          "enchanted": false,
           "inventoryType": "TWOHWEAPON"
         },
         "RANGED": {
