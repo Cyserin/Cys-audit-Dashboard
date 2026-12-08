@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796612883000,
+    "last_login_timestamp": 1796695383000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -1658,26 +1658,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280766?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/280032?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280766
+          "id": 280032
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Satchel of Potions",
+        "name": "Bolt's Charged Eyeball",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280766?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280032?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280766
+          "id": 280032
         },
         "item_class": {
           "key": {
@@ -1701,28 +1701,34 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1309685?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1311505?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Satchel of Potions",
-              "id": 1309685
+              "name": "Grounded Electroshocks",
+              "id": 1311505
             },
-            "description": "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+            "description": "Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs."
           }
         ],
         "sell_price": {
-          "value": 2489,
+          "value": 23707,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "24",
-            "copper": "89"
+            "gold": "2",
+            "silver": "37",
+            "copper": "7"
           }
         },
-        "description": "Not every potion is meant for consumption.",
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -1898,23 +1904,6 @@
           },
           "id": 12709
         },
-        "enchantments": [
-          {
-            "display_string": "Instant Poison V (129 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8927?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison V",
-              "id": 8927
-            },
-            "enchantment_id": 624,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 129
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"

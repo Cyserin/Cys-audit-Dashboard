@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796626200000,
+    "last_login_timestamp": 1796685549000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -2183,9 +2183,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270275?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/20512?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270275
+          "id": 20512
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2194,15 +2194,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Cleansed Vilebranch Medallion",
+        "name": "Sanctified Orb",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270275?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/20512?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270275
+          "id": 20512
         },
         "item_class": {
           "key": {
@@ -2226,17 +2226,17 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 7,
+            "value": 15,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Hit",
+              "display_string": "+15 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2250,21 +2250,35 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318001?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/24865?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Authority",
-              "id": 1318001
+              "name": "Sanctified Orb",
+              "id": 24865
             },
-            "description": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
+            "description": "Use: Restores 319 to 361 Mana. This effect is doubled in Wasteland and Haunted areas. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9540,
+          "value": 12722,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "95",
-            "copper": "40"
+            "gold": "1",
+            "silver": "27",
+            "copper": "22"
+          }
+        },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
           }
         },
         "is_subclass_hidden": true

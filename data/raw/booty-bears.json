@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796620654000,
+    "last_login_timestamp": 1796697225000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/specializations?namespace=profile-forever-us"
     },
@@ -271,8 +271,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 60"
+          "value": 59,
+          "display_string": "Durability 59 / 60"
         }
       },
       {
@@ -518,8 +518,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 60"
+          "value": 59,
+          "display_string": "Durability 59 / 60"
         }
       },
       {
@@ -731,32 +731,33 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 71,
-          "display_string": "Durability 71 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13117?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272396?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13117
+          "id": 272396
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
+        "context": 14,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Ogron's Sash",
+        "name": "Shifter's Belt",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13117?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272396?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13117
+          "id": 272396
         },
         "item_class": {
           "key": {
@@ -777,13 +778,13 @@
           "name": "Waist"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 71,
+          "value": 104,
           "display": {
-            "display_string": "71 Armor",
+            "display_string": "104 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -798,9 +799,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 9,
+            "value": 24,
             "display": {
-              "display_string": "+9 Agility",
+              "display_string": "+24 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -814,9 +815,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 9,
+            "value": 14,
             "display": {
-              "display_string": "+9 Strength",
+              "display_string": "+14 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -830,9 +831,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 9,
+            "value": 11,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+11 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -843,18 +844,30 @@
           }
         ],
         "sell_price": {
-          "value": 3830,
+          "value": 50000,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "38",
-            "copper": "30"
+            "gold": "5",
+            "silver": "0",
+            "copper": "0"
           }
         },
         "requirements": {
           "level": {
-            "value": 37,
-            "display_string": "Requires Level 37"
+            "value": 60,
+            "display_string": "Requires Level 60"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Druid",
+                "id": 11
+              }
+            ],
+            "display_string": "Classes: Druid"
           }
         },
         "transmog": {
@@ -869,8 +882,8 @@
           "item_modified_appearance_id": 159522
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 35"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1003,8 +1016,8 @@
           "item_modified_appearance_id": 311435
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1176,8 +1189,8 @@
           "item_modified_appearance_id": 304869
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1310,8 +1323,8 @@
           "item_modified_appearance_id": 304876
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
@@ -1437,8 +1450,8 @@
           "item_modified_appearance_id": 159527
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1750,9 +1763,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270275?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 270275
         },
         "slot": {
           "type": "TRINKET_2",
@@ -1761,15 +1774,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Seal of the Dawn",
+        "name": "Cleansed Vilebranch Medallion",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270275?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 270275
         },
         "item_class": {
           "key": {
@@ -1793,19 +1806,47 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318001?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Seal of the Dawn",
-              "id": 23930
+              "name": "Authority",
+              "id": 1318001
             },
-            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
           }
         ],
+        "sell_price": {
+          "value": 9540,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "95",
+            "copper": "40"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2077,8 +2118,8 @@
           "item_modified_appearance_id": 156485
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
