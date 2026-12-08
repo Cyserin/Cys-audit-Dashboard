@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796685549000,
+    "last_login_timestamp": 1796715235000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -265,8 +265,8 @@
           "item_modified_appearance_id": 158756
         },
         "durability": {
-          "value": 46,
-          "display_string": "Durability 46 / 50"
+          "value": 48,
+          "display_string": "Durability 48 / 50"
         }
       },
       {
@@ -521,8 +521,8 @@
           "second_item_modified_appearance_id": 160516
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 80"
+          "value": 75,
+          "display_string": "Durability 75 / 80"
         }
       },
       {
@@ -1042,8 +1042,8 @@
           "item_modified_appearance_id": 160446
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 45"
+          "value": 43,
+          "display_string": "Durability 43 / 45"
         }
       },
       {
@@ -1187,8 +1187,8 @@
           "item_modified_appearance_id": 159046
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 85"
+          "value": 80,
+          "display_string": "Durability 80 / 85"
         }
       },
       {
@@ -1436,8 +1436,8 @@
           "item_modified_appearance_id": 159056
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 65"
+          "value": 64,
+          "display_string": "Durability 64 / 65"
         }
       },
       {
@@ -1837,8 +1837,8 @@
           "item_modified_appearance_id": 159047
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 44,
+          "display_string": "Durability 44 / 45"
         }
       },
       {
@@ -2411,26 +2411,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18717?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19106?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18717
+          "id": 19106
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Hammer of the Grand Crusader",
+        "name": "Ice Barbed Spear",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18717?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19106?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18717
+          "id": 19106
         },
         "item_class": {
           "key": {
@@ -2441,10 +2441,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/5?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mace",
-          "id": 5
+          "name": "Polearm",
+          "id": 6
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -2456,32 +2456,48 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 86,
-            "max_value": 130,
-            "display_string": "86 - 130 Damage",
+            "min_value": 155,
+            "max_value": 233,
+            "display_string": "155 - 233 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2700,
-            "display_string": "Speed 2.70"
+            "value": 3600,
+            "display_string": "Speed 3.60"
           },
           "dps": {
-            "value": 40,
-            "display_string": "(40 damage per second)"
+            "value": 53.888885,
+            "display_string": "(53.9 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 26,
+            "value": 21,
             "display": {
-              "display_string": "+26 Intellect",
+              "display_string": "+21 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 13,
+            "display": {
+              "display_string": "+13 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2495,9 +2511,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 10,
+            "value": 20,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+20 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2505,38 +2521,15 @@
                 "a": 1
               }
             }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 17,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+17 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
           }
         ],
         "sell_price": {
-          "value": 71978,
+          "value": 73353,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "7",
-            "silver": "19",
-            "copper": "78"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "silver": "33",
+            "copper": "53"
           }
         },
         "transmog": {

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796685224000,
+    "last_login_timestamp": 1796708907000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -667,6 +667,23 @@
           },
           "id": 15413
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Attack Power +10 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252488?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Forceful Rugged Armor Kit",
+              "id": 252488
+            },
+            "enchantment_id": 8491,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
@@ -1628,15 +1645,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Stamina +5 and Armor +40",
+            "display_string": "Enchanted: Attack Power +10 and Armor +40",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/15564?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/252488?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Rugged Armor Kit",
-              "id": 15564
+              "name": "Forceful Rugged Armor Kit",
+              "id": 252488
             },
-            "enchantment_id": 8490,
+            "enchantment_id": 8491,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -2213,9 +2230,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10455?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/20130?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10455
+          "id": 20130
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2224,15 +2241,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Chained Essence of Eranikus",
+        "name": "Diamond Flask",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10455?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/20130?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10455
+          "id": 20130
         },
         "item_class": {
           "key": {
@@ -2261,23 +2278,38 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/12766?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/363881?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Cloud of Chained Essence",
-              "id": 12766
+              "name": "CHUG! CHUG! CHUG! CHUG!",
+              "id": 363881
             },
-            "description": "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)"
+            "description": "Use: Restores 1,120 Health over 5 sec. This healing is strongest at first. If finished, gain 20 Strength for 1 min. (6 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 16580,
+          "value": 12722,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "65",
-            "copper": "80"
+            "silver": "27",
+            "copper": "22"
           }
         },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Warrior",
+                "id": 1
+              }
+            ],
+            "display_string": "Classes: Warrior"
+          }
+        },
+        "description": "Served on the rocks.",
         "is_subclass_hidden": true
       },
       {
@@ -2392,21 +2424,21 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6660?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6660
+          "id": 12940
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Recovery",
+            "display_string": "Enchanted: Weapon Chain - Immune Disarm",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273628?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/6041?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Enchant Weapon - Recovery",
-              "id": 273628
+              "name": "Steel Weapon Chain",
+              "id": 6041
             },
-            "enchantment_id": 8721,
+            "enchantment_id": 37,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -2418,16 +2450,17 @@
           "name": "Main Hand"
         },
         "quantity": 1,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Julie's Dagger",
+        "name": "Dal'Rend's Sacred Charge",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6660?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12940?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6660
+          "id": 12940
         },
         "item_class": {
           "key": {
@@ -2438,68 +2471,128 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Dagger",
-          "id": 15
+          "name": "Sword",
+          "id": 7
         },
         "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
+          "type": "WEAPONMAINHAND",
+          "name": "Main Hand"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "weapon": {
           "damage": {
-            "min_value": 33,
-            "max_value": 62,
-            "display_string": "33 - 62 Damage",
+            "min_value": 81,
+            "max_value": 151,
+            "display_string": "81 - 151 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1300,
-            "display_string": "Speed 1.30"
+            "value": 2800,
+            "display_string": "Speed 2.80"
           },
           "dps": {
-            "value": 36.53846,
-            "display_string": "(36.5 damage per second)"
+            "value": 41.42857,
+            "display_string": "(41.4 damage per second)"
           }
         },
-        "spells": [
+        "stats": [
           {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/8348?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Julie's Blessing",
-              "id": 8348
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "description": "Chance on hit: Heals wielder of 78 damage over 12 sec."
+            "value": 4,
+            "display": {
+              "display_string": "+4 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 36157,
+          "value": 57582,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "3",
-            "silver": "61",
-            "copper": "57"
+            "gold": "5",
+            "silver": "75",
+            "copper": "82"
           }
         },
         "requirements": {
           "level": {
-            "value": 50,
-            "display_string": "Requires Level 50"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Dal'Rend's Arms",
+            "id": 41
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dal'Rend's Sacred Charge",
+                "id": 12940
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dal'Rend's Tribal Guardian",
+                "id": 12939
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: +50 Attack Power.",
+              "required_count": 2
+            }
+          ],
+          "display_string": "Dal'Rend's Arms (1/2)"
+        },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -3122,6 +3215,43 @@
           }
         ],
         "display_string": "Battlegear of Heroism (3/8)"
+      },
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Dal'Rend's Arms",
+          "id": 41
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dal'Rend's Sacred Charge",
+              "id": 12940
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dal'Rend's Tribal Guardian",
+              "id": 12939
+            }
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: +50 Attack Power.",
+            "required_count": 2
+          }
+        ],
+        "display_string": "Dal'Rend's Arms (1/2)"
       }
     ]
   }

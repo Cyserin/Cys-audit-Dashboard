@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 42,
-    "experience": 11556,
+    "experience": 59062,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796615906000,
+    "last_login_timestamp": 1796706969000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/specializations?namespace=profile-forever-us"
     },
@@ -120,29 +120,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10288?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/279930?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10288
+          "id": 279930
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 1,
-        "bonus_list": [
-          12729
-        ],
+        "context": 11,
         "quality": {
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Sage's Circlet of Intellect",
+        "name": "Saltseer's Helm",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10288?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/279930?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10288
+          "id": 279930
         },
         "item_class": {
           "key": {
@@ -153,23 +150,23 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Cloth",
-          "id": 1
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "HEAD",
           "name": "Head"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 36,
+          "value": 93,
           "display": {
-            "display_string": "36 Armor",
+            "display_string": "93 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -194,26 +191,54 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 8,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+8 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 5,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+5 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 1410,
+          "value": 4817,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "14",
-            "copper": "10"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 26,
-            "display_string": "Requires Level 26"
+            "silver": "48",
+            "copper": "17"
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -434,8 +459,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 46,
+          "display_string": "Durability 46 / 50"
         }
       },
       {
@@ -633,8 +658,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 65,
+          "display_string": "Durability 65 / 80"
         }
       },
       {
@@ -740,8 +765,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 24,
+          "display_string": "Durability 24 / 25"
         }
       },
       {
@@ -886,8 +911,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 35,
+          "display_string": "Durability 35 / 50"
         }
       },
       {
@@ -1026,8 +1051,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 47,
+          "display_string": "Durability 47 / 50"
         }
       },
       {
@@ -1156,8 +1181,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 27,
+          "display_string": "Durability 27 / 30"
         }
       },
       {
@@ -1263,8 +1288,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 21,
+          "display_string": "Durability 21 / 25"
         }
       },
       {
@@ -1792,8 +1817,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
