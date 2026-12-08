@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796698788000,
+    "last_login_timestamp": 1796753137000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -275,8 +275,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -546,8 +546,8 @@
           }
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -862,8 +862,8 @@
           "display_string": "Blessed Plate (1/8)"
         },
         "durability": {
-          "value": 99,
-          "display_string": "Durability 99 / 115"
+          "value": 115,
+          "display_string": "Durability 115 / 115"
         }
       },
       {
@@ -1413,8 +1413,8 @@
           "display_string": "Lightforge Armor (2/8)"
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1651,8 +1651,8 @@
           "display_string": "Lightforge Armor (2/8)"
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1915,8 +1915,8 @@
           "display_string": "Soulforge Armor (3/8)"
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -2531,9 +2531,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20512?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20512
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2545,12 +2545,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Sanctified Orb",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20512?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20512
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -2574,59 +2574,36 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
-            },
-            "value": 15,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+15 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24865?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Sanctified Orb",
-              "id": 24865
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Use: Restores 319 to 361 Mana. This effect is doubled in Wasteland and Haunted areas. (5 Min Cooldown)"
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 12722,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
-          }
-        },
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Paladin",
-                "id": 2
-              }
-            ],
-            "display_string": "Classes: Paladin"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
           }
         },
         "is_subclass_hidden": true
@@ -2877,8 +2854,8 @@
           }
         },
         "durability": {
-          "value": 81,
-          "display_string": "Durability 81 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {

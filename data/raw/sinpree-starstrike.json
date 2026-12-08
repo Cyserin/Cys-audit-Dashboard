@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 52,
-    "experience": 9666,
+    "experience": 76545,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796709117000,
+    "last_login_timestamp": 1796767357000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -564,9 +564,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9663?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19128?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9663
+          "id": 19128
         },
         "slot": {
           "type": "CHEST",
@@ -578,12 +578,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Dawnrider's Chestpiece",
+        "name": "Seared Mail Vest",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9663?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19128?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9663
+          "id": 19128
         },
         "item_class": {
           "key": {
@@ -608,9 +608,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 248,
+          "value": 273,
           "display": {
-            "display_string": "248 Armor",
+            "display_string": "273 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -622,12 +622,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 16,
+            "value": 11,
             "display": {
-              "display_string": "+16 Agility",
+              "display_string": "+11 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -638,29 +638,44 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 5,
-            "is_equip_bonus": true,
+            "value": 11,
             "display": {
-              "display_string": "+5 Spirit",
+              "display_string": "+11 Agility",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 9969,
+          "value": 13358,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "99",
-            "copper": "69"
+            "gold": "1",
+            "silver": "33",
+            "copper": "58"
           }
         },
         "durability": {
@@ -1443,9 +1458,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280766?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12846?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280766
+          "id": 12846
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1454,15 +1469,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "COMMON",
+          "name": "Common"
         },
-        "name": "Satchel of Potions",
+        "name": "Argent Dawn Commission",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280766?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12846?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280766
+          "id": 12846
         },
         "item_class": {
           "key": {
@@ -1486,28 +1501,8 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1309685?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Satchel of Potions",
-              "id": 1309685
-            },
-            "description": "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 2489,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "24",
-            "copper": "89"
-          }
-        },
-        "description": "Not every potion is meant for consumption.",
+        "unique_equipped": "Unique",
+        "description": "Equipping this badge is an indication of service to the Argent Dawn.",
         "is_subclass_hidden": true
       },
       {
@@ -1897,26 +1892,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274293?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13022?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274293
+          "id": 13022
         },
         "slot": {
           "type": "RANGED",
           "name": "Ranged"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Spellsever Crossbow",
+        "name": "Gryphonwing Long Bow",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274293?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13022?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274293
+          "id": 13022
         },
         "item_class": {
           "key": {
@@ -1927,82 +1921,85 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/18?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Crossbow",
-          "id": 18
+          "name": "Bow",
+          "id": 2
         },
         "inventory_type": {
-          "type": "RANGEDRIGHT",
+          "type": "RANGED",
           "name": "Ranged"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "weapon": {
           "damage": {
-            "min_value": 40,
-            "max_value": 60,
-            "display_string": "40 - 60 Damage",
+            "min_value": 53,
+            "max_value": 100,
+            "display_string": "53 - 100 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2400,
-            "display_string": "Speed 2.40"
+            "value": 2700,
+            "display_string": "Speed 2.70"
           },
           "dps": {
-            "value": 20.833332,
-            "display_string": "(20.8 damage per second)"
+            "value": 28.333332,
+            "display_string": "(28.3 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "AGILITY",
+              "name": "Agility"
             },
             "value": 8,
-            "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Attack Power",
+              "display_string": "+8 Agility",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1293714?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Spellsever",
-              "id": 1293714
-            },
-            "description": "Chance on hit: Launch a magic severing bolt at the target, dealing 36 Physical damage and interrupting the spell being cast for 5 sec."
-          }
-        ],
         "sell_price": {
-          "value": 9350,
+          "value": 27990,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "93",
-            "copper": "50"
+            "gold": "2",
+            "silver": "79",
+            "copper": "90"
           }
         },
         "requirements": {
           "level": {
-            "value": 34,
-            "display_string": "Requires Level 34"
+            "value": 50,
+            "display_string": "Requires Level 50"
           }
         },
         "durability": {

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796722109000,
+    "last_login_timestamp": 1796767695000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/specializations?namespace=profile-forever-us"
     },
@@ -2284,26 +2284,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19982?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272414?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19982
+          "id": 272414
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Duskbat Drape",
+        "name": "Howler's Furs",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19982?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272414?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19982
+          "id": 272414
         },
         "item_class": {
           "key": {
@@ -2328,9 +2328,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 37,
+          "value": 46,
           "display": {
-            "display_string": "37 Armor",
+            "display_string": "46 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2342,12 +2342,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 14,
+            "value": 8,
             "display": {
-              "display_string": "+14 Agility",
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2355,27 +2355,55 @@
                 "a": 1
               }
             }
-          }
-        ],
-        "spells": [
+          },
           {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1300663?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Safe Fall 08",
-              "id": 1300663
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "description": "Equip: Reduces damage from falling."
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 28,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+28 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 9541,
+          "value": 19513,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
+            "gold": "1",
             "silver": "95",
-            "copper": "41"
+            "copper": "13"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "transmog": {

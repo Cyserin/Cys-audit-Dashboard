@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T10:53:24.066Z",
+  "updated": "2026-12-08T22:50:59.282Z",
   "region": "us",
-  "raidAvg": 58.2,
+  "raidAvg": 58.3,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -11,7 +11,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796704104000,
+      "lastLogin": 1796753273000,
       "avgIlvl": 60.1,
       "lowest": {
         "slot": "BACK",
@@ -538,8 +538,8 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796698788000,
-      "avgIlvl": 60.1,
+      "lastLogin": 1796753137000,
+      "avgIlvl": 60.8,
       "lowest": {
         "slot": "SHOULDER",
         "ilvl": 52,
@@ -664,10 +664,10 @@
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Sanctified Orb",
-          "id": 20512,
+          "name": "Blackhand's Breadth",
+          "id": 13965,
           "quality": "RARE",
-          "ilvl": 52,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -1061,15 +1061,17 @@
       "class": "Rogue",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796722109000,
-      "avgIlvl": 60.9,
+      "lastLogin": 1796767695000,
+      "avgIlvl": 61.4,
       "lowest": {
-        "slot": "BACK",
-        "ilvl": 52,
-        "name": "Duskbat Drape"
+        "slot": "HEAD",
+        "ilvl": 57,
+        "name": "Mask of the Unforgiven"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [],
+      "unknownIlvlSlots": [
+        "BACK"
+      ],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
@@ -1192,10 +1194,10 @@
           "inventoryType": "TRINKET"
         },
         "BACK": {
-          "name": "Duskbat Drape",
-          "id": 19982,
+          "name": "Howler's Furs",
+          "id": 272414,
           "quality": "RARE",
-          "ilvl": 52,
+          "ilvl": null,
           "enchanted": false,
           "inventoryType": "CLOAK"
         },
@@ -1602,7 +1604,7 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796694840000,
+      "lastLogin": 1796764534000,
       "avgIlvl": 56.9,
       "lowest": {
         "slot": "RANGED",
@@ -1939,7 +1941,7 @@
       "class": "Mage",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796691914000,
+      "lastLogin": 1796767341000,
       "avgIlvl": 61.9,
       "lowest": {
         "slot": "MAIN_HAND",
@@ -2114,7 +2116,7 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796694537000,
+      "lastLogin": 1796765543000,
       "avgIlvl": 57.7,
       "lowest": {
         "slot": "NECK",
@@ -2297,8 +2299,8 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796706969000,
-      "avgIlvl": 30.3,
+      "lastLogin": 1796761030000,
+      "avgIlvl": 30.9,
       "lowest": {
         "slot": "RANGED",
         "ilvl": 10,
@@ -2307,9 +2309,7 @@
       "emptySlots": [
         "TRINKET_2"
       ],
-      "unknownIlvlSlots": [
-        "HEAD"
-      ],
+      "unknownIlvlSlots": [],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
@@ -2326,7 +2326,7 @@
           "name": "Saltseer's Helm",
           "id": 279930,
           "quality": "UNCOMMON",
-          "ilvl": null,
+          "ilvl": 42,
           "enchanted": false,
           "inventoryType": "HEAD"
         },
@@ -2612,7 +2612,7 @@
       "class": "Priest",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796622987000,
+      "lastLogin": 1796758713000,
       "avgIlvl": 52,
       "lowest": {
         "slot": "SHOULDER",
@@ -2787,7 +2787,7 @@
       "class": "Priest",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796709735000,
+      "lastLogin": 1796739602000,
       "avgIlvl": 42,
       "lowest": {
         "slot": "FEET",
@@ -3304,11 +3304,11 @@
       "name": "Yockmier Skyharth",
       "group": "bench",
       "role": "melee",
-      "level": 49,
+      "level": 50,
       "class": "Druid",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796688209000,
+      "lastLogin": 1796732292000,
       "avgIlvl": 43.2,
       "lowest": {
         "slot": "RANGED",
@@ -3749,20 +3749,18 @@
       "name": "Nemesis Dots",
       "group": "bench",
       "role": "ranged",
-      "level": 45,
+      "level": 46,
       "class": "Warlock",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796699654000,
-      "avgIlvl": 38.6,
+      "lastLogin": 1796768246000,
+      "avgIlvl": 40.9,
       "lowest": {
-        "slot": "TRINKET_1",
+        "slot": "TRINKET_2",
         "ilvl": 30,
         "name": "Dog Whistle"
       },
-      "emptySlots": [
-        "OFF_HAND"
-      ],
+      "emptySlots": [],
       "unknownIlvlSlots": [],
       "missingEnchants": [
         "HEAD",
@@ -3872,18 +3870,18 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Dog Whistle",
-          "id": 3456,
-          "quality": "RARE",
-          "ilvl": 30,
-          "enchanted": false,
-          "inventoryType": "TRINKET"
-        },
-        "TRINKET_2": {
           "name": "Heart of the Primeval",
           "id": 274615,
           "quality": "RARE",
           "ilvl": 40,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Dog Whistle",
+          "id": 3456,
+          "quality": "RARE",
+          "ilvl": 30,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -3903,6 +3901,14 @@
           "enchanted": true,
           "inventoryType": "WEAPONMAINHAND"
         },
+        "OFF_HAND": {
+          "name": "Salve and Salvation",
+          "id": 276898,
+          "quality": "RARE",
+          "ilvl": 38,
+          "enchanted": false,
+          "inventoryType": "HOLDABLE"
+        },
         "RANGED": {
           "name": "White Obsidian Wand",
           "id": 274425,
@@ -3921,12 +3927,12 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796709117000,
-      "avgIlvl": 42.2,
+      "lastLogin": 1796767357000,
+      "avgIlvl": 41.5,
       "lowest": {
         "slot": "TRINKET_1",
-        "ilvl": 33,
-        "name": "Satchel of Potions"
+        "ilvl": 1,
+        "name": "Argent Dawn Commission"
       },
       "emptySlots": [],
       "unknownIlvlSlots": [],
@@ -3974,10 +3980,10 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Dawnrider's Chestpiece",
-          "id": 9663,
+          "name": "Seared Mail Vest",
+          "id": 19128,
           "quality": "UNCOMMON",
-          "ilvl": 45,
+          "ilvl": 50,
           "enchanted": false,
           "inventoryType": "CHEST"
         },
@@ -4038,10 +4044,10 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Satchel of Potions",
-          "id": 280766,
-          "quality": "UNCOMMON",
-          "ilvl": 33,
+          "name": "Argent Dawn Commission",
+          "id": 12846,
+          "quality": "COMMON",
+          "ilvl": 1,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -4078,12 +4084,12 @@
           "inventoryType": "WEAPON"
         },
         "RANGED": {
-          "name": "Spellsever Crossbow",
-          "id": 274293,
+          "name": "Gryphonwing Long Bow",
+          "id": 13022,
           "quality": "RARE",
-          "ilvl": 39,
+          "ilvl": 55,
           "enchanted": false,
-          "inventoryType": "RANGEDRIGHT"
+          "inventoryType": "RANGED"
         },
         "TABARD": {
           "name": "Farholde Keep Tabard",
