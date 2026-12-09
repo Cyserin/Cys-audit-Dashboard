@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796715235000,
+    "last_login_timestamp": 1796798967000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -265,8 +265,8 @@
           "item_modified_appearance_id": 158756
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 50"
+          "value": 49,
+          "display_string": "Durability 49 / 50"
         }
       },
       {
@@ -521,8 +521,8 @@
           "second_item_modified_appearance_id": 160516
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 80"
+          "value": 79,
+          "display_string": "Durability 79 / 80"
         }
       },
       {
@@ -760,8 +760,8 @@
           "item_modified_appearance_id": 159055
         },
         "durability": {
-          "value": 131,
-          "display_string": "Durability 131 / 135"
+          "value": 133,
+          "display_string": "Durability 133 / 135"
         }
       },
       {
@@ -1042,8 +1042,8 @@
           "item_modified_appearance_id": 160446
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1187,8 +1187,8 @@
           "item_modified_appearance_id": 159046
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 85"
+          "value": 84,
+          "display_string": "Durability 84 / 85"
         }
       },
       {
@@ -1837,8 +1837,8 @@
           "item_modified_appearance_id": 159047
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -2411,26 +2411,43 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19106?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/647?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19106
+          "id": 647
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Crusader",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273566?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Weapon - Crusader",
+              "id": 273566
+            },
+            "enchantment_id": 1900,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Ice Barbed Spear",
+        "name": "Destiny",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19106?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/647?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19106
+          "id": 647
         },
         "item_class": {
           "key": {
@@ -2441,18 +2458,18 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/8?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Polearm",
-          "id": 6
+          "name": "Sword",
+          "id": 8
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
           "name": "Two-Hand"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "weapon": {
           "damage": {
@@ -2476,44 +2493,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 21,
-            "display": {
-              "display_string": "+21 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 13,
+            "value": 10,
             "display": {
-              "display_string": "+13 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 20,
-            "display": {
-              "display_string": "+20 Stamina",
+              "display_string": "+10 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2523,15 +2508,34 @@
             }
           }
         ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/17152?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Destiny",
+              "id": 17152
+            },
+            "description": "Chance on hit: Increases Strength by 200 for 12 sec."
+          }
+        ],
         "sell_price": {
-          "value": 73353,
+          "value": 70024,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "7",
-            "silver": "33",
-            "copper": "53"
+            "silver": "0",
+            "copper": "24"
           }
         },
+        "requirements": {
+          "level": {
+            "value": 52,
+            "display_string": "Requires Level 52"
+          }
+        },
+        "description": "To claim one's destiny requires the strength to reach out and grasp it.",
         "transmog": {
           "item": {
             "key": {
@@ -2544,8 +2548,8 @@
           "item_modified_appearance_id": 160530
         },
         "durability": {
-          "value": 98,
-          "display_string": "Durability 98 / 100"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {

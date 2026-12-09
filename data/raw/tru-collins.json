@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 47,
-    "experience": 2585,
+    "experience": 38196,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796739602000,
+    "last_login_timestamp": 1796797036000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -237,16 +237,16 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 42,
+          "display_string": "Durability 42 / 45"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279850?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/7673?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279850
+          "id": 7673
         },
         "slot": {
           "type": "NECK",
@@ -258,12 +258,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Curio-Adorned Necklace",
+        "name": "Talvash's Enhancing Necklace",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279850?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/7673?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279850
+          "id": 7673
         },
         "item_class": {
           "key": {
@@ -293,9 +293,25 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 9,
+            "value": 1,
             "display": {
-              "display_string": "+9 Intellect",
+              "display_string": "+1 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -309,27 +325,10 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 5,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Spirit",
+              "display_string": "+12 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -340,12 +339,12 @@
           }
         ],
         "sell_price": {
-          "value": 6986,
+          "value": 8399,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "69",
-            "copper": "86"
+            "silver": "83",
+            "copper": "99"
           }
         },
         "is_subclass_hidden": true
@@ -476,8 +475,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 41,
+          "display_string": "Durability 41 / 45"
         }
       },
       {
@@ -696,8 +695,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 65,
+          "display_string": "Durability 65 / 80"
         }
       },
       {
@@ -850,9 +849,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274999?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/9407?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274999
+          "id": 9407
         },
         "slot": {
           "type": "LEGS",
@@ -864,12 +863,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Shadecaster's Leggings",
+        "name": "Stoneweaver Leggings",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274999?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/9407?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274999
+          "id": 9407
         },
         "item_class": {
           "key": {
@@ -894,9 +893,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 57,
+          "value": 53,
           "display": {
-            "display_string": "57 Armor",
+            "display_string": "53 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -911,9 +910,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 10,
+            "value": 8,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+8 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -927,9 +926,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 21,
+            "value": 9,
             "display": {
-              "display_string": "+21 Stamina",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -940,13 +939,47 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_SHADOW_DAMAGE_DONE",
-              "name": "Shadow Damage"
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
-            "value": 13,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+13 Shadow Damage",
+              "display_string": "+7 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 20,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+20 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 12,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+12 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -957,23 +990,23 @@
           }
         ],
         "sell_price": {
-          "value": 7568,
+          "value": 6174,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "75",
-            "copper": "68"
+            "silver": "61",
+            "copper": "74"
           }
         },
         "requirements": {
           "level": {
-            "value": 40,
-            "display_string": "Requires Level 40"
+            "value": 37,
+            "display_string": "Requires Level 37"
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 63,
+          "display_string": "Durability 63 / 65"
         }
       },
       {
@@ -1135,8 +1168,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 35,
+          "display_string": "Durability 35 / 40"
         }
       },
       {
@@ -1276,8 +1309,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 24,
+          "display_string": "Durability 24 / 25"
         }
       },
       {
@@ -1482,8 +1515,8 @@
           "display_string": "Stormcloth Regalia (1/6)"
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 22,
+          "display_string": "Durability 22 / 25"
         }
       },
       {
@@ -2391,8 +2424,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 64,
+          "display_string": "Durability 64 / 65"
         }
       },
       {

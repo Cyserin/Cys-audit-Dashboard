@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796753273000,
+    "last_login_timestamp": 1796790894000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -322,7 +322,8 @@
                 },
                 "name": "Premier Chevalier Leggings",
                 "id": 272744
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -369,7 +370,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lieutenant Commander's Vindication (2/6)"
+          "display_string": "Lieutenant Commander's Vindication (3/6)"
         },
         "transmog": {
           "item": {
@@ -681,7 +682,8 @@
                 },
                 "name": "Premier Chevalier Leggings",
                 "id": 272744
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -728,7 +730,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lieutenant Commander's Vindication (2/6)"
+          "display_string": "Lieutenant Commander's Vindication (3/6)"
         },
         "transmog": {
           "item": {
@@ -1286,9 +1288,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279901?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272744?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279901
+          "id": 272744
         },
         "enchantments": [
           {
@@ -1312,17 +1314,20 @@
           "name": "Legs"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
+        "bonus_list": [
+          13899
+        ],
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Expeditionary Legplates",
+        "name": "Premier Chevalier Leggings",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279901?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272744?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279901
+          "id": 272744
         },
         "item_class": {
           "key": {
@@ -1347,9 +1352,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 566,
+          "value": 548,
           "display": {
-            "display_string": "566 Armor",
+            "display_string": "548 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1364,9 +1369,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 18,
+            "value": 13,
             "display": {
-              "display_string": "+18 Strength",
+              "display_string": "+13 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1380,9 +1385,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 22,
+            "value": 25,
             "display": {
-              "display_string": "+22 Stamina",
+              "display_string": "+25 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1393,13 +1398,30 @@
           },
           {
             "type": {
-              "type": "DEFENSE_SKILL_RATING",
-              "name": "Defense"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 8,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Defense",
+              "display_string": "+7 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1409,14 +1431,107 @@
             }
           }
         ],
-        "sell_price": {
-          "value": 39801,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "3",
-            "silver": "98",
-            "copper": "1"
+        "requirements": {
+          "level": {
+            "value": 55,
+            "display_string": "Requires Level 55"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/2086?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Lieutenant Commander's Vindication",
+            "id": 2086
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272719?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Chevalier Gauntlets",
+                "id": 272719
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272718?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Chevalier Sabatons",
+                "id": 272718
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272744?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Chevalier Leggings",
+                "id": 272744
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272742?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Chevalier Breastplate",
+                "id": 272742
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272745?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Chevalier Shoulders",
+                "id": 272745
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272743?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Chevalier Headguard",
+                "id": 272743
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "(4) Set: Reduces the cooldown of your Hammer of Justice by 10 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(6) Set: +20 Stamina.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Lieutenant Commander's Vindication (3/6)"
         },
         "transmog": {
           "item": {
@@ -3293,7 +3408,8 @@
               },
               "name": "Premier Chevalier Leggings",
               "id": 272744
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3340,7 +3456,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Lieutenant Commander's Vindication (2/6)"
+        "display_string": "Lieutenant Commander's Vindication (3/6)"
       },
       {
         "item_set": {

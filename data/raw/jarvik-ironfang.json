@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796765543000,
+    "last_login_timestamp": 1796786231000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -250,8 +250,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 70"
+          "value": 26,
+          "display_string": "Durability 26 / 70"
         }
       },
       {
@@ -648,8 +648,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 70"
+          "value": 26,
+          "display_string": "Durability 26 / 70"
         }
       },
       {
@@ -994,8 +994,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 71,
-          "display_string": "Durability 71 / 120"
+          "value": 39,
+          "display_string": "Durability 39 / 120"
         }
       },
       {
@@ -1283,8 +1283,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 40"
+          "value": 11,
+          "display_string": "Durability 11 / 40"
         }
       },
       {
@@ -1572,8 +1572,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 90"
+          "value": 36,
+          "display_string": "Durability 36 / 90"
         }
       },
       {
@@ -1828,8 +1828,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 60"
+          "value": 23,
+          "display_string": "Durability 23 / 60"
         }
       },
       {
@@ -2099,8 +2099,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 40"
+          "value": 23,
+          "display_string": "Durability 23 / 40"
         }
       },
       {
@@ -2372,8 +2372,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 40"
+          "value": 16,
+          "display_string": "Durability 16 / 40"
         }
       },
       {
@@ -2720,9 +2720,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19991?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19991
+          "id": 13209
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2734,12 +2734,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Devilsaur Eye",
+        "name": "Seal of the Dawn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19991?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19991
+          "id": 13209
         },
         "item_class": {
           "key": {
@@ -2763,61 +2763,19 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 16,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+16 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24352?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devilsaur Glare",
-              "id": 24352
+              "name": "Seal of the Dawn",
+              "id": 23930
             },
-            "description": "Use: Your next melee or ranged attack within 10 sec will Root the target for 2.5 sec. The duration of this effect is doubled if the target was moving. Only works against Beasts. (5 Min Cooldown)"
+            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
-        "sell_price": {
-          "value": 12722,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
-          }
-        },
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Hunter",
-                "id": 3
-              }
-            ],
-            "display_string": "Classes: Hunter"
-          }
-        },
         "is_subclass_hidden": true
       },
       {
@@ -3084,16 +3042,16 @@
           "item_modified_appearance_id": 160185
         },
         "durability": {
-          "value": 89,
-          "display_string": "Durability 89 / 90"
+          "value": 63,
+          "display_string": "Durability 63 / 90"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280021?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18737?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280021
+          "id": 18737
         },
         "slot": {
           "type": "OFF_HAND",
@@ -3105,12 +3063,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Tooth of the Matriarch",
+        "name": "Bone Slicing Hatchet",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280021?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18737?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280021
+          "id": 18737
         },
         "item_class": {
           "key": {
@@ -3121,10 +3079,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Dagger",
-          "id": 15
+          "name": "Axe",
+          "id": 0
         },
         "inventory_type": {
           "type": "WEAPON",
@@ -3136,9 +3094,9 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 49,
-            "max_value": 92,
-            "display_string": "49 - 92 Damage",
+            "min_value": 48,
+            "max_value": 90,
+            "display_string": "48 - 90 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
@@ -3149,8 +3107,8 @@
             "display_string": "Speed 1.70"
           },
           "dps": {
-            "value": 41.47059,
-            "display_string": "(41.5 damage per second)"
+            "value": 40.588234,
+            "display_string": "(40.6 damage per second)"
           }
         },
         "stats": [
@@ -3159,9 +3117,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 10,
+            "value": 13,
             "display": {
-              "display_string": "+10 Agility",
+              "display_string": "+13 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -3172,29 +3130,29 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 7,
-            "is_equip_bonus": true,
+            "value": 5,
             "display": {
-              "display_string": "+7 Critical Strike",
+              "display_string": "+5 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
+              "type": "BONUS_STAT_ATTACK_POWER_VS_UNDEAD,",
+              "name": "Attack Power Vs Undead"
             },
-            "value": 7,
+            "value": 9,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Nature Resistance",
+              "display_string": "+9 Attack Power Vs Undead",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3205,18 +3163,18 @@
           }
         ],
         "sell_price": {
-          "value": 56943,
+          "value": 54840,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "5",
-            "silver": "69",
-            "copper": "43"
+            "silver": "48",
+            "copper": "40"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "transmog": {
@@ -3231,8 +3189,8 @@
           "item_modified_appearance_id": 160185
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 65"
+          "value": 77,
+          "display_string": "Durability 77 / 90"
         }
       },
       {
@@ -3396,8 +3354,8 @@
           "item_modified_appearance_id": 160185
         },
         "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 75"
+          "value": 58,
+          "display_string": "Durability 58 / 75"
         }
       },
       {

@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 29,
-    "experience": 15363,
+    "experience": 27869,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796621110000,
+    "last_login_timestamp": 1796801852000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/specializations?namespace=profile-forever-us"
     },
@@ -223,8 +223,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 40"
+          "value": 26,
+          "display_string": "Durability 26 / 40"
         }
       },
       {
@@ -413,8 +413,8 @@
           }
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 85"
+          "value": 51,
+          "display_string": "Durability 51 / 85"
         }
       },
       {
@@ -524,8 +524,8 @@
           }
         },
         "durability": {
-          "value": 21,
-          "display_string": "Durability 21 / 25"
+          "value": 16,
+          "display_string": "Durability 16 / 25"
         }
       },
       {
@@ -657,8 +657,8 @@
           }
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 55"
+          "value": 36,
+          "display_string": "Durability 36 / 55"
         }
       },
       {
@@ -807,8 +807,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 40"
+          "value": 21,
+          "display_string": "Durability 21 / 40"
         }
       },
       {
@@ -902,8 +902,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 19,
+          "display_string": "Durability 19 / 25"
         }
       },
       {
@@ -1050,8 +1050,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 30"
+          "value": 21,
+          "display_string": "Durability 21 / 30"
         }
       },
       {
@@ -1142,6 +1142,102 @@
             "gold": "0",
             "silver": "18",
             "copper": "75"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/12052?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 12052
+        },
+        "slot": {
+          "type": "FINGER_2",
+          "name": "Ring 2"
+        },
+        "quantity": 1,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Ring of the Moon",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12052?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 12052
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 1,
+            "display": {
+              "display_string": "+1 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 3,
+            "display": {
+              "display_string": "+3 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 837,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "8",
+            "copper": "37"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 16,
+            "display_string": "Requires Level 16"
           }
         },
         "is_subclass_hidden": true
@@ -1315,8 +1411,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 45,
+          "display_string": "Durability 45 / 55"
         }
       },
       {
@@ -1422,8 +1518,8 @@
           }
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 40"
+          "value": 28,
+          "display_string": "Durability 28 / 40"
         }
       },
       {
