@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796836461000,
+    "last_login_timestamp": 1796916056000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -120,26 +120,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20521?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22411?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20521
+          "id": 22411
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Fury Visor",
+        "name": "Helm of the Executioner",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20521?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22411?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20521
+          "id": 22411
         },
         "item_class": {
           "key": {
@@ -164,9 +164,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 445,
+          "value": 534,
           "display": {
-            "display_string": "445 Armor",
+            "display_string": "534 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -181,9 +181,25 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 18,
+            "value": 15,
             "display": {
-              "display_string": "+18 Strength",
+              "display_string": "+15 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 23,
+            "display": {
+              "display_string": "+23 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -197,44 +213,10 @@
               "type": "HIT_RATING",
               "name": "Hit"
             },
-            "value": 10,
+            "value": 15,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Hit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 14,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+14 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 9,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+9 Spirit",
+              "display_string": "+15 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -245,17 +227,23 @@
           }
         ],
         "sell_price": {
-          "value": 16666,
+          "value": 30173,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "66",
-            "copper": "66"
+            "gold": "3",
+            "silver": "1",
+            "copper": "73"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -370,26 +358,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20517?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16733?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20517
+          "id": 16733
         },
         "slot": {
           "type": "SHOULDER",
           "name": "Shoulders"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Razorsteel Shoulders",
+        "name": "Spaulders of Valor",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20517?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16733?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20517
+          "id": 16733
         },
         "item_class": {
           "key": {
@@ -414,9 +402,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 410,
+          "value": 470,
           "display": {
-            "display_string": "410 Armor",
+            "display_string": "470 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -428,12 +416,28 @@
         "stats": [
           {
             "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 9,
+            "display": {
+              "display_string": "+9 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 10,
+            "value": 11,
             "display": {
-              "display_string": "+10 Strength",
+              "display_string": "+11 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -447,9 +451,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 10,
+            "value": 17,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+17 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -460,13 +464,13 @@
           },
           {
             "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
-            "value": 10,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Hit",
+              "display_string": "+4 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -476,30 +480,131 @@
             }
           }
         ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1300680?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Razorsteel",
-              "id": 1300680
-            },
-            "description": "Equip: When struck in combat, inflicts 3 Physical damage to the attacker."
-          }
-        ],
         "sell_price": {
-          "value": 16666,
+          "value": 26064,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "66",
-            "copper": "66"
+            "gold": "2",
+            "silver": "60",
+            "copper": "64"
           }
         },
+        "requirements": {
+          "level": {
+            "value": 55,
+            "display_string": "Requires Level 55"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/189?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Battlegear of Valor",
+            "id": 189
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16736?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Belt of Valor",
+                "id": 16736
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16734?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Boots of Valor",
+                "id": 16734
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16735?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bracers of Valor",
+                "id": 16735
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16730?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Breastplate of Valor",
+                "id": 16730
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16737?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Gauntlets of Valor",
+                "id": 16737
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16731?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Helm of Valor",
+                "id": 16731
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16732?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Legplates of Valor",
+                "id": 16732
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16733?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Spaulders of Valor",
+                "id": 16733
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: +8 All Resistances.",
+              "required_count": 2
+            },
+            {
+              "display_string": "(3) Set: +15 Strength.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 15 health per 5 sec.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Battlegear of Valor (1/8)"
+        },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -558,25 +663,43 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/14835?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/15413?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 14835
+          "id": 15413
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Attack Power +10 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252488?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Forceful Rugged Armor Kit",
+              "id": 252488
+            },
+            "enchantment_id": 8491,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
+        "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Tyrant's Chestpiece",
+        "name": "Ornate Adamantium Breastplate",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/14835?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/15413?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 14835
+          "id": 15413
         },
         "item_class": {
           "key": {
@@ -597,13 +720,13 @@
           "name": "Chest"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 463,
+          "value": 657,
           "display": {
-            "display_string": "463 Armor",
+            "display_string": "657 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -615,28 +738,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 16,
+            "value": 9,
             "display": {
-              "display_string": "+16 Strength",
+              "display_string": "+9 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -650,9 +757,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 7,
+            "value": 22,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+22 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -660,51 +767,79 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
+            },
+            "value": 150,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+150 Bonus Armor",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 8192,
+          "value": 40307,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "81",
-            "copper": "92"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 43,
-            "display_string": "Requires Level 43"
+            "gold": "4",
+            "silver": "3",
+            "copper": "7"
           }
         },
         "durability": {
-          "value": 102,
-          "display_string": "Durability 102 / 115"
+          "value": 135,
+          "display_string": "Durability 135 / 135"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/226864?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226866?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226864
+          "id": 226866
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
-        "context": 14,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Belt of Heroism",
+        "name": "Waistguard of Heroism",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/226864?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226866?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226864
+          "id": 226866
         },
         "item_class": {
           "key": {
@@ -746,9 +881,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 10,
+            "value": 5,
             "display": {
-              "display_string": "+10 Agility",
+              "display_string": "+5 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -762,9 +897,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 15,
+            "value": 13,
             "display": {
-              "display_string": "+15 Strength",
+              "display_string": "+13 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -778,9 +913,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 14,
+            "value": 18,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+18 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -791,13 +926,13 @@
           },
           {
             "type": {
-              "type": "HEALTH_REGEN",
-              "name": "Health Per 5 Sec."
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
-            "value": 14,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Health Per 5 Sec.",
+              "display_string": "+7 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -808,12 +943,12 @@
           }
         ],
         "sell_price": {
-          "value": 23251,
+          "value": 23414,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "32",
-            "copper": "51"
+            "silver": "34",
+            "copper": "14"
           }
         },
         "requirements": {
@@ -860,10 +995,10 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226861?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226870?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Gauntlets of Heroism",
-                "id": 226861
+                "name": "Handguards of Heroism",
+                "id": 226870
               },
               "is_equipped": true
             },
@@ -897,20 +1032,20 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226864?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226866?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Belt of Heroism",
-                "id": 226864
+                "name": "Waistguard of Heroism",
+                "id": 226866
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226863?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226865?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Bracers of Heroism",
-                "id": 226863
+                "name": "Wristguards of Heroism",
+                "id": 226865
               },
               "is_equipped": true
             }
@@ -942,8 +1077,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1088,8 +1223,8 @@
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1233,33 +1368,33 @@
           }
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/226863?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226865?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226863
+          "id": 226865
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 14,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Bracers of Heroism",
+        "name": "Wristguards of Heroism",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/226863?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226865?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226863
+          "id": 226865
         },
         "item_class": {
           "key": {
@@ -1301,9 +1436,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 5,
+            "value": 3,
             "display": {
-              "display_string": "+5 Agility",
+              "display_string": "+3 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1317,9 +1452,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 11,
+            "value": 8,
             "display": {
-              "display_string": "+11 Strength",
+              "display_string": "+8 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1333,9 +1468,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 14,
+            "value": 16,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+16 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1346,13 +1481,13 @@
           },
           {
             "type": {
-              "type": "HEALTH_REGEN",
-              "name": "Health Per 5 Sec."
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
-            "value": 6,
+            "value": 3,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Health Per 5 Sec.",
+              "display_string": "+3 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1363,12 +1498,12 @@
           }
         ],
         "sell_price": {
-          "value": 23168,
+          "value": 23332,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "31",
-            "copper": "68"
+            "silver": "33",
+            "copper": "32"
           }
         },
         "requirements": {
@@ -1415,10 +1550,10 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226861?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226870?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Gauntlets of Heroism",
-                "id": 226861
+                "name": "Handguards of Heroism",
+                "id": 226870
               },
               "is_equipped": true
             },
@@ -1452,20 +1587,20 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226864?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226866?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Belt of Heroism",
-                "id": 226864
+                "name": "Waistguard of Heroism",
+                "id": 226866
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226863?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226865?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Bracers of Heroism",
-                "id": 226863
+                "name": "Wristguards of Heroism",
+                "id": 226865
               },
               "is_equipped": true
             }
@@ -1497,33 +1632,50 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/226861?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226870?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226861
+          "id": 226870
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Attack Power +10 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252488?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Forceful Rugged Armor Kit",
+              "id": 252488
+            },
+            "enchantment_id": 8491,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "HANDS",
           "name": "Hands"
         },
         "quantity": 1,
-        "context": 14,
+        "context": 11,
         "quality": {
           "type": "EPIC",
           "name": "Epic"
         },
-        "name": "Gauntlets of Heroism",
+        "name": "Handguards of Heroism",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/226861?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226870?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226861
+          "id": 226870
         },
         "item_class": {
           "key": {
@@ -1565,9 +1717,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 18,
+            "value": 11,
             "display": {
-              "display_string": "+18 Strength",
+              "display_string": "+11 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1581,9 +1733,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 14,
+            "value": 20,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+20 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1594,13 +1746,30 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
-            "value": 14,
+            "value": 5,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+5 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "DODGE_RATING",
+              "name": "Dodge"
+            },
+            "value": 12,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+12 Dodge",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1611,12 +1780,12 @@
           }
         ],
         "sell_price": {
-          "value": 18303,
+          "value": 17581,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "83",
-            "copper": "3"
+            "silver": "75",
+            "copper": "81"
           }
         },
         "requirements": {
@@ -1663,10 +1832,10 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226861?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226870?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Gauntlets of Heroism",
-                "id": 226861
+                "name": "Handguards of Heroism",
+                "id": 226870
               },
               "is_equipped": true
             },
@@ -1700,20 +1869,20 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226864?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226866?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Belt of Heroism",
-                "id": 226864
+                "name": "Waistguard of Heroism",
+                "id": 226866
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226863?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226865?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Bracers of Heroism",
-                "id": 226863
+                "name": "Wristguards of Heroism",
+                "id": 226865
               },
               "is_equipped": true
             }
@@ -1745,9 +1914,123 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/2246?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 2246
+        },
+        "slot": {
+          "type": "FINGER_1",
+          "name": "Ring 1"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "EPIC",
+          "name": "Epic"
+        },
+        "name": "Myrmidon's Signet",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/2246?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 2246
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
+        },
+        "unique_equipped": "Unique",
+        "stats": [
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 17,
+            "display": {
+              "display_string": "+17 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 30000,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "3",
+            "silver": "0",
+            "copper": "0"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 53,
+            "display_string": "Requires Level 53"
+          }
+        },
+        "is_subclass_hidden": true
       },
       {
         "item": {
@@ -1757,8 +2040,8 @@
           "id": 272408
         },
         "slot": {
-          "type": "FINGER_1",
-          "name": "Ring 1"
+          "type": "FINGER_2",
+          "name": "Ring 2"
         },
         "quantity": 1,
         "context": 14,
@@ -1860,120 +2143,6 @@
           "level": {
             "value": 60,
             "display_string": "Requires Level 60"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/2246?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 2246
-        },
-        "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "EPIC",
-          "name": "Epic"
-        },
-        "name": "Myrmidon's Signet",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/2246?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 2246
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
-        },
-        "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
-        },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 11,
-            "display": {
-              "display_string": "+11 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 17,
-            "display": {
-              "display_string": "+17 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 30000,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "3",
-            "silver": "0",
-            "copper": "0"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 53,
-            "display_string": "Requires Level 53"
           }
         },
         "is_subclass_hidden": true
@@ -2255,21 +2424,21 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/6660?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12940
+          "id": 6660
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Weapon Chain - Immune Disarm",
+            "display_string": "Enchanted: Recovery",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/6041?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273628?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Steel Weapon Chain",
-              "id": 6041
+              "name": "Enchant Weapon - Recovery",
+              "id": 273628
             },
-            "enchantment_id": 37,
+            "enchantment_id": 8721,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -2281,174 +2450,16 @@
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Dal'Rend's Sacred Charge",
+        "name": "Julie's Dagger",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12940?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/6660?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12940
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Sword",
-          "id": 7
-        },
-        "inventory_type": {
-          "type": "WEAPONMAINHAND",
-          "name": "Main Hand"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 81,
-            "max_value": 151,
-            "display_string": "81 - 151 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
-            }
-          },
-          "attack_speed": {
-            "value": 2800,
-            "display_string": "Speed 2.80"
-          },
-          "dps": {
-            "value": 41.42857,
-            "display_string": "(41.4 damage per second)"
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 14,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+14 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 57582,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "5",
-            "silver": "75",
-            "copper": "82"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
-          }
-        },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Dal'Rend's Arms",
-            "id": 41
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Dal'Rend's Sacred Charge",
-                "id": 12940
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Dal'Rend's Tribal Guardian",
-                "id": 12939
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(2) Set: +50 Attack Power.",
-              "required_count": 2
-            }
-          ],
-          "display_string": "Dal'Rend's Arms (1/2)"
-        },
-        "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 90"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13368?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13368
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Bonescraper",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13368?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13368
+          "id": 6660
         },
         "item_class": {
           "key": {
@@ -2469,38 +2480,189 @@
           "name": "One-Hand"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "weapon": {
           "damage": {
-            "min_value": 40,
-            "max_value": 74,
-            "display_string": "40 - 74 Damage",
+            "min_value": 33,
+            "max_value": 62,
+            "display_string": "33 - 62 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1400,
-            "display_string": "Speed 1.40"
+            "value": 1300,
+            "display_string": "Speed 1.30"
           },
           "dps": {
-            "value": 40.714283,
-            "display_string": "(40.7 damage per second)"
+            "value": 36.53846,
+            "display_string": "(36.5 damage per second)"
+          }
+        },
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/8348?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Julie's Blessing",
+              "id": 8348
+            },
+            "description": "Chance on hit: Heals wielder of 78 damage over 12 sec."
+          }
+        ],
+        "sell_price": {
+          "value": 36157,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "3",
+            "silver": "61",
+            "copper": "57"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 50,
+            "display_string": "Requires Level 50"
+          }
+        },
+        "durability": {
+          "value": 65,
+          "display_string": "Durability 65 / 65"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/13529?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13529
+        },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Mithril Spike (16-20)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7967?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mithril Shield Spike",
+              "id": 7967
+            },
+            "enchantment_id": 463,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
+        "slot": {
+          "type": "OFF_HAND",
+          "name": "Off Hand"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Husk of Nerub'enkan",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13529?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13529
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Shield",
+          "id": 6
+        },
+        "inventory_type": {
+          "type": "SHIELD",
+          "name": "Off Hand"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 2089,
+          "display": {
+            "display_string": "2,089 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "shield_block": {
+          "value": 5222,
+          "display": {
+            "display_string": "5,222 Block",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
           }
         },
         "stats": [
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 30,
+            "value": 10,
+            "display": {
+              "display_string": "+10 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
+            },
+            "value": 2,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+30 Attack Power",
+              "display_string": "+2 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 15,
+            "display": {
+              "display_string": "+15 Nature Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2511,47 +2673,48 @@
           }
         ],
         "sell_price": {
-          "value": 54840,
+          "value": 33426,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "5",
-            "silver": "48",
-            "copper": "40"
+            "gold": "3",
+            "silver": "34",
+            "copper": "26"
           }
         },
         "requirements": {
           "level": {
-            "value": 57,
-            "display_string": "Requires Level 57"
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 65"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/287070?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16996?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 287070
+          "id": 16996
         },
         "slot": {
           "type": "RANGED",
           "name": "Ranged"
         },
         "quantity": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Skypierce Javelin",
+        "name": "Gorewood Bow",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/287070?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16996?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 287070
+          "id": 16996
         },
         "item_class": {
           "key": {
@@ -2562,18 +2725,18 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/16?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Thrown",
-          "id": 16
+          "name": "Bow",
+          "id": 2
         },
         "inventory_type": {
-          "type": "THROWN",
-          "name": "Thrown"
+          "type": "RANGED",
+          "name": "Ranged"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "weapon": {
           "damage": {
@@ -2586,23 +2749,23 @@
             }
           },
           "attack_speed": {
-            "value": 2900,
-            "display_string": "Speed 2.90"
+            "value": 2500,
+            "display_string": "Speed 2.50"
           },
           "dps": {
-            "value": 27.413792,
-            "display_string": "(27.4 damage per second)"
+            "value": 31.8,
+            "display_string": "(31.8 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "AGILITY",
+              "name": "Agility"
             },
             "value": 3,
             "display": {
-              "display_string": "+3 Strength",
+              "display_string": "+3 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2613,40 +2776,49 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 7,
-            "is_equip_bonus": true,
+            "value": 2,
             "display": {
-              "display_string": "+7 Critical Strike",
+              "display_string": "+2 Strength",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 9,
+            "display": {
+              "display_string": "+9 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 14626,
+          "value": 41451,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "46",
-            "copper": "26"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 40,
-            "display_string": "Requires Level 40"
+            "gold": "4",
+            "silver": "14",
+            "copper": "51"
           }
         },
         "durability": {
-          "value": 220,
-          "display_string": "Durability 220 / 240"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -2768,6 +2940,113 @@
       {
         "item_set": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/189?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Battlegear of Valor",
+          "id": 189
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16736?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Belt of Valor",
+              "id": 16736
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16734?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Boots of Valor",
+              "id": 16734
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16735?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Bracers of Valor",
+              "id": 16735
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16730?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Breastplate of Valor",
+              "id": 16730
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16737?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Gauntlets of Valor",
+              "id": 16737
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16731?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Helm of Valor",
+              "id": 16731
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16732?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Legplates of Valor",
+              "id": 16732
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16733?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Spaulders of Valor",
+              "id": 16733
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: +8 All Resistances.",
+            "required_count": 2
+          },
+          {
+            "display_string": "(3) Set: +15 Strength.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+            "required_count": 5
+          },
+          {
+            "display_string": "(6) Set: Restores 15 health per 5 sec.",
+            "required_count": 6
+          }
+        ],
+        "display_string": "Battlegear of Valor (1/8)"
+      },
+      {
+        "item_set": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item-set/1778?namespace=static-1.60.1_70399-forever-us"
           },
           "name": "Battlegear of Heroism",
@@ -2795,10 +3074,10 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226861?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226870?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Gauntlets of Heroism",
-              "id": 226861
+              "name": "Handguards of Heroism",
+              "id": 226870
             },
             "is_equipped": true
           },
@@ -2832,20 +3111,20 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226864?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226866?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Belt of Heroism",
-              "id": 226864
+              "name": "Waistguard of Heroism",
+              "id": 226866
             },
             "is_equipped": true
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226863?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226865?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Bracers of Heroism",
-              "id": 226863
+              "name": "Wristguards of Heroism",
+              "id": 226865
             },
             "is_equipped": true
           }
@@ -2875,43 +3154,6 @@
           }
         ],
         "display_string": "Battlegear of Heroism (3/8)"
-      },
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Dal'Rend's Arms",
-          "id": 41
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Dal'Rend's Sacred Charge",
-              "id": 12940
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Dal'Rend's Tribal Guardian",
-              "id": 12939
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +50 Attack Power.",
-            "required_count": 2
-          }
-        ],
-        "display_string": "Dal'Rend's Arms (1/2)"
       }
     ]
   }

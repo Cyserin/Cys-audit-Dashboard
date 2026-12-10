@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796854659000,
+    "last_login_timestamp": 1796882751000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/specializations?namespace=profile-forever-us"
     },
@@ -271,8 +271,8 @@
           "item_modified_appearance_id": 159419
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 60"
+          "value": 59,
+          "display_string": "Durability 59 / 60"
         }
       },
       {
@@ -282,6 +282,23 @@
           },
           "id": 15411
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +5",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273633?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Necklace - Agility",
+              "id": 273633
+            },
+            "enchantment_id": 904,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "NECK",
           "name": "Neck"
@@ -931,8 +948,8 @@
           "item_modified_appearance_id": 158578
         },
         "durability": {
-          "value": 71,
-          "display_string": "Durability 71 / 100"
+          "value": 98,
+          "display_string": "Durability 98 / 100"
         }
       },
       {
@@ -1208,8 +1225,8 @@
           "item_modified_appearance_id": 160036
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
@@ -1404,8 +1421,8 @@
           "item_modified_appearance_id": 158581
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1972,8 +1989,8 @@
           "item_modified_appearance_id": 157147
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2168,8 +2185,8 @@
           "item_modified_appearance_id": 308613
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2405,26 +2422,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280032?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280032
+          "id": 11122
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Bolt's Charged Eyeball",
+        "name": "Carrot on a Stick",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280032?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280032
+          "id": 11122
         },
         "item_class": {
           "key": {
@@ -2453,27 +2470,21 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1311505?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Grounded Electroshocks",
-              "id": 1311505
+              "name": "Mount Speed",
+              "id": 13587
             },
-            "description": "Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs."
+            "description": "Equip: Increases mount speed by 3%."
           }
         ],
         "sell_price": {
-          "value": 23707,
+          "value": 9347,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "37",
-            "copper": "7"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true
@@ -2565,6 +2576,23 @@
           },
           "id": 272414
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: +5 Agility",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273604?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Cloak - Agility",
+              "id": 273604
+            },
+            "enchantment_id": 7667,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "BACK",
           "name": "Back"
@@ -2703,6 +2731,53 @@
           },
           "id": 12940
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Crusader",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273566?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Weapon - Crusader",
+              "id": 273566
+            },
+            "enchantment_id": 1900,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          },
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          },
+          {
+            "display_string": "Instant Poison VI (245 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Instant Poison VI",
+              "id": 8928
+            },
+            "enchantment_id": 625,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 245
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2862,8 +2937,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 67,
-          "display_string": "Durability 67 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -2873,6 +2948,53 @@
           },
           "id": 12939
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Crusader",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273566?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Weapon - Crusader",
+              "id": 273566
+            },
+            "enchantment_id": 1900,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          },
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          },
+          {
+            "display_string": "Instant Poison VI (245 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Instant Poison VI",
+              "id": 8928
+            },
+            "enchantment_id": 625,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 245
+          }
+        ],
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"
@@ -3033,8 +3155,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -3148,8 +3270,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -3219,9 +3341,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3033?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/3030?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3033
+          "id": 3030
         },
         "slot": {
           "type": "AMMO",
@@ -3231,12 +3353,12 @@
           "type": "COMMON",
           "name": "Common"
         },
-        "name": "Solid Shot",
+        "name": "Razor Arrow",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3033?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/3030?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3033
+          "id": 3030
         },
         "item_class": {
           "key": {
@@ -3247,10 +3369,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/6/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/6/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Bullet",
-          "id": 3
+          "name": "Arrow",
+          "id": 2
         },
         "inventory_type": {
           "type": "AMMO",

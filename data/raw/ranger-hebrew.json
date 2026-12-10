@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/ranger-hebrew/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1795988337000,
+    "last_login_timestamp": 1796875553000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/ranger-hebrew/specializations?namespace=profile-forever-us"
     },
@@ -272,8 +272,8 @@
           }
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 70"
+          "value": 49,
+          "display_string": "Durability 49 / 70"
         }
       },
       {
@@ -531,8 +531,8 @@
           }
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 50,
+          "display_string": "Durability 50 / 70"
         }
       },
       {
@@ -591,26 +591,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/21320?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12603?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 21320
+          "id": 12603
         },
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Vest of the Den Watcher",
+        "name": "Nightbrace Tunic",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/21320?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12603?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 21320
+          "id": 12603
         },
         "item_class": {
           "key": {
@@ -621,10 +621,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mail",
-          "id": 3
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "CHEST",
@@ -635,9 +635,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 313,
+          "value": 172,
           "display": {
-            "display_string": "313 Armor",
+            "display_string": "172 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -652,9 +652,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 20,
+            "value": 6,
             "display": {
-              "display_string": "+20 Agility",
+              "display_string": "+6 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -668,9 +668,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 10,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -678,20 +678,75 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 50,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+50 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "FIRE_RESISTANCE",
+              "name": "Fire Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Fire Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Shadow Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 22497,
+          "value": 26114,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "24",
-            "copper": "97"
+            "silver": "61",
+            "copper": "14"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "durability": {
-          "value": 97,
-          "display_string": "Durability 97 / 100"
+          "value": 75,
+          "display_string": "Durability 75 / 100"
         }
       },
       {
@@ -830,8 +885,8 @@
           }
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 28,
+          "display_string": "Durability 28 / 40"
         }
       },
       {
@@ -998,8 +1053,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 75"
+          "value": 53,
+          "display_string": "Durability 53 / 75"
         }
       },
       {
@@ -1233,8 +1288,8 @@
           "display_string": "Beaststalker Armor (1/8)"
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 45,
+          "display_string": "Durability 45 / 60"
         }
       },
       {
@@ -1362,8 +1417,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 22,
+          "display_string": "Durability 22 / 35"
         }
       },
       {
@@ -1530,8 +1585,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 24,
+          "display_string": "Durability 24 / 35"
         }
       },
       {
@@ -1991,13 +2046,204 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 12940
+        },
+        "enchantments": [
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          }
+        ],
+        "slot": {
+          "type": "MAIN_HAND",
+          "name": "Main Hand"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Dal'Rend's Sacred Charge",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12940?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 12940
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Weapon",
+          "id": 2
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Sword",
+          "id": 7
+        },
+        "inventory_type": {
+          "type": "WEAPONMAINHAND",
+          "name": "Main Hand"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "weapon": {
+          "damage": {
+            "min_value": 81,
+            "max_value": 151,
+            "display_string": "81 - 151 Damage",
+            "damage_class": {
+              "type": "PHYSICAL",
+              "name": "Physical"
+            }
+          },
+          "attack_speed": {
+            "value": 2800,
+            "display_string": "Speed 2.80"
+          },
+          "dps": {
+            "value": 41.42857,
+            "display_string": "(41.4 damage per second)"
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 57582,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "5",
+            "silver": "75",
+            "copper": "82"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Dal'Rend's Arms",
+            "id": 41
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dal'Rend's Sacred Charge",
+                "id": 12940
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dal'Rend's Tribal Guardian",
+                "id": 12939
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: +50 Attack Power.",
+              "required_count": 2
+            }
+          ],
+          "display_string": "Dal'Rend's Arms (1/2)"
+        },
+        "durability": {
+          "value": 70,
+          "display_string": "Durability 70 / 90"
+        }
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/18737?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 18737
         },
+        "enchantments": [
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          }
+        ],
         "slot": {
-          "type": "MAIN_HAND",
-          "name": "Main Hand"
+          "type": "OFF_HAND",
+          "name": "Off Hand"
         },
         "quantity": 1,
         "context": 1,
@@ -2120,105 +2366,8 @@
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12582?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 12582
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Keris of Zul'Serak",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12582?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 12582
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Dagger",
-          "id": 15
-        },
-        "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 49,
-            "max_value": 93,
-            "display_string": "49 - 93 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
-            }
-          },
-          "attack_speed": {
-            "value": 1800,
-            "display_string": "Speed 1.80"
-          },
-          "dps": {
-            "value": 39.444443,
-            "display_string": "(39.4 damage per second)"
-          }
-        },
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/16528?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Numbing Pain",
-              "id": 16528
-            },
-            "description": "Chance on hit: Inflicts numbing pain that deals 10 Nature damage every 1 sec and increases time between target's attacks by 11% for 10 sec."
-          }
-        ],
-        "sell_price": {
-          "value": 49742,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "4",
-            "silver": "97",
-            "copper": "42"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
-          }
-        },
-        "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 64,
+          "display_string": "Durability 64 / 90"
         }
       },
       {
@@ -2228,6 +2377,23 @@
           },
           "id": 19107
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Scope (+7 Damage)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/10548?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Sniper Scope",
+              "id": 10548
+            },
+            "enchantment_id": 664,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "RANGED",
           "name": "Ranged"
@@ -2330,8 +2496,8 @@
           }
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 60,
+          "display_string": "Durability 60 / 75"
         }
       },
       {
@@ -2500,6 +2666,43 @@
           }
         ],
         "display_string": "Beaststalker Armor (1/8)"
+      },
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Dal'Rend's Arms",
+          "id": 41
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dal'Rend's Sacred Charge",
+              "id": 12940
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dal'Rend's Tribal Guardian",
+              "id": 12939
+            }
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: +50 Attack Power.",
+            "required_count": 2
+          }
+        ],
+        "display_string": "Dal'Rend's Arms (1/2)"
       },
       {
         "item_set": {

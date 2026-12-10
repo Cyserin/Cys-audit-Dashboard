@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796840232000,
+    "last_login_timestamp": 1796920557000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -406,8 +406,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 69,
+          "display_string": "Durability 69 / 80"
         }
       },
       {
@@ -842,8 +842,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 72,
+          "display_string": "Durability 72 / 80"
         }
       },
       {
@@ -1208,8 +1208,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 134,
-          "display_string": "Durability 134 / 135"
+          "value": 130,
+          "display_string": "Durability 130 / 135"
         }
       },
       {
@@ -1484,8 +1484,8 @@
           "item_modified_appearance_id": 161814
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 42,
+          "display_string": "Durability 42 / 45"
         }
       },
       {
@@ -1635,8 +1635,8 @@
           "item_modified_appearance_id": 161816
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 91,
+          "display_string": "Durability 91 / 100"
         }
       },
       {
@@ -1905,8 +1905,8 @@
           "item_modified_appearance_id": 161815
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 56,
+          "display_string": "Durability 56 / 65"
         }
       },
       {
@@ -2187,8 +2187,8 @@
           "display_string": "Soulforge Armor (3/8)"
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 41,
+          "display_string": "Durability 41 / 45"
         }
       },
       {
@@ -2497,8 +2497,8 @@
           "item_modified_appearance_id": 161809
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 52,
+          "display_string": "Durability 52 / 55"
         }
       },
       {
@@ -2752,26 +2752,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/22321?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22321
+          "id": 13209
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Heart of Wyrmthalak",
+        "name": "Seal of the Dawn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/22321?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22321
+          "id": 13209
         },
         "item_class": {
           "key": {
@@ -2795,52 +2795,19 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
-            },
-            "value": 13,
-            "display": {
-              "display_string": "+13 Fire Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/27656?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Flame Lash",
-              "id": 27656
+              "name": "Seal of the Dawn",
+              "id": 23930
             },
-            "description": "Equip: Melee and Ranged attacks have a chance to deal 112 to 168 Fire damage. Deals 3 times as much damage to Orcs."
+            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
-        "sell_price": {
-          "value": 20891,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "8",
-            "copper": "91"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
-          }
-        },
         "is_subclass_hidden": true
       },
       {
@@ -3255,8 +3222,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 81,
+          "display_string": "Durability 81 / 90"
         }
       },
       {
@@ -3409,8 +3376,8 @@
           "item_modified_appearance_id": 158373
         },
         "durability": {
-          "value": 120,
-          "display_string": "Durability 120 / 120"
+          "value": 105,
+          "display_string": "Durability 105 / 120"
         }
       },
       {

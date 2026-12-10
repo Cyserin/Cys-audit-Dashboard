@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 54,
-    "experience": 273,
+    "experience": 104423,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796864500000,
+    "last_login_timestamp": 1796883770000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -123,26 +123,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274644?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11124?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274644
+          "id": 11124
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Undying Headdress",
+        "name": "Helm of Exile",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274644?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11124?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274644
+          "id": 11124
         },
         "item_class": {
           "key": {
@@ -167,9 +167,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 235,
+          "value": 266,
           "display": {
-            "display_string": "235 Armor",
+            "display_string": "266 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -184,9 +184,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 8,
+            "value": 18,
             "display": {
-              "display_string": "+8 Intellect",
+              "display_string": "+18 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -197,46 +197,29 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
             "value": 17,
-            "display": {
-              "display_string": "+17 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 26,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+26 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "HEALTH_REGEN",
-              "name": "Health Per 5 Sec."
-            },
-            "value": 8,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+8 Health Per 5 Sec.",
+              "display_string": "+17 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -247,18 +230,12 @@
           }
         ],
         "sell_price": {
-          "value": 10937,
+          "value": 17122,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "9",
-            "copper": "37"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 43,
-            "display_string": "Requires Level 43"
+            "silver": "71",
+            "copper": "22"
           }
         },
         "transmog": {
@@ -273,8 +250,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -504,8 +481,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -679,8 +656,8 @@
           }
         },
         "durability": {
-          "value": 99,
-          "display_string": "Durability 99 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -786,8 +763,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -908,8 +885,8 @@
           }
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1031,36 +1008,36 @@
           }
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9886?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10800?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9886
+          "id": 10800
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 0,
+        "context": 1,
         "bonus_list": [
-          12751
+          13017
         ],
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Huntsman's Bands of the Bandit",
+        "name": "Darkwater Bracers of the Wolf",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9886?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10800?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9886
+          "id": 10800
         },
         "item_class": {
           "key": {
@@ -1081,13 +1058,13 @@
           "name": "Wrist"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 48,
+          "value": 66,
           "display": {
-            "display_string": "48 Armor",
+            "display_string": "66 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1102,9 +1079,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 3,
+            "value": 10,
             "display": {
-              "display_string": "+3 Agility",
+              "display_string": "+10 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1115,29 +1092,29 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
             },
             "value": 7,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+7 Shadow Resistance",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 7,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Attack Power",
+              "display_string": "+10 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1148,23 +1125,23 @@
           }
         ],
         "sell_price": {
-          "value": 2589,
+          "value": 8015,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "25",
-            "copper": "89"
+            "silver": "80",
+            "copper": "15"
           }
         },
         "requirements": {
           "level": {
-            "value": 34,
-            "display_string": "Requires Level 34"
+            "value": 47,
+            "display_string": "Requires Level 47"
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1269,8 +1246,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1458,9 +1435,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19141?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19992?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19141
+          "id": 19992
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1469,15 +1446,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Luffa",
+        "name": "Devilsaur Tooth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19141?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19992?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19141
+          "id": 19992
         },
         "item_class": {
           "key": {
@@ -1501,26 +1478,58 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
+        "stats": [
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23595?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/24353?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Luffa",
-              "id": 23595
+              "name": "Devilsaur Tooth",
+              "id": 24353
             },
-            "description": "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
+            "description": "Use: Reduces the Mana cost of your next Revive Pet cast within 30 sec by 100%. (10 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 12722,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "gold": "1",
+            "silver": "27",
+            "copper": "22"
+          }
+        },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Hunter",
+                "id": 3
+              }
+            ],
+            "display_string": "Classes: Hunter"
           }
         },
         "is_subclass_hidden": true
@@ -1528,9 +1537,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19991?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 19991
         },
         "slot": {
           "type": "TRINKET_2",
@@ -1539,15 +1548,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Carrot on a Stick",
+        "name": "Devilsaur Eye",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19991?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 19991
         },
         "item_class": {
           "key": {
@@ -1571,26 +1580,59 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
+        "stats": [
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 16,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+16 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/24352?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mount Speed",
-              "id": 13587
+              "name": "Devilsaur Glare",
+              "id": 24352
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "description": "Use: Your next melee or ranged attack within 10 sec will Root the target for 2.5 sec. The duration of this effect is doubled if the target was moving. Only works against Beasts. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 12722,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "gold": "1",
+            "silver": "27",
+            "copper": "22"
+          }
+        },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Hunter",
+                "id": 3
+              }
+            ],
+            "display_string": "Classes: Hunter"
           }
         },
         "is_subclass_hidden": true
@@ -1701,9 +1743,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10823?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/20083?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10823
+          "id": 20083
         },
         "slot": {
           "type": "MAIN_HAND",
@@ -1715,12 +1757,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Vanquisher's Sword",
+        "name": "Hunting Spear",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10823?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/20083?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10823
+          "id": 20083
         },
         "item_class": {
           "key": {
@@ -1731,14 +1773,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Sword",
-          "id": 7
+          "name": "Polearm",
+          "id": 6
         },
         "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
+          "type": "TWOHWEAPON",
+          "name": "Two-Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -1746,33 +1788,66 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 46,
-            "max_value": 86,
-            "display_string": "46 - 86 Damage",
+            "min_value": 111,
+            "max_value": 168,
+            "display_string": "111 - 168 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2200,
-            "display_string": "Speed 2.20"
+            "value": 3100,
+            "display_string": "Speed 3.10"
           },
           "dps": {
-            "value": 30,
-            "display_string": "(30 damage per second)"
+            "value": 44.999996,
+            "display_string": "(45.0 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 22,
+            "value": 17,
+            "display": {
+              "display_string": "+17 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+22 Attack Power",
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1783,130 +1858,17 @@
           }
         ],
         "sell_price": {
-          "value": 18003,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "80",
-            "copper": "3"
-          }
-        },
-        "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279474?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 279474
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Dustwallow Dirk",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279474?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 279474
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Dagger",
-          "id": 15
-        },
-        "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 43,
-            "max_value": 81,
-            "display_string": "43 - 81 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
-            }
-          },
-          "attack_speed": {
-            "value": 1700,
-            "display_string": "Speed 1.70"
-          },
-          "dps": {
-            "value": 36.47059,
-            "display_string": "(36.5 damage per second)"
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 6,
-            "display": {
-              "display_string": "+6 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 37180,
+          "value": 39757,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "3",
-            "silver": "71",
-            "copper": "80"
+            "silver": "97",
+            "copper": "57"
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2023,8 +1985,8 @@
           }
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {

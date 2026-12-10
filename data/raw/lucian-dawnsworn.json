@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796798967000,
+    "last_login_timestamp": 1796883659000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -120,26 +120,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/260212?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13404?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 260212
+          "id": 13404
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Bad Hat",
+        "name": "Mask of the Unforgiven",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/260212?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13404?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 260212
+          "id": 13404
         },
         "item_class": {
           "key": {
@@ -150,10 +150,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Cloth",
-          "id": 1
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "HEAD",
@@ -164,9 +164,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 65,
+          "value": 132,
           "display": {
-            "display_string": "65 Armor",
+            "display_string": "132 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -178,12 +178,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 17,
+            "value": 13,
             "display": {
-              "display_string": "+17 Intellect",
+              "display_string": "+13 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -194,13 +194,13 @@
           },
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
-            "value": 12,
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spell Damage",
+              "display_string": "+6 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -211,13 +211,13 @@
           },
           {
             "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 37,
+            "value": 20,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+37 Spell Healing",
+              "display_string": "+20 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -228,13 +228,13 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 17,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+17 Spirit",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -245,28 +245,34 @@
           }
         ],
         "sell_price": {
-          "value": 8664,
+          "value": 16004,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "86",
-            "copper": "64"
+            "gold": "1",
+            "silver": "60",
+            "copper": "4"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 52,
+            "display_string": "Requires Level 52"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/7048?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/270123?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Azure Silk Hood",
-            "id": 7048
+            "name": "Ragnar's Favorite Hat",
+            "id": 270123
           },
-          "display_string": "Transmogrified to:\nAzure Silk Hood",
-          "item_modified_appearance_id": 158756
+          "display_string": "Transmogrified to:\nRagnar's Favorite Hat",
+          "item_modified_appearance_id": 304962
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 52,
+          "display_string": "Durability 52 / 60"
         }
       },
       {
@@ -521,8 +527,8 @@
           "second_item_modified_appearance_id": 160516
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 80"
+          "value": 73,
+          "display_string": "Durability 73 / 80"
         }
       },
       {
@@ -760,8 +766,8 @@
           "item_modified_appearance_id": 159055
         },
         "durability": {
-          "value": 133,
-          "display_string": "Durability 133 / 135"
+          "value": 128,
+          "display_string": "Durability 128 / 135"
         }
       },
       {
@@ -1042,8 +1048,8 @@
           "item_modified_appearance_id": 160446
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 43,
+          "display_string": "Durability 43 / 45"
         }
       },
       {
@@ -1187,8 +1193,8 @@
           "item_modified_appearance_id": 159046
         },
         "durability": {
-          "value": 84,
-          "display_string": "Durability 84 / 85"
+          "value": 75,
+          "display_string": "Durability 75 / 85"
         }
       },
       {
@@ -1436,8 +1442,8 @@
           "item_modified_appearance_id": 159056
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 61,
+          "display_string": "Durability 61 / 65"
         }
       },
       {
@@ -1696,8 +1702,8 @@
           "display_string": "Soulforge Armor (1/8)"
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 42,
+          "display_string": "Durability 42 / 45"
         }
       },
       {
@@ -1837,8 +1843,8 @@
           "item_modified_appearance_id": 159047
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 40,
+          "display_string": "Durability 40 / 45"
         }
       },
       {
@@ -2548,8 +2554,8 @@
           "item_modified_appearance_id": 160530
         },
         "durability": {
-          "value": 120,
-          "display_string": "Durability 120 / 120"
+          "value": 118,
+          "display_string": "Durability 118 / 120"
         }
       },
       {
