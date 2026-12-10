@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796787213000,
+    "last_login_timestamp": 1796866863000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/specializations?namespace=profile-forever-us"
     },
@@ -269,16 +269,16 @@
           }
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11755?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18397?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11755
+          "id": 18397
         },
         "slot": {
           "type": "NECK",
@@ -290,12 +290,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Verek's Collar",
+        "name": "Elder Magus Pendant",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11755?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18397?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11755
+          "id": 18397
         },
         "item_class": {
           "key": {
@@ -322,12 +322,12 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 6,
+            "value": 10,
             "display": {
-              "display_string": "+6 Strength",
+              "display_string": "+10 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -338,29 +338,13 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
             "value": 7,
-            "display": {
-              "display_string": "+7 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "DEFENSE_SKILL_RATING",
-              "name": "Defense"
-            },
-            "value": 3,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Defense",
+              "display_string": "+7 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -371,13 +355,29 @@
           },
           {
             "type": {
-              "type": "DODGE_RATING",
-              "name": "Dodge"
+              "type": "ARCANE_RESISTANCE",
+              "name": "Arcane Resistance"
             },
-            "value": 12,
+            "value": 10,
+            "display": {
+              "display_string": "+10 Arcane Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Dodge",
+              "display_string": "+7 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -388,18 +388,18 @@
           }
         ],
         "sell_price": {
-          "value": 16061,
+          "value": 20891,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "60",
-            "copper": "61"
+            "gold": "2",
+            "silver": "8",
+            "copper": "91"
           }
         },
         "requirements": {
           "level": {
-            "value": 51,
-            "display_string": "Requires Level 51"
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "is_subclass_hidden": true
@@ -669,8 +669,8 @@
           "display_string": "The Elements (1/8)"
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -729,9 +729,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274639?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18373?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274639
+          "id": 18373
         },
         "slot": {
           "type": "CHEST",
@@ -743,12 +743,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Sacrificial Chain Vest",
+        "name": "Chestplate of Tranquility",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274639?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18373?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274639
+          "id": 18373
         },
         "item_class": {
           "key": {
@@ -759,10 +759,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mail",
-          "id": 3
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "CHEST",
@@ -773,9 +773,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 284,
+          "value": 174,
           "display": {
-            "display_string": "284 Armor",
+            "display_string": "174 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -790,9 +790,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 6,
+            "value": 20,
             "display": {
-              "display_string": "+6 Intellect",
+              "display_string": "+20 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -803,13 +803,29 @@
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 34,
+            "value": 10,
+            "display": {
+              "display_string": "+10 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 23,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+34 Attack Power",
+              "display_string": "+23 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -823,10 +839,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 16,
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+16 Spirit",
+              "display_string": "+6 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -837,23 +853,23 @@
           }
         ],
         "sell_price": {
-          "value": 13193,
+          "value": 27420,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "31",
-            "copper": "93"
+            "gold": "2",
+            "silver": "74",
+            "copper": "20"
           }
         },
         "requirements": {
           "level": {
-            "value": 42,
-            "display_string": "Requires Level 42"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 120"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -997,8 +1013,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1176,33 +1192,36 @@
           }
         },
         "durability": {
-          "value": 67,
-          "display_string": "Durability 67 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13210?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/15426?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13210
+          "id": 15426
         },
         "slot": {
           "type": "FEET",
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 0,
+        "bonus_list": [
+          12724
+        ],
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Pads of the Dread Wolf",
+        "name": "Peerless Boots of the Falcon",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13210?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/15426?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13210
+          "id": 15426
         },
         "item_class": {
           "key": {
@@ -1223,13 +1242,13 @@
           "name": "Feet"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 116,
+          "value": 103,
           "display": {
-            "display_string": "116 Armor",
+            "display_string": "103 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1241,12 +1260,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 14,
+            "value": 13,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+13 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1257,40 +1276,39 @@
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 40,
-            "is_equip_bonus": true,
+            "value": 13,
             "display": {
-              "display_string": "+40 Attack Power",
+              "display_string": "+13 Agility",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 18703,
+          "value": 13419,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "87",
-            "copper": "3"
+            "silver": "34",
+            "copper": "19"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 53,
+            "display_string": "Requires Level 53"
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 50"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1434,16 +1452,16 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10149?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18349?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10149
+          "id": 18349
         },
         "slot": {
           "type": "HANDS",
@@ -1451,19 +1469,16 @@
         },
         "quantity": 1,
         "context": 1,
-        "bonus_list": [
-          12732
-        ],
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Mighty Gauntlets of Strength",
+        "name": "Gauntlets of Accuracy",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10149?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18349?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10149
+          "id": 18349
         },
         "item_class": {
           "key": {
@@ -1474,23 +1489,23 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "HAND",
           "name": "Hands"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 97,
+          "value": 225,
           "display": {
-            "display_string": "97 Armor",
+            "display_string": "225 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1502,12 +1517,12 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 20,
+            "value": 15,
             "display": {
-              "display_string": "+20 Strength",
+              "display_string": "+15 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1515,15 +1530,49 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 13,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+13 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 10915,
+          "value": 15668,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "9",
-            "copper": "15"
+            "silver": "56",
+            "copper": "68"
           }
         },
         "requirements": {
@@ -1533,8 +1582,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 30"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1954,9 +2003,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10267?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18350?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10267
+          "id": 18350
         },
         "slot": {
           "type": "BACK",
@@ -1964,19 +2013,16 @@
         },
         "quantity": 1,
         "context": 1,
-        "bonus_list": [
-          12725
-        ],
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Masterwork Cape of the Boar",
+        "name": "Amplifying Cloak",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10267?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18350?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10267
+          "id": 18350
         },
         "item_class": {
           "key": {
@@ -1997,13 +2043,13 @@
           "name": "Back"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 39,
+          "value": 43,
           "display": {
-            "display_string": "39 Armor",
+            "display_string": "43 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2015,16 +2061,17 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 10,
+            "value": 15,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Strength",
+              "display_string": "+15 Spell Power",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
@@ -2034,10 +2081,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 10,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spirit",
+              "display_string": "+14 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2048,12 +2095,12 @@
           }
         ],
         "sell_price": {
-          "value": 13337,
+          "value": 15668,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "33",
-            "copper": "37"
+            "silver": "56",
+            "copper": "68"
           }
         },
         "requirements": {
@@ -2222,8 +2269,8 @@
           }
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796787206000,
+    "last_login_timestamp": 1796866506000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -259,16 +259,16 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 41,
+          "display_string": "Durability 41 / 60"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12929?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18381?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12929
+          "id": 18381
         },
         "slot": {
           "type": "NECK",
@@ -280,12 +280,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Emberfury Talisman",
+        "name": "Evil Eye Pendant",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12929?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18381?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12929
+          "id": 18381
         },
         "item_class": {
           "key": {
@@ -312,12 +312,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 8,
+            "value": 15,
             "display": {
-              "display_string": "+8 Stamina",
+              "display_string": "+15 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -328,46 +328,13 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 14,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+14 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
             "value": 7,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Fire Resistance",
+              "display_string": "+7 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -378,18 +345,18 @@
           }
         ],
         "sell_price": {
-          "value": 20891,
+          "value": 21936,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "8",
-            "copper": "91"
+            "silver": "19",
+            "copper": "36"
           }
         },
         "requirements": {
           "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "is_subclass_hidden": true
@@ -515,8 +482,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 37,
+          "display_string": "Durability 37 / 50"
         }
       },
       {
@@ -746,8 +713,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 73,
+          "display_string": "Durability 73 / 100"
         }
       },
       {
@@ -892,8 +859,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 28,
+          "display_string": "Durability 28 / 35"
         }
       },
       {
@@ -1057,8 +1024,8 @@
           }
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 57,
+          "display_string": "Durability 57 / 75"
         }
       },
       {
@@ -1202,8 +1169,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 38,
+          "display_string": "Durability 38 / 50"
         }
       },
       {
@@ -1330,8 +1297,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 29,
+          "display_string": "Durability 29 / 35"
         }
       },
       {
@@ -1582,8 +1549,8 @@
           "display_string": "Shadowcraft Armor (1/8)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 27,
+          "display_string": "Durability 27 / 35"
         }
       },
       {
@@ -2028,7 +1995,7 @@
         },
         "enchantments": [
           {
-            "display_string": "Instant Poison VI (226 |4Charge:Charges;)",
+            "display_string": "Instant Poison VI (140 |4Charge:Charges;)",
             "source_item": {
               "key": {
                 "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
@@ -2040,7 +2007,7 @@
             "enchantment_slot": {
               "id": 8
             },
-            "charges": 226
+            "charges": 140
           }
         ],
         "slot": {
@@ -2171,8 +2138,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 45,
+          "display_string": "Durability 45 / 65"
         }
       },
       {
@@ -2184,7 +2151,7 @@
         },
         "enchantments": [
           {
-            "display_string": "Deadly Poison IV (216 |4Charge:Charges;)",
+            "display_string": "Deadly Poison IV (171 |4Charge:Charges;)",
             "source_item": {
               "key": {
                 "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
@@ -2196,7 +2163,7 @@
             "enchantment_slot": {
               "id": 8
             },
-            "charges": 216
+            "charges": 171
           }
         ],
         "slot": {
@@ -2307,8 +2274,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 45,
+          "display_string": "Durability 45 / 65"
         }
       },
       {
@@ -2421,8 +2388,8 @@
           }
         },
         "durability": {
-          "value": 200,
-          "display_string": "Durability 200 / 200"
+          "value": 160,
+          "display_string": "Durability 160 / 200"
         }
       }
     ],

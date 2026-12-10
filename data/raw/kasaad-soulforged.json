@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796780066000,
+    "last_login_timestamp": 1796867676000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -276,8 +276,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 80"
+          "value": 76,
+          "display_string": "Durability 76 / 80"
         }
       },
       {
@@ -547,8 +547,8 @@
           }
         },
         "durability": {
-          "value": 51,
-          "display_string": "Durability 51 / 80"
+          "value": 75,
+          "display_string": "Durability 75 / 80"
         }
       },
       {
@@ -639,6 +639,23 @@
           },
           "id": 280027
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Intellect +10",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273560?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Chest - Major Intellect",
+              "id": 273560
+            },
+            "enchantment_id": 1893,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
@@ -776,32 +793,33 @@
           }
         },
         "durability": {
-          "value": 92,
-          "display_string": "Durability 92 / 135"
+          "value": 125,
+          "display_string": "Durability 125 / 135"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/250574?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226978?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 250574
+          "id": 226978
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Prefect's Waistguard",
+        "name": "Soulforge Cord",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/250574?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226978?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 250574
+          "id": 226978
         },
         "item_class": {
           "key": {
@@ -826,9 +844,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 324,
+          "value": 380,
           "display": {
-            "display_string": "324 Armor",
+            "display_string": "380 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -843,9 +861,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 10,
+            "value": 13,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+13 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -859,9 +877,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 13,
+            "value": 12,
             "display": {
-              "display_string": "+13 Stamina",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -872,13 +890,30 @@
           },
           {
             "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 10,
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spell Damage",
+              "display_string": "+6 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -892,10 +927,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 30,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+30 Spell Healing",
+              "display_string": "+18 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 12,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+12 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -906,23 +958,142 @@
           }
         ],
         "sell_price": {
-          "value": 13677,
+          "value": 23332,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "36",
-            "copper": "77"
+            "gold": "2",
+            "silver": "33",
+            "copper": "32"
           }
         },
         "requirements": {
-          "level": {
-            "value": 50,
-            "display_string": "Requires Level 50"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Soulforge Armor",
+            "id": 1673
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Boots",
+                "id": 226999
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Chest",
+                "id": 227000
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226982?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Fists",
+                "id": 226982
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Helm",
+                "id": 226997
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Legs",
+                "id": 226996
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Shoulders",
+                "id": 226995
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226978?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Cord",
+                "id": 226978
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226977?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Bindings",
+                "id": 226977
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Soulforge Armor (3/8)"
+        },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 45"
+          "value": 44,
+          "display_string": "Durability 44 / 45"
         }
       },
       {
@@ -1068,8 +1239,8 @@
           }
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 75"
+          "value": 69,
+          "display_string": "Durability 69 / 75"
         }
       },
       {
@@ -1213,32 +1384,33 @@
           }
         },
         "durability": {
-          "value": 46,
-          "display_string": "Durability 46 / 65"
+          "value": 56,
+          "display_string": "Durability 56 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/250584?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226977?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 250584
+          "id": 226977
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Prefect's Wristguards",
+        "name": "Soulforge Bindings",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/250584?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226977?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 250584
+          "id": 226977
         },
         "item_class": {
           "key": {
@@ -1263,9 +1435,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 231,
+          "value": 296,
           "display": {
-            "display_string": "231 Armor",
+            "display_string": "296 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1280,9 +1452,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 8,
+            "value": 9,
             "display": {
-              "display_string": "+8 Intellect",
+              "display_string": "+9 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1296,9 +1468,291 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 6,
+            "value": 8,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+8 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 18,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+18 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 11,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+11 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 23251,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "32",
+            "copper": "51"
+          }
+        },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Soulforge Armor",
+            "id": 1673
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Boots",
+                "id": 226999
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Chest",
+                "id": 227000
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226982?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Fists",
+                "id": 226982
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Helm",
+                "id": 226997
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Legs",
+                "id": 226996
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Shoulders",
+                "id": 226995
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226978?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Cord",
+                "id": 226978
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226977?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Bindings",
+                "id": 226977
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Soulforge Armor (3/8)"
+        },
+        "durability": {
+          "value": 43,
+          "display_string": "Durability 43 / 45"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/226982?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 226982
+        },
+        "slot": {
+          "type": "HANDS",
+          "name": "Hands"
+        },
+        "quantity": 1,
+        "context": 14,
+        "quality": {
+          "type": "EPIC",
+          "name": "Epic"
+        },
+        "name": "Soulforge Fists",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226982?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 226982
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Plate",
+          "id": 4
+        },
+        "inventory_type": {
+          "type": "HAND",
+          "name": "Hands"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 393,
+          "display": {
+            "display_string": "393 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1329,10 +1783,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 23,
+            "value": 24,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+23 Spell Healing",
+              "display_string": "+24 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 18,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+18 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1343,179 +1814,142 @@
           }
         ],
         "sell_price": {
-          "value": 9498,
+          "value": 17516,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "94",
-            "copper": "98"
+            "gold": "1",
+            "silver": "75",
+            "copper": "16"
           }
         },
         "requirements": {
-          "level": {
-            "value": 45,
-            "display_string": "Requires Level 45"
-          }
-        },
-        "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 45"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/250569?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 250569
-        },
-        "slot": {
-          "type": "HANDS",
-          "name": "Hands"
-        },
-        "quantity": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Prefect's Gauntlet",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/250569?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 250569
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Mail",
-          "id": 3
-        },
-        "inventory_type": {
-          "type": "HAND",
-          "name": "Hands"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "armor": {
-          "value": 159,
-          "display": {
-            "display_string": "159 Armor",
-            "color": {
-              "r": 255,
-              "g": 255,
-              "b": 255,
-              "a": 1
-            }
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
               }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 9,
-            "display": {
-              "display_string": "+9 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 21,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+21 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 3893,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "38",
-            "copper": "93"
+            ],
+            "display_string": "Classes: Paladin"
           }
         },
-        "requirements": {
-          "level": {
-            "value": 35,
-            "display_string": "Requires Level 35"
-          }
-        },
-        "transmog": {
-          "item": {
+        "set": {
+          "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/279178?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Veteran Adventurer's Gloves",
-            "id": 279178
+            "name": "Soulforge Armor",
+            "id": 1673
           },
-          "display_string": "Transmogrified to:\nVeteran Adventurer's Gloves",
-          "item_modified_appearance_id": 310902
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Boots",
+                "id": 226999
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Chest",
+                "id": 227000
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226982?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Fists",
+                "id": 226982
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Helm",
+                "id": 226997
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Legs",
+                "id": 226996
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Shoulders",
+                "id": 226995
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226978?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Cord",
+                "id": 226978
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226977?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Bindings",
+                "id": 226977
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Soulforge Armor (3/8)"
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 40"
+          "value": 52,
+          "display_string": "Durability 52 / 55"
         }
       },
       {
@@ -2178,6 +2612,23 @@
           },
           "id": 276404
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Revelation",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273629?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Weapon - Revelation",
+              "id": 273629
+            },
+            "enchantment_id": 8217,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2287,8 +2738,8 @@
           }
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 90"
+          "value": 84,
+          "display_string": "Durability 84 / 90"
         }
       },
       {
@@ -2440,8 +2891,8 @@
           }
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2517,6 +2968,119 @@
             "display_string": "Requires Level 60"
           }
         }
+      }
+    ],
+    "equipped_item_sets": [
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Soulforge Armor",
+          "id": 1673
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Boots",
+              "id": 226999
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Chest",
+              "id": 227000
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226982?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Fists",
+              "id": 226982
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Helm",
+              "id": 226997
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Legs",
+              "id": 226996
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Shoulders",
+              "id": 226995
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226978?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Cord",
+              "id": 226978
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226977?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Soulforge Bindings",
+              "id": 226977
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "Set: +8 All Resistances.",
+            "required_count": 2,
+            "is_active": true
+          },
+          {
+            "display_string": "Set: Restores 8 mana per 5 sec.",
+            "required_count": 3,
+            "is_active": true
+          },
+          {
+            "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+            "required_count": 5
+          },
+          {
+            "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+            "required_count": 6
+          }
+        ],
+        "display_string": "Soulforge Armor (3/8)"
       }
     ]
   }
