@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sunflower-radius/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796942365000,
+    "last_login_timestamp": 1796961881000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sunflower-radius/specializations?namespace=profile-forever-us"
     },
@@ -270,8 +270,8 @@
           "item_modified_appearance_id": 159283
         },
         "durability": {
-          "value": 21,
-          "display_string": "Durability 21 / 50"
+          "value": 48,
+          "display_string": "Durability 48 / 50"
         }
       },
       {
@@ -552,8 +552,8 @@
           "display_string": "Ironfeather Armor (2/2)"
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 60"
+          "value": 58,
+          "display_string": "Durability 58 / 60"
         }
       },
       {
@@ -790,8 +790,8 @@
           "display_string": "Ironfeather Armor (2/2)"
         },
         "durability": {
-          "value": 81,
-          "display_string": "Durability 81 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -935,8 +935,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1081,8 +1081,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 90"
+          "value": 87,
+          "display_string": "Durability 87 / 90"
         }
       },
       {
@@ -1243,8 +1243,8 @@
           }
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 40"
+          "value": 38,
+          "display_string": "Durability 38 / 40"
         }
       },
       {
@@ -1343,8 +1343,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 30"
+          "value": 28,
+          "display_string": "Durability 28 / 30"
         }
       },
       {
@@ -1490,33 +1490,33 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/17768?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22433?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17768
+          "id": 22433
         },
         "slot": {
           "type": "FINGER_1",
           "name": "Ring 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Woodseed Hoop",
+        "name": "Don Mauricio's Band of Domination",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/17768?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22433?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17768
+          "id": 22433
         },
         "item_class": {
           "key": {
@@ -1540,15 +1540,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
             "value": 10,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1559,13 +1560,30 @@
           },
           {
             "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 6,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Power",
+              "display_string": "+11 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1576,12 +1594,18 @@
           }
         ],
         "sell_price": {
-          "value": 8736,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "87",
-            "copper": "36"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "is_subclass_hidden": true
@@ -1698,13 +1722,93 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/13968?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13968
+        },
+        "slot": {
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Eye of the Beast",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13968?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13968
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318956?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Increased Critical 1 - Spell",
+              "id": 1318956
+            },
+            "description": "Equip: Improves your chance to get a Critical Strike with Spells by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1287840?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Eye of the Beast",
+              "id": 1287840
+            },
+            "description": "Use: Increases your Spell Hit chance by 7% for 20 sec. (5 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/22268?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 22268
         },
         "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
         },
         "quantity": 1,
         "context": 1,
@@ -1785,86 +1889,6 @@
           "level": {
             "value": 58,
             "display_string": "Requires Level 58"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13968?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13968
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Eye of the Beast",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13968?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13968
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318956?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Increased Critical 1 - Spell",
-              "id": 1318956
-            },
-            "description": "Equip: Improves your chance to get a Critical Strike with Spells by 1.0%."
-          },
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1287840?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Eye of the Beast",
-              "id": 1287840
-            },
-            "description": "Use: Increases your Spell Hit chance by 7% for 20 sec. (5 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 23033,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
           }
         },
         "is_subclass_hidden": true

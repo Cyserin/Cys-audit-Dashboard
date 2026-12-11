@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796872467000,
+    "last_login_timestamp": 1796960156000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -250,8 +250,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 70"
+          "value": 51,
+          "display_string": "Durability 51 / 70"
         }
       },
       {
@@ -629,8 +629,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 70"
+          "value": 53,
+          "display_string": "Durability 53 / 70"
         }
       },
       {
@@ -975,8 +975,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 120"
+          "value": 88,
+          "display_string": "Durability 88 / 120"
         }
       },
       {
@@ -1264,8 +1264,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 40"
+          "value": 30,
+          "display_string": "Durability 30 / 40"
         }
       },
       {
@@ -1553,8 +1553,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 90"
+          "value": 68,
+          "display_string": "Durability 68 / 90"
         }
       },
       {
@@ -1809,8 +1809,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 60"
+          "value": 45,
+          "display_string": "Durability 45 / 60"
         }
       },
       {
@@ -2080,8 +2080,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 40"
+          "value": 31,
+          "display_string": "Durability 31 / 40"
         }
       },
       {
@@ -2353,33 +2353,33 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 40"
+          "value": 30,
+          "display_string": "Durability 30 / 40"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9533?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13098?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9533
+          "id": 13098
         },
         "slot": {
           "type": "FINGER_1",
           "name": "Ring 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Masons Fraternity Ring",
+        "name": "Painweaver Band",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9533?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13098?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9533
+          "id": 13098
         },
         "item_class": {
           "key": {
@@ -2406,12 +2406,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 14,
+            "value": 9,
             "display": {
-              "display_string": "+14 Agility",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2422,28 +2422,52 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 5,
+            "value": 14,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+14 Critical Strike",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 12,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+12 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 10483,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "4",
-            "copper": "83"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "is_subclass_hidden": true
@@ -2781,9 +2805,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11930?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22269?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11930
+          "id": 22269
         },
         "slot": {
           "type": "BACK",
@@ -2795,12 +2819,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "The Emperor's New Cape",
+        "name": "Shadow Prowler's Cloak",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11930?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22269?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11930
+          "id": 22269
         },
         "item_class": {
           "key": {
@@ -2825,9 +2849,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 43,
+          "value": 45,
           "display": {
-            "display_string": "43 Armor",
+            "display_string": "45 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2842,9 +2866,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 8,
+            "value": 16,
             "display": {
-              "display_string": "+8 Agility",
+              "display_string": "+16 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2858,9 +2882,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 16,
+            "value": 9,
             "display": {
-              "display_string": "+16 Stamina",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2871,18 +2895,18 @@
           }
         ],
         "sell_price": {
-          "value": 14588,
+          "value": 17274,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "45",
-            "copper": "88"
+            "silver": "72",
+            "copper": "74"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "transmog": {
@@ -2901,13 +2925,160 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/280021?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 280021
+        },
+        "slot": {
+          "type": "MAIN_HAND",
+          "name": "Main Hand"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Tooth of the Matriarch",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280021?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 280021
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Weapon",
+          "id": 2
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Dagger",
+          "id": 15
+        },
+        "inventory_type": {
+          "type": "WEAPON",
+          "name": "One-Hand"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "weapon": {
+          "damage": {
+            "min_value": 49,
+            "max_value": 92,
+            "display_string": "49 - 92 Damage",
+            "damage_class": {
+              "type": "PHYSICAL",
+              "name": "Physical"
+            }
+          },
+          "attack_speed": {
+            "value": 1700,
+            "display_string": "Speed 1.70"
+          },
+          "dps": {
+            "value": 41.47059,
+            "display_string": "(41.5 damage per second)"
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Nature Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 56943,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "5",
+            "silver": "69",
+            "copper": "43"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
+          }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Eater of the Dead",
+            "id": 10805
+          },
+          "display_string": "Transmogrified to:\nEater of the Dead",
+          "item_modified_appearance_id": 160185
+        },
+        "durability": {
+          "value": 59,
+          "display_string": "Durability 59 / 65"
+        }
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/280029?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 280029
         },
         "slot": {
-          "type": "MAIN_HAND",
-          "name": "Main Hand"
+          "type": "OFF_HAND",
+          "name": "Off Hand"
         },
         "quantity": 1,
         "context": 1,
@@ -3042,155 +3213,8 @@
           "item_modified_appearance_id": 160185
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 90"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280021?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 280021
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Tooth of the Matriarch",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280021?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 280021
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Dagger",
-          "id": 15
-        },
-        "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 49,
-            "max_value": 92,
-            "display_string": "49 - 92 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
-            }
-          },
-          "attack_speed": {
-            "value": 1700,
-            "display_string": "Speed 1.70"
-          },
-          "dps": {
-            "value": 41.47059,
-            "display_string": "(41.5 damage per second)"
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Nature Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 56943,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "5",
-            "silver": "69",
-            "copper": "43"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
-          }
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Eater of the Dead",
-            "id": 10805
-          },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
-        },
-        "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 65"
+          "value": 81,
+          "display_string": "Durability 81 / 90"
         }
       },
       {
@@ -3354,8 +3378,8 @@
           "item_modified_appearance_id": 160185
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 75"
+          "value": 58,
+          "display_string": "Durability 58 / 75"
         }
       },
       {

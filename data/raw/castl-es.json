@@ -43,7 +43,7 @@
     },
     "level": 60,
     "experience": 0,
-    "achievement_points": 0,
+    "achievement_points": 1,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/achievements?namespace=profile-forever-us"
     },
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796882751000,
+    "last_login_timestamp": 1796967818000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/specializations?namespace=profile-forever-us"
     },
@@ -120,26 +120,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13404?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226829?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13404
+          "id": 226829
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Mask of the Unforgiven",
+        "name": "Darkmantle Cap",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13404?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226829?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13404
+          "id": 226829
         },
         "item_class": {
           "key": {
@@ -164,9 +164,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 132,
+          "value": 150,
           "display": {
-            "display_string": "132 Armor",
+            "display_string": "150 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -178,12 +178,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 13,
+            "value": 25,
             "display": {
-              "display_string": "+13 Stamina",
+              "display_string": "+25 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -194,34 +194,16 @@
           },
           {
             "type": {
-              "type": "DEFENSE_SKILL_RATING",
-              "name": "Defense"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 6,
-            "is_equip_bonus": true,
+            "value": 21,
             "display": {
-              "display_string": "+6 Defense",
+              "display_string": "+21 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
-            },
-            "value": 20,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+20 Hit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
@@ -242,22 +224,174 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/27037?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Stealth 08",
+              "id": 27037
+            },
+            "description": "Equip: Increases your effective stealth level by 2."
           }
         ],
         "sell_price": {
-          "value": 16004,
+          "value": 23915,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "60",
-            "copper": "4"
+            "gold": "2",
+            "silver": "39",
+            "copper": "15"
           }
         },
         "requirements": {
-          "level": {
-            "value": 52,
-            "display_string": "Requires Level 52"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rogue",
+                "id": 4
+              }
+            ],
+            "display_string": "Classes: Rogue"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1676?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Darkmantle Armor",
+            "id": 1676
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226831?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Darkmantle Footpads",
+                "id": 226831
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226825?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Darkmantle Tunic",
+                "id": 226825
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226850?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Darkmantle Gloves",
+                "id": 226850
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226829?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Darkmantle Cap",
+                "id": 226829
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226848?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Darkmantle Legs",
+                "id": 226848
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226826?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Darkmantle Spaulders",
+                "id": 226826
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226846?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Darkmantle Waist",
+                "id": 226846
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226830?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Darkmantle Bracers",
+                "id": 226830
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 15 health per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Chance on melee attack to restore 20 Energy.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
+            },
+            {
+              "display_string": "(6) Set: +40 Attack Power.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Darkmantle Armor (5/8)"
         },
         "transmog": {
           "item": {
@@ -271,8 +405,8 @@
           "item_modified_appearance_id": 159419
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 46,
+          "display_string": "Durability 46 / 70"
         }
       },
       {
@@ -539,11 +673,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226852?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226825?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Chest",
-                "id": 226852
-              }
+                "name": "Darkmantle Tunic",
+                "id": 226825
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -557,11 +692,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226849?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226829?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Helm",
-                "id": 226849
-              }
+                "name": "Darkmantle Cap",
+                "id": 226829
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -585,12 +721,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226832?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226846?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Belt",
-                "id": 226832
-              },
-              "is_equipped": true
+                "name": "Darkmantle Waist",
+                "id": 226846
+              }
             },
             {
               "item": {
@@ -620,15 +755,16 @@
               "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
               "display_string": "(6) Set: +40 Attack Power.",
               "required_count": 6
             }
           ],
-          "display_string": "Darkmantle Armor (4/8)"
+          "display_string": "Darkmantle Armor (5/8)"
         },
         "transmog": {
           "item": {
@@ -650,8 +786,8 @@
           "second_item_modified_appearance_id": 157553
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 41,
+          "display_string": "Durability 41 / 60"
         }
       },
       {
@@ -738,243 +874,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/14637?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226825?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 14637
+          "id": 226825
         },
         "slot": {
           "type": "CHEST",
           "name": "Chest"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Cadaverous Armor",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/14637?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 14637
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Leather",
-          "id": 2
-        },
-        "inventory_type": {
-          "type": "CHEST",
-          "name": "Chest"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "armor": {
-          "value": 172,
-          "display": {
-            "display_string": "172 Armor",
-            "color": {
-              "r": 255,
-              "g": 255,
-              "b": 255,
-              "a": 1
-            }
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "DODGE_RATING",
-              "name": "Dodge"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Dodge",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 60,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+60 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 26114,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "61",
-            "copper": "14"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
-          }
-        },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/121?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Cadaverous Garb",
-            "id": 121
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14637?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Cadaverous Armor",
-                "id": 14637
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14636?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Cadaverous Belt",
-                "id": 14636
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14640?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Cadaverous Gloves",
-                "id": 14640
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14638?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Cadaverous Leggings",
-                "id": 14638
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14641?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Cadaverous Walkers",
-                "id": 14641
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(3) Set: +10 Attack Power.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(3) Set: Reduces the duration of all movement impairing effects on you by 10%.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(4) Set: +5 All Resistances.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: Improves your chance to hit by 2.0%.",
-              "required_count": 5
-            }
-          ],
-          "display_string": "Cadaverous Garb (1/5)"
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/6584?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Scouting Tunic",
-            "id": 6584
-          },
-          "display_string": "Transmogrified to:\nScouting Tunic",
-          "item_modified_appearance_id": 158578
-        },
-        "durability": {
-          "value": 98,
-          "display_string": "Durability 98 / 100"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/226832?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 226832
-        },
-        "slot": {
-          "type": "WAIST",
-          "name": "Waist"
         },
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Darkmantle Belt",
+        "name": "Darkmantle Tunic",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/226832?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226825?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226832
+          "id": 226825
         },
         "item_class": {
           "key": {
@@ -991,17 +910,17 @@
           "id": 2
         },
         "inventory_type": {
-          "type": "WAIST",
-          "name": "Waist"
+          "type": "CHEST",
+          "name": "Chest"
         },
         "binding": {
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 102,
+          "value": 185,
           "display": {
-            "display_string": "102 Armor",
+            "display_string": "185 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1016,25 +935,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 17,
+            "value": 31,
             "display": {
-              "display_string": "+17 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Strength",
+              "display_string": "+31 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1048,9 +951,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 13,
+            "value": 15,
             "display": {
-              "display_string": "+13 Stamina",
+              "display_string": "+15 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1061,13 +964,30 @@
           },
           {
             "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 15,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+15 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 7,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Spirit",
+              "display_string": "+10 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1078,12 +998,12 @@
           }
         ],
         "sell_price": {
-          "value": 15518,
+          "value": 34633,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "55",
-            "copper": "18"
+            "gold": "3",
+            "silver": "46",
+            "copper": "33"
           }
         },
         "requirements": {
@@ -1122,11 +1042,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226852?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226825?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Chest",
-                "id": 226852
-              }
+                "name": "Darkmantle Tunic",
+                "id": 226825
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1140,11 +1061,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226849?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226829?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Helm",
-                "id": 226849
-              }
+                "name": "Darkmantle Cap",
+                "id": 226829
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1168,12 +1090,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226832?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226846?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Belt",
-                "id": 226832
-              },
-              "is_equipped": true
+                "name": "Darkmantle Waist",
+                "id": 226846
+              }
             },
             {
               "item": {
@@ -1203,15 +1124,168 @@
               "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
               "display_string": "(6) Set: +40 Attack Power.",
               "required_count": 6
             }
           ],
-          "display_string": "Darkmantle Armor (4/8)"
+          "display_string": "Darkmantle Armor (5/8)"
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/6584?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Scouting Tunic",
+            "id": 6584
+          },
+          "display_string": "Transmogrified to:\nScouting Tunic",
+          "item_modified_appearance_id": 158578
+        },
+        "durability": {
+          "value": 80,
+          "display_string": "Durability 80 / 120"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/272395?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 272395
+        },
+        "slot": {
+          "type": "WAIST",
+          "name": "Waist"
+        },
+        "quantity": 1,
+        "context": 14,
+        "quality": {
+          "type": "EPIC",
+          "name": "Epic"
+        },
+        "name": "Assassin's Waistguard",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272395?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 272395
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Leather",
+          "id": 2
+        },
+        "inventory_type": {
+          "type": "WAIST",
+          "name": "Waist"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 104,
+          "display": {
+            "display_string": "104 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 21,
+            "display": {
+              "display_string": "+21 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 20,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+20 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 50000,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "5",
+            "silver": "0",
+            "copper": "0"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rogue",
+                "id": 4
+              }
+            ],
+            "display_string": "Classes: Rogue"
+          }
         },
         "transmog": {
           "item": {
@@ -1225,8 +1299,8 @@
           "item_modified_appearance_id": 160036
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 26,
+          "display_string": "Durability 26 / 40"
         }
       },
       {
@@ -1421,8 +1495,8 @@
           "item_modified_appearance_id": 158581
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 50,
+          "display_string": "Durability 50 / 75"
         }
       },
       {
@@ -1591,11 +1665,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226852?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226825?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Chest",
-                "id": 226852
-              }
+                "name": "Darkmantle Tunic",
+                "id": 226825
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1609,11 +1684,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226849?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226829?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Helm",
-                "id": 226849
-              }
+                "name": "Darkmantle Cap",
+                "id": 226829
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1637,12 +1713,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226832?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226846?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Belt",
-                "id": 226832
-              },
-              "is_equipped": true
+                "name": "Darkmantle Waist",
+                "id": 226846
+              }
             },
             {
               "item": {
@@ -1672,15 +1747,16 @@
               "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
               "display_string": "(6) Set: +40 Attack Power.",
               "required_count": 6
             }
           ],
-          "display_string": "Darkmantle Armor (4/8)"
+          "display_string": "Darkmantle Armor (5/8)"
         },
         "transmog": {
           "item": {
@@ -1694,8 +1770,8 @@
           "item_modified_appearance_id": 160035
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 42,
+          "display_string": "Durability 42 / 60"
         }
       },
       {
@@ -1886,11 +1962,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226852?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226825?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Chest",
-                "id": 226852
-              }
+                "name": "Darkmantle Tunic",
+                "id": 226825
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1904,11 +1981,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226849?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226829?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Helm",
-                "id": 226849
-              }
+                "name": "Darkmantle Cap",
+                "id": 226829
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1932,12 +2010,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226832?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226846?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Darkmantle Belt",
-                "id": 226832
-              },
-              "is_equipped": true
+                "name": "Darkmantle Waist",
+                "id": 226846
+              }
             },
             {
               "item": {
@@ -1967,15 +2044,16 @@
               "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
               "display_string": "(6) Set: +40 Attack Power.",
               "required_count": 6
             }
           ],
-          "display_string": "Darkmantle Armor (4/8)"
+          "display_string": "Darkmantle Armor (5/8)"
         },
         "transmog": {
           "item": {
@@ -1989,8 +2067,8 @@
           "item_modified_appearance_id": 157147
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 24,
+          "display_string": "Durability 24 / 35"
         }
       },
       {
@@ -2185,8 +2263,8 @@
           "item_modified_appearance_id": 308613
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 23,
+          "display_string": "Durability 23 / 35"
         }
       },
       {
@@ -2422,9 +2500,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/260205?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 260205
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2436,12 +2514,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Carrot on a Stick",
+        "name": "Highborne Research Tablet",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/260205?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 260205
         },
         "item_class": {
           "key": {
@@ -2470,21 +2548,21 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318159?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mount Speed",
-              "id": 13587
+              "name": "Ancient Power",
+              "id": 1318159
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "description": "Equip: Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs."
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 12966,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "gold": "1",
+            "silver": "29",
+            "copper": "66"
           }
         },
         "is_subclass_hidden": true
@@ -2746,36 +2824,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Sharpened +8",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Dense Sharpening Stone",
-              "id": 12404
-            },
-            "enchantment_id": 1643,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
-          },
-          {
-            "display_string": "Instant Poison VI (245 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison VI",
-              "id": 8928
-            },
-            "enchantment_id": 625,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 245
           }
         ],
         "slot": {
@@ -2937,8 +2985,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 59,
+          "display_string": "Durability 59 / 90"
         }
       },
       {
@@ -2963,36 +3011,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Sharpened +8",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Dense Sharpening Stone",
-              "id": 12404
-            },
-            "enchantment_id": 1643,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
-          },
-          {
-            "display_string": "Instant Poison VI (245 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison VI",
-              "id": 8928
-            },
-            "enchantment_id": 625,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 245
           }
         ],
         "slot": {
@@ -3155,8 +3173,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 59,
+          "display_string": "Durability 59 / 90"
         }
       },
       {
@@ -3270,8 +3288,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 54,
+          "display_string": "Durability 54 / 75"
         }
       },
       {
@@ -3420,11 +3438,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226852?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226825?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Darkmantle Chest",
-              "id": 226852
-            }
+              "name": "Darkmantle Tunic",
+              "id": 226825
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3438,11 +3457,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226849?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226829?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Darkmantle Helm",
-              "id": 226849
-            }
+              "name": "Darkmantle Cap",
+              "id": 226829
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3466,12 +3486,11 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226832?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226846?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Darkmantle Belt",
-              "id": 226832
-            },
-            "is_equipped": true
+              "name": "Darkmantle Waist",
+              "id": 226846
+            }
           },
           {
             "item": {
@@ -3501,15 +3520,16 @@
             "is_active": true
           },
           {
-            "display_string": "(5) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-            "required_count": 5
+            "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+            "required_count": 5,
+            "is_active": true
           },
           {
             "display_string": "(6) Set: +40 Attack Power.",
             "required_count": 6
           }
         ],
-        "display_string": "Darkmantle Armor (4/8)"
+        "display_string": "Darkmantle Armor (5/8)"
       },
       {
         "item_set": {
@@ -3588,82 +3608,6 @@
           }
         ],
         "display_string": "Devilsaur Armor (2/2)"
-      },
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/121?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Cadaverous Garb",
-          "id": 121
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14637?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Armor",
-              "id": 14637
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14636?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Belt",
-              "id": 14636
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14640?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Gloves",
-              "id": 14640
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14638?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Leggings",
-              "id": 14638
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14641?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Walkers",
-              "id": 14641
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(3) Set: +10 Attack Power.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(3) Set: Reduces the duration of all movement impairing effects on you by 10%.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: +5 All Resistances.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Improves your chance to hit by 2.0%.",
-            "required_count": 5
-          }
-        ],
-        "display_string": "Cadaverous Garb (1/5)"
       }
     ]
   }

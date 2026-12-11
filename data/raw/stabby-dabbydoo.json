@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796866506000,
+    "last_login_timestamp": 1796956170000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 60"
+          "value": 59,
+          "display_string": "Durability 59 / 60"
         }
       },
       {
@@ -482,8 +482,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -548,15 +548,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Stamina +3 and Armor +24",
+            "display_string": "Enchanted: All Stats +3",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/4265?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273540?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Heavy Armor Kit",
-              "id": 4265
+              "name": "Enchant Chest - Stats",
+              "id": 273540
             },
-            "enchantment_id": 8484,
+            "enchantment_id": 928,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -713,8 +713,8 @@
           }
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -859,8 +859,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1024,8 +1024,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1169,8 +1169,8 @@
           }
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1180,6 +1180,23 @@
           },
           "id": 22204
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +7",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273616?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Bracer - Greater Agility",
+              "id": 273616
+            },
+            "enchantment_id": 1887,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
@@ -1297,8 +1314,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1308,6 +1325,23 @@
           },
           "id": 16712
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +10",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273549?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Gloves - Greater Agility",
+              "id": 273549
+            },
+            "enchantment_id": 8206,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "HANDS",
           "name": "Hands"
@@ -1549,8 +1583,8 @@
           "display_string": "Shadowcraft Armor (1/8)"
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1897,6 +1931,23 @@
           },
           "id": 10098
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +3",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273528?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Cloak - Lesser Agility",
+              "id": 273528
+            },
+            "enchantment_id": 849,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "BACK",
           "name": "Back"
@@ -1995,19 +2046,19 @@
         },
         "enchantments": [
           {
-            "display_string": "Instant Poison VI (140 |4Charge:Charges;)",
+            "display_string": "Enchanted: Weapon Damage +4",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273465?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Instant Poison VI",
-              "id": 8928
+              "name": "Enchant 2H Weapon - Minor Impact",
+              "id": 273465
             },
-            "enchantment_id": 625,
+            "enchantment_id": 805,
             "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 140
+              "id": 0,
+              "type": "PERMANENT"
+            }
           }
         ],
         "slot": {
@@ -2138,32 +2189,32 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/4091?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18392?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4091
+          "id": 18392
         },
         "enchantments": [
           {
-            "display_string": "Deadly Poison IV (171 |4Charge:Charges;)",
+            "display_string": "Enchanted: Weapon Damage +4",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273465?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Deadly Poison IV",
-              "id": 8985
+              "name": "Enchant 2H Weapon - Minor Impact",
+              "id": 273465
             },
-            "enchantment_id": 627,
+            "enchantment_id": 805,
             "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 171
+              "id": 0,
+              "type": "PERMANENT"
+            }
           }
         ],
         "slot": {
@@ -2171,16 +2222,17 @@
           "name": "Off Hand"
         },
         "quantity": 1,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Widowmaker",
+        "name": "Distracting Dagger",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/4091?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18392?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4091
+          "id": 18392
         },
         "item_class": {
           "key": {
@@ -2197,31 +2249,30 @@
           "id": 15
         },
         "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
+          "type": "WEAPONOFFHAND",
+          "name": "Off Hand"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
         "weapon": {
           "damage": {
-            "min_value": 42,
-            "max_value": 78,
-            "display_string": "42 - 78 Damage",
+            "min_value": 37,
+            "max_value": 69,
+            "display_string": "37 - 69 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1900,
-            "display_string": "Speed 1.90"
+            "value": 1300,
+            "display_string": "Speed 1.30"
           },
           "dps": {
-            "value": 31.578945,
-            "display_string": "(31.6 damage per second)"
+            "value": 40.76923,
+            "display_string": "(40.8 damage per second)"
           }
         },
         "stats": [
@@ -2230,9 +2281,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 8,
+            "value": 3,
             "display": {
-              "display_string": "+8 Agility",
+              "display_string": "+3 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2243,39 +2294,57 @@
           },
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "EXPERTISE_RATING",
+              "name": "Expertise"
             },
-            "value": 7,
+            "value": 5,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Strength",
+              "display_string": "+5 Expertise",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_DAGGERS_SKILL,",
+              "name": "Daggers Skill"
+            },
+            "value": 1,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+1 Daggers Skill",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 22479,
+          "value": 54840,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "24",
-            "copper": "79"
+            "gold": "5",
+            "silver": "48",
+            "copper": "40"
           }
         },
         "requirements": {
           "level": {
-            "value": 42,
-            "display_string": "Requires Level 42"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 65"
+          "value": 64,
+          "display_string": "Durability 64 / 65"
         }
       },
       {
@@ -2388,8 +2457,8 @@
           }
         },
         "durability": {
-          "value": 160,
-          "display_string": "Durability 160 / 200"
+          "value": 200,
+          "display_string": "Durability 200 / 200"
         }
       }
     ],

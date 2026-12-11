@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 58,
-    "experience": 183232,
+    "level": 60,
+    "experience": 0,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796947858000,
+    "last_login_timestamp": 1796966385000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -239,8 +239,8 @@
           }
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 70"
+          "value": 52,
+          "display_string": "Durability 52 / 70"
         }
       },
       {
@@ -538,8 +538,8 @@
           "display_string": "Defias Enforcer's Garb (1/5)"
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 60"
+          "value": 37,
+          "display_string": "Durability 37 / 60"
         }
       },
       {
@@ -698,8 +698,8 @@
           }
         },
         "durability": {
-          "value": 94,
-          "display_string": "Durability 94 / 100"
+          "value": 66,
+          "display_string": "Durability 66 / 100"
         }
       },
       {
@@ -838,8 +838,8 @@
           }
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -961,8 +961,8 @@
           }
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 75"
+          "value": 56,
+          "display_string": "Durability 56 / 75"
         }
       },
       {
@@ -1067,8 +1067,8 @@
           }
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 45"
+          "value": 33,
+          "display_string": "Durability 33 / 45"
         }
       },
       {
@@ -1178,8 +1178,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 24,
+          "display_string": "Durability 24 / 30"
         }
       },
       {
@@ -1300,8 +1300,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 21,
+          "display_string": "Durability 21 / 30"
         }
       },
       {
@@ -1615,9 +1615,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/276337?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 276337
         },
         "slot": {
           "type": "TRINKET_2",
@@ -1626,15 +1626,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Argent Dawn Commission",
+        "name": "Thaelemaches' Talisman",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/276337?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 276337
         },
         "item_class": {
           "key": {
@@ -1658,8 +1658,79 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "description": "Equipping this badge is an indication of service to the Argent Dawn.",
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 18,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+18 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "FIRE_RESISTANCE",
+              "name": "Fire Resistance"
+            },
+            "value": 6,
+            "display": {
+              "display_string": "+6 Fire Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
+            },
+            "value": 6,
+            "display": {
+              "display_string": "+6 Shadow Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1299440?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Demonbane",
+              "id": 1299440
+            },
+            "description": "Use: Fear all Demons within 15 yds for 6 sec. (5 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 15484,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "54",
+            "copper": "84"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -1909,8 +1980,8 @@
           }
         },
         "durability": {
-          "value": 99,
-          "display_string": "Durability 99 / 100"
+          "value": 88,
+          "display_string": "Durability 88 / 100"
         }
       },
       {
@@ -2028,8 +2099,8 @@
           }
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 57,
+          "display_string": "Durability 57 / 75"
         }
       },
       {

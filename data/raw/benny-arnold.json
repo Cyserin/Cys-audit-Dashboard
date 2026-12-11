@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796939465000,
+    "last_login_timestamp": 1796952245000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/specializations?namespace=profile-forever-us"
     },
@@ -733,6 +733,23 @@
           },
           "id": 18373
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: All Stats +3",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273540?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Chest - Stats",
+              "id": 273540
+            },
+            "enchantment_id": 928,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
@@ -1203,6 +1220,23 @@
           },
           "id": 15426
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Speed Increase",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/289559?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Boots - Speed",
+              "id": 289559
+            },
+            "enchantment_id": 8737,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
@@ -1318,6 +1352,23 @@
           },
           "id": 12966
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Strength +7",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273539?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Bracer - Greater Strength",
+              "id": 273539
+            },
+            "enchantment_id": 927,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
@@ -1463,6 +1514,23 @@
           },
           "id": 18349
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Haste +1%",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273544?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Gloves - Minor Haste",
+              "id": 273544
+            },
+            "enchantment_id": 931,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "HANDS",
           "name": "Hands"
@@ -1813,26 +1881,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18371?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18371
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Mindtap Talisman",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18371?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18371
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -1857,50 +1925,35 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Mana Regeneration per 5 sec",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1302205?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mindtap",
-              "id": 1302205
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Use: Tap your mind, restoring 1,250 mana over 10 sec, but reducing Intellect by 60 for 2 min. (7 Min Cooldown)"
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 20891,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "8",
-            "copper": "91"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "silver": "30",
+            "copper": "33"
           }
         },
         "is_subclass_hidden": true
@@ -2003,10 +2056,27 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18350?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12968?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18350
+          "id": 12968
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +3",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273528?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Cloak - Lesser Agility",
+              "id": 273528
+            },
+            "enchantment_id": 849,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "BACK",
           "name": "Back"
@@ -2017,12 +2087,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Amplifying Cloak",
+        "name": "Frostweaver Cape",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18350?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12968?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18350
+          "id": 12968
         },
         "item_class": {
           "key": {
@@ -2047,9 +2117,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 43,
+          "value": 45,
           "display": {
-            "display_string": "43 Armor",
+            "display_string": "45 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2061,13 +2131,28 @@
         "stats": [
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 15,
-            "is_equip_bonus": true,
+            "value": 13,
             "display": {
-              "display_string": "+15 Spell Power",
+              "display_string": "+13 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "FROST_RESISTANCE",
+              "name": "Frost Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Frost Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2078,13 +2163,13 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "BONUS_STAT_FROST_DAMAGE_DONE",
+              "name": "Frost Damage"
             },
-            "value": 14,
+            "value": 13,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Spirit",
+              "display_string": "+13 Frost Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2095,18 +2180,18 @@
           }
         ],
         "sell_price": {
-          "value": 15668,
+          "value": 17274,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "56",
-            "copper": "68"
+            "silver": "72",
+            "copper": "74"
           }
         },
         "requirements": {
           "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "is_subclass_hidden": true
@@ -2119,6 +2204,21 @@
           "id": 280056
         },
         "enchantments": [
+          {
+            "display_string": "Enchanted: Crusader",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273566?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Weapon - Crusader",
+              "id": 273566
+            },
+            "enchantment_id": 1900,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          },
           {
             "display_string": "Windfury 4",
             "enchantment_id": 1669,

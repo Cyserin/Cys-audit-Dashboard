@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 47,
-    "experience": 122620,
+    "level": 48,
+    "experience": 116267,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796915958000,
+    "last_login_timestamp": 1796969134000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -120,9 +120,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/275028?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270099?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275028
+          "id": 270099
         },
         "slot": {
           "type": "HEAD",
@@ -131,15 +131,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Twilight Mine Light",
+        "name": "Magister Cowl",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/275028?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270099?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275028
+          "id": 270099
         },
         "item_class": {
           "key": {
@@ -164,9 +164,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 48,
+          "value": 57,
           "display": {
-            "display_string": "48 Armor",
+            "display_string": "57 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -178,29 +178,13 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
             },
-            "value": 12,
-            "display": {
-              "display_string": "+12 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
-            },
-            "value": 13,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+13 Spell Power",
+              "display_string": "+8 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -211,13 +195,13 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_MINING_SKILL,",
-              "name": "Mining Skill"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 4,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Mining Skill",
+              "display_string": "+18 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -228,17 +212,17 @@
           }
         ],
         "sell_price": {
-          "value": 5018,
+          "value": 7994,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "50",
-            "copper": "18"
+            "silver": "79",
+            "copper": "94"
           }
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 45"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -475,8 +459,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 45"
+          "value": 35,
+          "display_string": "Durability 35 / 45"
         }
       },
       {
@@ -539,26 +523,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274941?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/9415?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274941
+          "id": 9415
         },
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Bristle Hills Mystic Robe",
+        "name": "Grimlok's Tribal Vestments",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274941?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/9415?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274941
+          "id": 9415
         },
         "item_class": {
           "key": {
@@ -575,7 +559,7 @@
           "id": 1
         },
         "inventory_type": {
-          "type": "ROBE",
+          "type": "CHEST",
           "name": "Chest"
         },
         "binding": {
@@ -583,9 +567,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 53,
+          "value": 68,
           "display": {
-            "display_string": "53 Armor",
+            "display_string": "68 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -600,9 +584,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 11,
+            "value": 5,
             "display": {
-              "display_string": "+11 Intellect",
+              "display_string": "+5 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -613,13 +597,63 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 12,
+            "value": 10,
+            "display": {
+              "display_string": "+10 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spell Power",
+              "display_string": "+10 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 29,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+29 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -630,17 +664,23 @@
           }
         ],
         "sell_price": {
-          "value": 4326,
+          "value": 9071,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "43",
-            "copper": "26"
+            "silver": "90",
+            "copper": "71"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 42,
+            "display_string": "Requires Level 42"
           }
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 70"
+          "value": 75,
+          "display_string": "Durability 75 / 80"
         }
       },
       {
@@ -786,8 +826,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 30"
+          "value": 22,
+          "display_string": "Durability 22 / 30"
         }
       },
       {
@@ -915,8 +955,8 @@
           }
         },
         "durability": {
-          "value": 56,
-          "display_string": "Durability 56 / 65"
+          "value": 52,
+          "display_string": "Durability 52 / 65"
         }
       },
       {
@@ -1163,8 +1203,8 @@
           }
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 25"
+          "value": 17,
+          "display_string": "Durability 17 / 25"
         }
       },
       {
@@ -1661,26 +1701,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280766?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/274641?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280766
+          "id": 274641
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Satchel of Potions",
+        "name": "Theka's Last Breath",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280766?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274641?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280766
+          "id": 274641
         },
         "item_class": {
           "key": {
@@ -1704,28 +1744,53 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Mana Regeneration per 5 sec",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1309685?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1294617?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Satchel of Potions",
-              "id": 1309685
+              "name": "Theka's Last Breath",
+              "id": 1294617
             },
-            "description": "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+            "description": "Use: Transform all enemies within 10 yds into scarabs, slowing movement speed by 45% for 10 sec. Qiraji and Silithid targets are stunned for 5 sec. (7 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 2489,
+          "value": 8862,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "24",
-            "copper": "89"
+            "silver": "88",
+            "copper": "62"
           }
         },
-        "description": "Not every potion is meant for consumption.",
+        "requirements": {
+          "level": {
+            "value": 42,
+            "display_string": "Requires Level 42"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2184,8 +2249,8 @@
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 61,
+          "display_string": "Durability 61 / 65"
         }
       },
       {
