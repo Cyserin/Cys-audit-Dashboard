@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/chillz-forever/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796889414000,
+    "last_login_timestamp": 1796949192000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/chillz-forever/specializations?namespace=profile-forever-us"
     },
@@ -413,33 +413,33 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/22403?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22149?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22403
+          "id": 22149
         },
         "slot": {
           "type": "NECK",
           "name": "Neck"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Nacreous Shell Necklace",
+        "name": "Beads of Ogre Mojo",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/22403?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22149?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22403
+          "id": 22149
         },
         "item_class": {
           "key": {
@@ -469,9 +469,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 8,
+            "value": 12,
             "display": {
-              "display_string": "+8 Intellect",
+              "display_string": "+12 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -498,30 +498,13 @@
           },
           {
             "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
-            },
-            "value": 10,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+10 Hit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 9,
+            "value": 13,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spell Power",
+              "display_string": "+13 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -532,18 +515,12 @@
           }
         ],
         "sell_price": {
-          "value": 20891,
+          "value": 10283,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "8",
-            "copper": "91"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "gold": "1",
+            "silver": "2",
+            "copper": "83"
           }
         },
         "is_subclass_hidden": true
@@ -835,8 +812,8 @@
           "second_item_modified_appearance_id": 157370
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1052,8 +1029,8 @@
           "item_modified_appearance_id": 162343
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1324,8 +1301,8 @@
           "display_string": "Sorcerer's Regalia (7/8)"
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1613,8 +1590,8 @@
           "display_string": "Sorcerer's Regalia (7/8)"
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1896,8 +1873,8 @@
           "item_modified_appearance_id": 158556
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -2168,8 +2145,8 @@
           "display_string": "Sorcerer's Regalia (7/8)"
         },
         "durability": {
-          "value": 18,
-          "display_string": "Durability 18 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -2468,8 +2445,8 @@
           "item_modified_appearance_id": 159431
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2591,26 +2568,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13345?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12543?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13345
+          "id": 12543
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Seal of Rivendare",
+        "name": "Songstone of Ironforge",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13345?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12543?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13345
+          "id": 12543
         },
         "item_class": {
           "key": {
@@ -2634,16 +2611,15 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 17,
+            "value": 7,
             "display": {
-              "display_string": "+17 Intellect",
+              "display_string": "+7 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2657,10 +2633,27 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 8,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spell Power",
+              "display_string": "+18 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_PENETRATION",
+              "name": "Spell Piercing"
+            },
+            "value": 2,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+2 Spell Piercing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2671,18 +2664,12 @@
           }
         ],
         "sell_price": {
-          "value": 23033,
+          "value": 19896,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "gold": "1",
+            "silver": "98",
+            "copper": "96"
           }
         },
         "is_subclass_hidden": true
@@ -2785,9 +2772,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13968?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19812?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13968
+          "id": 19812
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2799,12 +2786,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Eye of the Beast",
+        "name": "Rune of the Dawn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13968?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19812?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13968
+          "id": 19812
         },
         "item_class": {
           "key": {
@@ -2828,38 +2815,19 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318956?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/24198?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Increased Critical 1 - Spell",
-              "id": 1318956
+              "name": "Rune of the Dawn",
+              "id": 24198
             },
-            "description": "Equip: Improves your chance to get a Critical Strike with Spells by 1.0%."
-          },
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1287840?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Eye of the Beast",
-              "id": 1287840
-            },
-            "description": "Use: Increases your Spell Hit chance by 7% for 20 sec. (5 Min Cooldown)"
+            "description": "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
-        "sell_price": {
-          "value": 23033,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
-          }
-        },
         "is_subclass_hidden": true
       },
       {
@@ -3106,8 +3074,8 @@
         },
         "description": "Diabolical runes adorn the blade.",
         "durability": {
-          "value": 56,
-          "display_string": "Durability 56 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -3341,8 +3309,8 @@
           }
         },
         "durability": {
-          "value": 56,
-          "display_string": "Durability 56 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       }
     ],

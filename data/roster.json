@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:36:59.947Z",
+  "updated": "2026-12-11T01:01:47.625Z",
   "region": "us",
   "raidAvg": 58.7,
   "characters": [
@@ -186,12 +186,12 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796916056000,
-      "avgIlvl": 60.5,
+      "lastLogin": 1796944607000,
+      "avgIlvl": 61,
       "lowest": {
-        "slot": "TRINKET_2",
-        "ilvl": 52,
-        "name": "Diamond Flask"
+        "slot": "HANDS",
+        "ilvl": 55,
+        "name": "Handguards of Heroism"
       },
       "emptySlots": [],
       "unknownIlvlSlots": [],
@@ -307,10 +307,10 @@
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Diamond Flask",
-          "id": 20130,
-          "quality": "RARE",
-          "ilvl": 52,
+          "name": "Chained Essence of Eranikus",
+          "id": 10455,
+          "quality": "UNCOMMON",
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -1612,7 +1612,7 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796928825000,
+      "lastLogin": 1796939465000,
       "avgIlvl": 57.9,
       "lowest": {
         "slot": "RANGED",
@@ -1778,7 +1778,7 @@
       "class": "Druid",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796878403000,
+      "lastLogin": 1796942365000,
       "avgIlvl": 59.8,
       "lowest": {
         "slot": "FINGER_1",
@@ -1948,8 +1948,8 @@
       "class": "Mage",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796889414000,
-      "avgIlvl": 62.1,
+      "lastLogin": 1796949192000,
+      "avgIlvl": 61.9,
       "lowest": {
         "slot": "MAIN_HAND",
         "ilvl": 52,
@@ -1978,10 +1978,10 @@
           "inventoryType": "HEAD"
         },
         "NECK": {
-          "name": "Nacreous Shell Necklace",
-          "id": 22403,
+          "name": "Beads of Ogre Mojo",
+          "id": 22149,
           "quality": "RARE",
-          "ilvl": 61,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "NECK"
         },
@@ -2058,10 +2058,10 @@
           "inventoryType": "FINGER"
         },
         "FINGER_2": {
-          "name": "Seal of Rivendare",
-          "id": 13345,
+          "name": "Songstone of Ironforge",
+          "id": 12543,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
@@ -2074,10 +2074,10 @@
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Eye of the Beast",
-          "id": 13968,
+          "name": "Rune of the Dawn",
+          "id": 19812,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 61,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -3479,8 +3479,8 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796801852000,
-      "avgIlvl": 19.4,
+      "lastLogin": 1796938565000,
+      "avgIlvl": 19.5,
       "lowest": {
         "slot": "OFF_HAND",
         "ilvl": 20,
@@ -3565,18 +3565,18 @@
           "inventoryType": "HAND"
         },
         "FINGER_1": {
-          "name": "Minor Channeling Ring",
-          "id": 1449,
-          "quality": "UNCOMMON",
-          "ilvl": 24,
-          "enchanted": false,
-          "inventoryType": "FINGER"
-        },
-        "FINGER_2": {
           "name": "Ring of the Moon",
           "id": 12052,
           "quality": "UNCOMMON",
           "ilvl": 21,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Ring of Iron Will",
+          "id": 1319,
+          "quality": "UNCOMMON",
+          "ilvl": 25,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
@@ -4103,6 +4103,192 @@
           "id": 275042,
           "quality": "COMMON",
           "ilvl": 20,
+          "enchanted": false,
+          "inventoryType": "TABARD"
+        },
+        "AMMO": {
+          "name": "Jagged Arrow",
+          "id": 11285,
+          "quality": "COMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "AMMO"
+        }
+      }
+    },
+    {
+      "name": "Snipe Fest",
+      "group": "bench",
+      "role": "ranged",
+      "level": 58,
+      "class": "Hunter",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1796947858000,
+      "avgIlvl": 46.7,
+      "lowest": {
+        "slot": "TRINKET_2",
+        "ilvl": 1,
+        "name": "Argent Dawn Commission"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "SHOULDER",
+        "FINGER_1"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET",
+        "MAIN_HAND"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Helm of Exile",
+          "id": 11124,
+          "quality": "RARE",
+          "ilvl": 55,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Replica Crescent Necklace",
+          "id": 281290,
+          "quality": "UNCOMMON",
+          "ilvl": 26,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Defias Enforcer's Shoulderpads",
+          "id": 276741,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Thendal Survivalist's Shirt",
+          "id": 271668,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Dawnrider's Chestpiece",
+          "id": 9663,
+          "quality": "UNCOMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Sash of the Grand Hunt",
+          "id": 22207,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Windshear Leggings",
+          "id": 12041,
+          "quality": "RARE",
+          "ilvl": 54,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Pratt's Handcrafted Boots",
+          "id": 9630,
+          "quality": "UNCOMMON",
+          "ilvl": 45,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Imperial Leather Bracers",
+          "id": 4061,
+          "quality": "UNCOMMON",
+          "ilvl": 42,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Blight Leather Gloves",
+          "id": 15708,
+          "quality": "UNCOMMON",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Wrex's Pinky Ring",
+          "id": 276734,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Masons Fraternity Ring",
+          "id": 9533,
+          "quality": "RARE",
+          "ilvl": 47,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Devilsaur Tooth",
+          "id": 19992,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Argent Dawn Commission",
+          "id": 12846,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Staghide Drape",
+          "id": 274035,
+          "quality": "UNCOMMON",
+          "ilvl": 57,
+          "enchanted": false,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Hunting Spear",
+          "id": 20083,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "TWOHWEAPON"
+        },
+        "RANGED": {
+          "name": "Gryphonwing Long Bow",
+          "id": 13022,
+          "quality": "RARE",
+          "ilvl": 55,
+          "enchanted": false,
+          "inventoryType": "RANGED"
+        },
+        "TABARD": {
+          "name": "Guild Tabard",
+          "id": 5976,
+          "quality": "COMMON",
+          "ilvl": 1,
           "enchanted": false,
           "inventoryType": "TABARD"
         },
