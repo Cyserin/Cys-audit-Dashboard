@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 43,
-    "experience": 48915,
+    "experience": 66034,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796880156000,
+    "last_login_timestamp": 1797053837000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/specializations?namespace=profile-forever-us"
     },
@@ -237,8 +237,8 @@
           }
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 50"
+          "value": 44,
+          "display_string": "Durability 44 / 50"
         }
       },
       {
@@ -459,8 +459,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -658,8 +658,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 80"
+          "value": 70,
+          "display_string": "Durability 70 / 80"
         }
       },
       {
@@ -805,8 +805,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 24,
+          "display_string": "Durability 24 / 30"
         }
       },
       {
@@ -951,8 +951,8 @@
           }
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -1091,8 +1091,8 @@
           }
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -1221,8 +1221,8 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 30"
+          "value": 26,
+          "display_string": "Durability 26 / 30"
         }
       },
       {
@@ -1328,9 +1328,126 @@
           }
         },
         "durability": {
-          "value": 18,
-          "display_string": "Durability 18 / 25"
+          "value": 22,
+          "display_string": "Durability 22 / 25"
         }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/274295?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 274295
+        },
+        "slot": {
+          "type": "FINGER_1",
+          "name": "Ring 1"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Band of Crimson Light",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274295?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 274295
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 18,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+18 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_PENETRATION",
+              "name": "Spell Piercing"
+            },
+            "value": 3,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+3 Spell Piercing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 6327,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "63",
+            "copper": "27"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 37,
+            "display_string": "Requires Level 37"
+          }
+        },
+        "is_subclass_hidden": true
       },
       {
         "item": {
@@ -1340,8 +1457,8 @@
           "id": 6750
         },
         "slot": {
-          "type": "FINGER_1",
-          "name": "Ring 1"
+          "type": "FINGER_2",
+          "name": "Ring 2"
         },
         "quantity": 1,
         "context": 11,
@@ -1420,115 +1537,6 @@
             "gold": "0",
             "silver": "21",
             "copper": "74"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274915?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 274915
-        },
-        "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Sacristan Band",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274915?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 274915
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
-            },
-            "value": 2,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+2 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 3904,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "39",
-            "copper": "4"
           }
         },
         "is_subclass_hidden": true
@@ -1754,6 +1762,15 @@
           },
           "id": 271767
         },
+        "enchantments": [
+          {
+            "display_string": "Rockbiter 5",
+            "enchantment_id": 1663,
+            "enchantment_slot": {
+              "id": 8
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -1857,8 +1874,8 @@
           }
         },
         "durability": {
-          "value": 86,
-          "display_string": "Durability 86 / 100"
+          "value": 90,
+          "display_string": "Durability 90 / 100"
         }
       },
       {

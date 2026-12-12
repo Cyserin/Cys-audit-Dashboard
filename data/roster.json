@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T04:00:37.966Z",
+  "updated": "2026-12-12T05:49:50.857Z",
   "region": "us",
-  "raidAvg": 58.7,
+  "raidAvg": 58.4,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -11,7 +11,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797011948000,
+      "lastLogin": 1797049715000,
       "avgIlvl": 60.5,
       "lowest": {
         "slot": "BACK",
@@ -186,25 +186,30 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797020240000,
-      "avgIlvl": 61,
+      "lastLogin": 1797049113000,
+      "avgIlvl": 58.9,
       "lowest": {
-        "slot": "HANDS",
-        "ilvl": 55,
-        "name": "Handguards of Heroism"
+        "slot": "CHEST",
+        "ilvl": 48,
+        "name": "Tyrant's Chestpiece"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [],
+      "unknownIlvlSlots": [
+        "RANGED"
+      ],
       "missingEnchants": [
         "HEAD",
-        "SHOULDER"
+        "SHOULDER",
+        "CHEST",
+        "WRIST",
+        "HANDS"
       ],
       "slots": {
         "HEAD": {
-          "name": "Helm of the Executioner",
-          "id": 22411,
+          "name": "Fury Visor",
+          "id": 20521,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "HEAD"
         },
@@ -217,10 +222,10 @@
           "inventoryType": "NECK"
         },
         "SHOULDER": {
-          "name": "Spaulders of Valor",
-          "id": 16733,
+          "name": "Razorsteel Shoulders",
+          "id": 20517,
           "quality": "RARE",
-          "ilvl": 60,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "SHOULDER"
         },
@@ -233,16 +238,16 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Ornate Adamantium Breastplate",
-          "id": 15413,
-          "quality": "RARE",
-          "ilvl": 63,
-          "enchanted": true,
+          "name": "Tyrant's Chestpiece",
+          "id": 14835,
+          "quality": "UNCOMMON",
+          "ilvl": 48,
+          "enchanted": false,
           "inventoryType": "CHEST"
         },
         "WAIST": {
-          "name": "Waistguard of Heroism",
-          "id": 226866,
+          "name": "Belt of Heroism",
+          "id": 226864,
           "quality": "RARE",
           "ilvl": 65,
           "enchanted": false,
@@ -265,19 +270,19 @@
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Wristguards of Heroism",
-          "id": 226865,
+          "name": "Bracers of Heroism",
+          "id": 226863,
           "quality": "RARE",
           "ilvl": 65,
-          "enchanted": true,
+          "enchanted": false,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Handguards of Heroism",
-          "id": 226870,
+          "name": "Gauntlets of Heroism",
+          "id": 226861,
           "quality": "EPIC",
           "ilvl": 55,
-          "enchanted": true,
+          "enchanted": false,
           "inventoryType": "HAND"
         },
         "FINGER_1": {
@@ -305,10 +310,10 @@
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Chained Essence of Eranikus",
-          "id": 10455,
-          "quality": "UNCOMMON",
-          "ilvl": 60,
+          "name": "Diamond Flask",
+          "id": 20130,
+          "quality": "RARE",
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -321,28 +326,28 @@
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
-          "name": "Julie's Dagger",
-          "id": 6660,
+          "name": "Dal'Rend's Sacred Charge",
+          "id": 12940,
           "quality": "RARE",
-          "ilvl": 55,
+          "ilvl": 63,
           "enchanted": true,
-          "inventoryType": "WEAPON"
+          "inventoryType": "WEAPONMAINHAND"
         },
         "OFF_HAND": {
-          "name": "Husk of Nerub'enkan",
-          "id": 13529,
+          "name": "Dal'Rend's Tribal Guardian",
+          "id": 12939,
           "quality": "RARE",
-          "ilvl": 61,
-          "enchanted": true,
-          "inventoryType": "SHIELD"
+          "ilvl": 63,
+          "enchanted": false,
+          "inventoryType": "WEAPONOFFHAND"
         },
         "RANGED": {
-          "name": "Gorewood Bow",
-          "id": 16996,
+          "name": "Skypierce Javelin",
+          "id": 287070,
           "quality": "RARE",
-          "ilvl": 62,
+          "ilvl": null,
           "enchanted": false,
-          "inventoryType": "RANGED"
+          "inventoryType": "THROWN"
         },
         "TABARD": {
           "name": "Guild Tabard",
@@ -1083,7 +1088,7 @@
       "class": "Rogue",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797040565000,
+      "lastLogin": 1797054273000,
       "avgIlvl": 61.1,
       "lowest": {
         "slot": "TRINKET_2",
@@ -1096,8 +1101,7 @@
         "HEAD",
         "SHOULDER",
         "CHEST",
-        "FEET",
-        "MAIN_HAND"
+        "FEET"
       ],
       "slots": {
         "HEAD": {
@@ -1225,7 +1229,7 @@
           "id": 279474,
           "quality": "RARE",
           "ilvl": 55,
-          "enchanted": false,
+          "enchanted": true,
           "inventoryType": "WEAPON"
         },
         "OFF_HAND": {
@@ -1233,7 +1237,7 @@
           "id": 13368,
           "quality": "RARE",
           "ilvl": 62,
-          "enchanted": false,
+          "enchanted": true,
           "inventoryType": "WEAPON"
         },
         "RANGED": {
@@ -2310,7 +2314,7 @@
       "class": "Mage",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797045845000,
+      "lastLogin": 1797052823000,
       "avgIlvl": 61.3,
       "lowest": {
         "slot": "CHEST",
@@ -2475,12 +2479,12 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796966385000,
-      "avgIlvl": 50.8,
+      "lastLogin": 1797052442000,
+      "avgIlvl": 48.6,
       "lowest": {
-        "slot": "NECK",
-        "ilvl": 26,
-        "name": "Replica Crescent Necklace"
+        "slot": "MAIN_HAND",
+        "ilvl": 1,
+        "name": "Fishing Pole"
       },
       "emptySlots": [],
       "unknownIlvlSlots": [],
@@ -2505,10 +2509,10 @@
           "inventoryType": "HEAD"
         },
         "NECK": {
-          "name": "Replica Crescent Necklace",
-          "id": 281290,
-          "quality": "UNCOMMON",
-          "ilvl": 26,
+          "name": "Stormpike Soldier's Pendant",
+          "id": 19097,
+          "quality": "RARE",
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "NECK"
         },
@@ -2537,10 +2541,10 @@
           "inventoryType": "CHEST"
         },
         "WAIST": {
-          "name": "Sash of the Grand Hunt",
-          "id": 22207,
+          "name": "Beaststalker's Belt",
+          "id": 16680,
           "quality": "RARE",
-          "ilvl": 60,
+          "ilvl": 58,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
@@ -2561,18 +2565,18 @@
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Imperial Leather Bracers",
-          "id": 4061,
-          "quality": "UNCOMMON",
-          "ilvl": 42,
+          "name": "Beastmaster's Bindings",
+          "id": 226885,
+          "quality": "RARE",
+          "ilvl": 65,
           "enchanted": false,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Blight Leather Gloves",
-          "id": 15708,
-          "quality": "UNCOMMON",
-          "ilvl": 58,
+          "name": "Beaststalker's Gloves",
+          "id": 16676,
+          "quality": "RARE",
+          "ilvl": 59,
           "enchanted": false,
           "inventoryType": "HAND"
         },
@@ -2617,20 +2621,20 @@
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
-          "name": "Hunting Spear",
-          "id": 20083,
-          "quality": "RARE",
-          "ilvl": 52,
+          "name": "Fishing Pole",
+          "id": 6256,
+          "quality": "COMMON",
+          "ilvl": 1,
           "enchanted": false,
           "inventoryType": "TWOHWEAPON"
         },
         "RANGED": {
-          "name": "Gryphonwing Long Bow",
-          "id": 13022,
+          "name": "Bloodseeker",
+          "id": 19107,
           "quality": "RARE",
-          "ilvl": 55,
+          "ilvl": 63,
           "enchanted": false,
-          "inventoryType": "RANGED"
+          "inventoryType": "RANGEDRIGHT"
         },
         "TABARD": {
           "name": "Guild Tabard",
@@ -2658,8 +2662,8 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1796880156000,
-      "avgIlvl": 31.5,
+      "lastLogin": 1797053837000,
+      "avgIlvl": 31.7,
       "lowest": {
         "slot": "RANGED",
         "ilvl": 10,
@@ -2677,8 +2681,7 @@
         "WRIST",
         "HANDS",
         "LEGS",
-        "FEET",
-        "MAIN_HAND"
+        "FEET"
       ],
       "slots": {
         "HEAD": {
@@ -2762,18 +2765,18 @@
           "inventoryType": "HAND"
         },
         "FINGER_1": {
-          "name": "Snake Hoop",
-          "id": 6750,
-          "quality": "UNCOMMON",
-          "ilvl": 31,
+          "name": "Band of Crimson Light",
+          "id": 274295,
+          "quality": "RARE",
+          "ilvl": 42,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
         "FINGER_2": {
-          "name": "Sacristan Band",
-          "id": 274915,
+          "name": "Snake Hoop",
+          "id": 6750,
           "quality": "UNCOMMON",
-          "ilvl": 38,
+          "ilvl": 31,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
@@ -2798,7 +2801,7 @@
           "id": 271767,
           "quality": "RARE",
           "ilvl": 33,
-          "enchanted": false,
+          "enchanted": true,
           "inventoryType": "TWOHWEAPON"
         },
         "RANGED": {
@@ -3142,11 +3145,11 @@
       "name": "Tru Collins",
       "group": "bench",
       "role": "heal",
-      "level": 48,
+      "level": 49,
       "class": "Priest",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797046483000,
+      "lastLogin": 1797052752000,
       "avgIlvl": 44.1,
       "lowest": {
         "slot": "FINGER_2",
@@ -3827,11 +3830,11 @@
       "name": "Lassarinore Redleaf",
       "group": "bench",
       "role": "ranged",
-      "level": 30,
+      "level": 31,
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797037040000,
+      "lastLogin": 1797052809000,
       "avgIlvl": 19.5,
       "lowest": {
         "slot": "OFF_HAND",

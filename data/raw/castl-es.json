@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797040565000,
+    "last_login_timestamp": 1797054273000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/specializations?namespace=profile-forever-us"
     },
@@ -786,8 +786,8 @@
           "second_item_modified_appearance_id": 157553
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1147,8 +1147,8 @@
           "item_modified_appearance_id": 158578
         },
         "durability": {
-          "value": 119,
-          "display_string": "Durability 119 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
@@ -1770,8 +1770,8 @@
           "item_modified_appearance_id": 160035
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -2805,6 +2805,23 @@
           },
           "id": 279474
         },
+        "enchantments": [
+          {
+            "display_string": "Instant Poison VI (231 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Instant Poison VI",
+              "id": 8928
+            },
+            "enchantment_id": 625,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 231
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2929,6 +2946,23 @@
           },
           "id": 13368
         },
+        "enchantments": [
+          {
+            "display_string": "Instant Poison VI (238 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Instant Poison VI",
+              "id": 8928
+            },
+            "enchantment_id": 625,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 238
+          }
+        ],
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"
