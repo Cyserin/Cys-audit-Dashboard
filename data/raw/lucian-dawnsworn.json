@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797044491000,
+    "last_login_timestamp": 1797058214000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -915,13 +915,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/7930?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/15413?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Heavy Mithril Breastplate",
-            "id": 7930
+            "name": "Ornate Adamantium Breastplate",
+            "id": 15413
           },
-          "display_string": "Transmogrified to:\nHeavy Mithril Breastplate",
-          "item_modified_appearance_id": 159050
+          "display_string": "Transmogrified to:\nOrnate Adamantium Breastplate",
+          "item_modified_appearance_id": 162313
         },
         "durability": {
           "value": 135,
@@ -1409,29 +1409,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10391?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13969?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10391
+          "id": 13969
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 0,
-        "bonus_list": [
-          12735
-        ],
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Hyperion Vambraces of Healing",
+        "name": "Loomguard Armbraces",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10391?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13969?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10391
+          "id": 13969
         },
         "item_class": {
           "key": {
@@ -1442,23 +1439,23 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Plate",
-          "id": 4
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 249,
+          "value": 157,
           "display": {
-            "display_string": "249 Armor",
+            "display_string": "157 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1470,13 +1467,45 @@
         "stats": [
           {
             "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 6,
+            "display": {
+              "display_string": "+6 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 11,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Spell Damage",
+              "display_string": "+10 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1490,10 +1519,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 33,
+            "value": 29,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+33 Spell Healing",
+              "display_string": "+29 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 3,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+3 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1504,19 +1550,30 @@
           }
         ],
         "sell_price": {
-          "value": 8193,
+          "value": 15668,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "81",
-            "copper": "93"
+            "gold": "1",
+            "silver": "56",
+            "copper": "68"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/168665?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Hidden Bracers",
+            "id": 168665
+          },
+          "display_string": "Transmogrified to:\nHidden Bracers",
+          "item_modified_appearance_id": 104604
         },
         "durability": {
           "value": 40,
@@ -2308,29 +2365,43 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10194?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272413?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10194
+          "id": 272413
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: +5 All Resistances",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273551?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Cloak - Greater Resistance",
+              "id": 273551
+            },
+            "enchantment_id": 1888,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 0,
-        "bonus_list": [
-          12735
-        ],
+        "context": 14,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Crusader's Cloak of Healing",
+        "name": "Drape of Recovery",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10194?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272413?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10194
+          "id": 272413
         },
         "item_class": {
           "key": {
@@ -2351,13 +2422,13 @@
           "name": "Back"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 33,
+          "value": 46,
           "display": {
-            "display_string": "33 Armor",
+            "display_string": "46 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2369,13 +2440,29 @@
         "stats": [
           {
             "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 9,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spell Damage",
+              "display_string": "+10 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2389,10 +2476,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 26,
+            "value": 31,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+26 Spell Healing",
+              "display_string": "+31 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 4,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+4 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2403,18 +2507,18 @@
           }
         ],
         "sell_price": {
-          "value": 7345,
+          "value": 19443,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "73",
-            "copper": "45"
+            "gold": "1",
+            "silver": "94",
+            "copper": "43"
           }
         },
         "requirements": {
           "level": {
-            "value": 45,
-            "display_string": "Requires Level 45"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "transmog": {
@@ -2816,26 +2920,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/275042?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272694?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275042
+          "id": 272694
         },
         "slot": {
           "type": "TABARD",
           "name": "Tabard"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
         "quality": {
           "type": "COMMON",
           "name": "Common"
         },
-        "name": "Farholde Keep Tabard",
+        "name": "Private's Tabard",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/275042?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272694?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275042
+          "id": 272694
         },
         "item_class": {
           "key": {
@@ -2859,11 +2963,12 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique",
         "sell_price": {
-          "value": 12500,
+          "value": 2500,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
+            "gold": "0",
             "silver": "25",
             "copper": "0"
           }
@@ -2871,13 +2976,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/142504?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/272694?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Tabard",
-            "id": 142504
+            "name": "Private's Tabard",
+            "id": 272694
           },
-          "display_string": "Transmogrified to:\nHidden Tabard",
-          "item_modified_appearance_id": 83203
+          "display_string": "Transmogrified to:\nPrivate's Tabard",
+          "item_modified_appearance_id": 308202
         },
         "is_subclass_hidden": true
       }

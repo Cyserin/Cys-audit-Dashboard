@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 56,
-    "experience": 9760,
+    "level": 57,
+    "experience": 35332,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797030961000,
+    "last_login_timestamp": 1797055080000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -250,16 +250,16 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 70"
+          "value": 64,
+          "display_string": "Durability 64 / 70"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10824?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/15799?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10824
+          "id": 15799
         },
         "slot": {
           "type": "NECK",
@@ -268,15 +268,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Amberglow Talisman",
+        "name": "Heroic Commendation Medal",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10824?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/15799?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10824
+          "id": 15799
         },
         "item_class": {
           "key": {
@@ -303,28 +303,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 1,
-            "display": {
-              "display_string": "+1 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 7,
+            "value": 12,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -338,10 +322,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 10,
+            "value": 5,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spirit",
+              "display_string": "+5 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -352,12 +336,12 @@
           }
         ],
         "sell_price": {
-          "value": 7201,
+          "value": 7108,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "72",
-            "copper": "1"
+            "silver": "71",
+            "copper": "8"
           }
         },
         "is_subclass_hidden": true
@@ -481,8 +465,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 60"
+          "value": 54,
+          "display_string": "Durability 54 / 60"
         }
       },
       {
@@ -656,8 +640,8 @@
           }
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 100"
+          "value": 91,
+          "display_string": "Durability 91 / 100"
         }
       },
       {
@@ -763,33 +747,32 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 35"
+          "value": 28,
+          "display_string": "Durability 28 / 35"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9624?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/15062?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9624
+          "id": 15062
         },
         "slot": {
           "type": "LEGS",
           "name": "Legs"
         },
         "quantity": 1,
-        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Triprunner Dungarees",
+        "name": "Devilsaur Leggings",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9624?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/15062?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9624
+          "id": 15062
         },
         "item_class": {
           "key": {
@@ -810,13 +793,13 @@
           "name": "Legs"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 101,
+          "value": 148,
           "display": {
-            "display_string": "101 Armor",
+            "display_string": "148 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -828,65 +811,112 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 18,
-            "display": {
-              "display_string": "+18 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 6,
+            "value": 12,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
                 "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 46,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+46 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 5252,
+          "value": 25709,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "52",
-            "copper": "52"
+            "gold": "2",
+            "silver": "57",
+            "copper": "9"
           }
         },
+        "requirements": {
+          "level": {
+            "value": 55,
+            "display_string": "Requires Level 55"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/143?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Devilsaur Armor",
+            "id": 143
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/15062?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devilsaur Leggings",
+                "id": 15062
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/15063?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devilsaur Gauntlets",
+                "id": 15063
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: Improves your chance to hit by 2.0%.",
+              "required_count": 2,
+              "is_active": true
+            }
+          ],
+          "display_string": "Devilsaur Armor (2/2)"
+        },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 75"
+          "value": 65,
+          "display_string": "Durability 65 / 75"
         }
       },
       {
@@ -1008,8 +1038,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 45"
+          "value": 40,
+          "display_string": "Durability 40 / 45"
         }
       },
       {
@@ -1140,33 +1170,32 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/4107?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/15063?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4107
+          "id": 15063
         },
         "slot": {
           "type": "HANDS",
           "name": "Hands"
         },
         "quantity": 1,
-        "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Tiger Hunter Gloves",
+        "name": "Devilsaur Gauntlets",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/4107?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/15063?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4107
+          "id": 15063
         },
         "item_class": {
           "key": {
@@ -1187,13 +1216,13 @@
           "name": "Hands"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 65,
+          "value": 103,
           "display": {
-            "display_string": "65 Armor",
+            "display_string": "103 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1205,12 +1234,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 8,
+            "value": 9,
             "display": {
-              "display_string": "+8 Agility",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1221,33 +1250,96 @@
           },
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 7,
+            "value": 14,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Strength",
+              "display_string": "+14 Critical Strike",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 28,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+28 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 2136,
+          "value": 11701,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "21",
-            "copper": "36"
+            "gold": "1",
+            "silver": "17",
+            "copper": "1"
           }
         },
+        "requirements": {
+          "level": {
+            "value": 53,
+            "display_string": "Requires Level 53"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/143?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Devilsaur Armor",
+            "id": 143
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/15062?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devilsaur Leggings",
+                "id": 15062
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/15063?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devilsaur Gauntlets",
+                "id": 15063
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: Improves your chance to hit by 2.0%.",
+              "required_count": 2,
+              "is_active": true
+            }
+          ],
+          "display_string": "Devilsaur Armor (2/2)"
+        },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 30"
+          "value": 31,
+          "display_string": "Durability 31 / 35"
         }
       },
       {
@@ -1666,26 +1758,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/4114?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4114
+          "id": 13122
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Darktide Cape",
+        "name": "Dark Phantom Cape",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/4114?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4114
+          "id": 13122
         },
         "item_class": {
           "key": {
@@ -1706,13 +1797,13 @@
           "name": "Back"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 28,
+          "value": 39,
           "display": {
-            "display_string": "28 Armor",
+            "display_string": "39 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1727,9 +1818,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 6,
+            "value": 15,
             "display": {
-              "display_string": "+6 Agility",
+              "display_string": "+15 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1740,28 +1831,35 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 7,
+            "value": 6,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+6 Spirit",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 5826,
+          "value": 11489,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "58",
-            "copper": "26"
+            "gold": "1",
+            "silver": "14",
+            "copper": "89"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 50,
+            "display_string": "Requires Level 50"
           }
         },
         "is_subclass_hidden": true
@@ -1893,8 +1991,8 @@
           }
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2011,8 +2109,8 @@
           }
         },
         "durability": {
-          "value": 51,
-          "display_string": "Durability 51 / 75"
+          "value": 68,
+          "display_string": "Durability 68 / 75"
         }
       },
       {
@@ -2138,6 +2236,47 @@
             "display_string": "Requires Level 40"
           }
         }
+      }
+    ],
+    "equipped_item_sets": [
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/143?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Devilsaur Armor",
+          "id": 143
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/15062?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devilsaur Leggings",
+              "id": 15062
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/15063?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devilsaur Gauntlets",
+              "id": 15063
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "Set: Improves your chance to hit by 2.0%.",
+            "required_count": 2,
+            "is_active": true
+          }
+        ],
+        "display_string": "Devilsaur Armor (2/2)"
       }
     ]
   }

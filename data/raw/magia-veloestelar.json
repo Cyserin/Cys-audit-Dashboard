@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/magia-veloestelar/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797052823000,
+    "last_login_timestamp": 1797095674000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/magia-veloestelar/specializations?namespace=profile-forever-us"
     },
@@ -255,8 +255,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -653,8 +653,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -862,8 +862,8 @@
           "item_modified_appearance_id": 157896
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -1144,8 +1144,8 @@
           "item_modified_appearance_id": 84223
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1432,8 +1432,8 @@
           "display_string": "Sorcerer's Regalia (6/8)"
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1714,8 +1714,8 @@
           "item_modified_appearance_id": 157464
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1996,8 +1996,8 @@
           "item_modified_appearance_id": 309950
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -2295,8 +2295,8 @@
           "item_modified_appearance_id": 94331
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2519,26 +2519,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19812?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12930?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19812
+          "id": 12930
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Rune of the Dawn",
+        "name": "Briarwood Reed",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19812?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12930?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19812
+          "id": 12930
         },
         "item_class": {
           "key": {
@@ -2562,19 +2562,44 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24198?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318326?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Rune of the Dawn",
-              "id": 24198
+              "name": "Briarwood Reed",
+              "id": 1318326
             },
-            "description": "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 15. This effect is doubled in Marsh and Swamp areas."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1301707?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Briarwood Reed",
+              "id": 1301707
+            },
+            "description": "Equip: Unable to be tracked."
           }
         ],
+        "sell_price": {
+          "value": 19896,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "98",
+            "copper": "96"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 55,
+            "display_string": "Requires Level 55"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2969,8 +2994,8 @@
           "item_modified_appearance_id": 158054
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -3100,8 +3125,8 @@
           "item_modified_appearance_id": 158054
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       }
     ],

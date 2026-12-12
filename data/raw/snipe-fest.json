@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797052442000,
+    "last_login_timestamp": 1797054727000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -2276,6 +2276,23 @@
           },
           "id": 6256
         },
+        "enchantments": [
+          {
+            "display_string": "Fishing Lure +50",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/6811?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Aquadynamic Fish Lens",
+              "id": 6811
+            },
+            "enchantment_id": 264,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
