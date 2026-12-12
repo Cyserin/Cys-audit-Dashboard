@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 50,
-    "experience": 36724,
+    "level": 51,
+    "experience": 73350,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/yockmier-skyharth/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/yockmier-skyharth/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796774979000,
+    "last_login_timestamp": 1797039676000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/yockmier-skyharth/specializations?namespace=profile-forever-us"
     },
@@ -219,8 +219,8 @@
           }
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 50"
+          "value": 47,
+          "display_string": "Durability 47 / 50"
         }
       },
       {
@@ -439,8 +439,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 60"
+          "value": 59,
+          "display_string": "Durability 59 / 60"
         }
       },
       {
@@ -631,8 +631,8 @@
           }
         },
         "durability": {
-          "value": 83,
-          "display_string": "Durability 83 / 85"
+          "value": 82,
+          "display_string": "Durability 82 / 85"
         }
       },
       {
@@ -737,8 +737,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
@@ -1006,8 +1006,8 @@
           }
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1242,8 +1242,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1489,9 +1489,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/219326?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/260205?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 219326
+          "id": 260205
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1500,15 +1500,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Seed of Renewal",
+        "name": "Highborne Research Tablet",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/219326?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/260205?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 219326
+          "id": 260205
         },
         "item_class": {
           "key": {
@@ -1532,18 +1532,28 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/443278?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318159?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Seed of Renewal",
-              "id": 443278
+              "name": "Ancient Power",
+              "id": 1318159
             },
-            "description": "Equip: Chance to embed a seed into enemy humanoids, beasts, or dragonkin hit by your abilities or spells. If the creature is slain within 30 seconds of the seed being embedded, a Healing Blossom will grow from its corpse.\r\n"
+            "description": "Equip: Chance on hit to deal 71 to 85 Arcane damage. Deals 2 times as much damage to Naga and Satyrs."
           }
         ],
+        "sell_price": {
+          "value": 12966,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "29",
+            "copper": "66"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -1843,8 +1853,8 @@
         },
         "description": "That's more like it!",
         "durability": {
-          "value": 97,
-          "display_string": "Durability 97 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {

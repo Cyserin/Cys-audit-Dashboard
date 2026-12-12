@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796974150000,
+    "last_login_timestamp": 1797044491000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -265,8 +265,8 @@
           "item_modified_appearance_id": 158756
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -278,15 +278,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: +6 Spell Power",
+            "display_string": "Enchanted: Healing Spells +11, Damage Spells +4",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273631?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273632?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Enchant Necklace - Spell Power",
-              "id": 273631
+              "name": "Enchant Necklace - Healing Power",
+              "id": 273632
             },
-            "enchantment_id": 8218,
+            "enchantment_id": 8219,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -598,7 +598,8 @@
                 },
                 "name": "Premier Luminous Gauntlets",
                 "id": 273363
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -649,8 +650,9 @@
           ],
           "effects": [
             {
-              "display_string": "(2) Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
-              "required_count": 2
+              "display_string": "Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
+              "required_count": 2,
+              "is_active": true
             },
             {
               "display_string": "(4) Set: Reduces the cooldown of your Hammer of Justice by 10 sec.",
@@ -661,7 +663,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lieutenant Commander's Aegis (1/6)"
+          "display_string": "Lieutenant Commander's Aegis (2/6)"
         },
         "transmog": {
           "item": {
@@ -913,17 +915,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/7935?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/7930?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Ornate Mithril Breastplate",
-            "id": 7935
+            "name": "Heavy Mithril Breastplate",
+            "id": 7930
           },
-          "display_string": "Transmogrified to:\nOrnate Mithril Breastplate",
-          "item_modified_appearance_id": 159055
+          "display_string": "Transmogrified to:\nHeavy Mithril Breastplate",
+          "item_modified_appearance_id": 159050
         },
         "durability": {
-          "value": 131,
-          "display_string": "Durability 131 / 135"
+          "value": 135,
+          "display_string": "Durability 135 / 135"
         }
       },
       {
@@ -1087,21 +1089,21 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10244?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18386?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10244
+          "id": 18386
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Spell Power +4 and Armor +24",
+            "display_string": "Enchanted: Spell Power +5 and Armor +32",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/252452?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/252462?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mystic Heavy Armor Kit",
-              "id": 252452
+              "name": "Mystic Thick Armor Kit",
+              "id": 252462
             },
-            "enchantment_id": 8485,
+            "enchantment_id": 8489,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -1114,19 +1116,16 @@
         },
         "quantity": 1,
         "context": 1,
-        "bonus_list": [
-          12735
-        ],
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Heavy Lamellar Leggings of Healing",
+        "name": "Padre's Trousers",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10244?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18386?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10244
+          "id": 18386
         },
         "item_class": {
           "key": {
@@ -1137,23 +1136,23 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Plate",
-          "id": 4
+          "name": "Cloth",
+          "id": 1
         },
         "inventory_type": {
           "type": "LEGS",
           "name": "Legs"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 451,
+          "value": 76,
           "display": {
-            "display_string": "451 Armor",
+            "display_string": "76 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1165,13 +1164,29 @@
         "stats": [
           {
             "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 20,
+            "display": {
+              "display_string": "+20 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 17,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+17 Spell Damage",
+              "display_string": "+12 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1185,10 +1200,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 51,
+            "value": 37,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+51 Spell Healing",
+              "display_string": "+37 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1199,34 +1231,34 @@
           }
         ],
         "sell_price": {
-          "value": 12039,
+          "value": 20891,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "20",
-            "copper": "39"
+            "gold": "2",
+            "silver": "8",
+            "copper": "91"
           }
         },
         "requirements": {
           "level": {
-            "value": 49,
-            "display_string": "Requires Level 49"
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/7926?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/270090?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Ornate Mithril Pants",
-            "id": 7926
+            "name": "Beggar's Leggings",
+            "id": 270090
           },
-          "display_string": "Transmogrified to:\nOrnate Mithril Pants",
-          "item_modified_appearance_id": 159046
+          "display_string": "Transmogrified to:\nBeggar's Leggings",
+          "item_modified_appearance_id": 304932
         },
         "durability": {
-          "value": 82,
-          "display_string": "Durability 82 / 85"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1361,17 +1393,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/7936?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/14932?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Ornate Mithril Boots",
-            "id": 7936
+            "name": "Heroic Greaves",
+            "id": 14932
           },
-          "display_string": "Transmogrified to:\nOrnate Mithril Boots",
-          "item_modified_appearance_id": 159056
+          "display_string": "Transmogrified to:\nHeroic Greaves",
+          "item_modified_appearance_id": 161906
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1487,33 +1519,53 @@
           }
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280028?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/273363?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280028
+          "id": 273363
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Spell Power +6 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252487?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mystic Rugged Armor Kit",
+              "id": 252487
+            },
+            "enchantment_id": 8492,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "HANDS",
           "name": "Hands"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
+        "bonus_list": [
+          13899
+        ],
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Heartflame Gauntlets",
+        "name": "Premier Luminous Gauntlets",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280028?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/273363?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280028
+          "id": 273363
         },
         "item_class": {
           "key": {
@@ -1538,9 +1590,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 410,
+          "value": 392,
           "display": {
-            "display_string": "410 Armor",
+            "display_string": "392 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1555,9 +1607,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 14,
+            "value": 9,
             "display": {
-              "display_string": "+14 Intellect",
+              "display_string": "+9 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1568,13 +1620,29 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 14,
+            "value": 20,
+            "display": {
+              "display_string": "+20 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+6 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1585,13 +1653,13 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_HOLY_DAMAGE_DONE",
-              "name": "Holy Damage"
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
             },
             "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Holy Damage",
+              "display_string": "+18 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1601,31 +1669,129 @@
             }
           }
         ],
-        "sell_price": {
-          "value": 20567,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "5",
-            "copper": "67"
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1293544?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Increased Flash of Light Crit Chance",
+              "id": 1293544
+            },
+            "description": "Equip: Increases the critical strike chance of your Flash of Light by 2%.\r\n"
           }
-        },
+        ],
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 55,
+            "display_string": "Requires Level 55"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/401?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Lieutenant Commander's Aegis",
+            "id": 401
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273363?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Luminous Gauntlets",
+                "id": 273363
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273365?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Luminous Sabatons",
+                "id": 273365
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272853?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Luminous Leggings",
+                "id": 272853
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272852?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Luminous Breastplate",
+                "id": 272852
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272855?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Luminous Shoulders",
+                "id": 272855
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/272854?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Luminous Headguard",
+                "id": 272854
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "(4) Set: Reduces the cooldown of your Hammer of Justice by 10 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(6) Set: +20 Stamina.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Lieutenant Commander's Aegis (2/6)"
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/7927?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/273363?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Ornate Mithril Gloves",
-            "id": 7927
+            "name": "Premier Luminous Gauntlets",
+            "id": 273363
           },
-          "display_string": "Transmogrified to:\nOrnate Mithril Gloves",
-          "item_modified_appearance_id": 159047
+          "display_string": "Transmogrified to:\nPremier Luminous Gauntlets",
+          "item_modified_appearance_id": 308489
         },
         "durability": {
           "value": 45,
@@ -2286,21 +2452,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Lesser Mana Oil",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/20747?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lesser Mana Oil",
-              "id": 20747
-            },
-            "enchantment_id": 2625,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
           }
         ],
         "slot": {
@@ -2423,8 +2574,8 @@
           "item_modified_appearance_id": 160907
         },
         "durability": {
-          "value": 89,
-          "display_string": "Durability 89 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -2748,7 +2899,8 @@
               },
               "name": "Premier Luminous Gauntlets",
               "id": 273363
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2799,8 +2951,9 @@
         ],
         "effects": [
           {
-            "display_string": "(2) Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
-            "required_count": 2
+            "display_string": "Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
+            "required_count": 2,
+            "is_active": true
           },
           {
             "display_string": "(4) Set: Reduces the cooldown of your Hammer of Justice by 10 sec.",
@@ -2811,7 +2964,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Lieutenant Commander's Aegis (1/6)"
+        "display_string": "Lieutenant Commander's Aegis (2/6)"
       }
     ]
   }

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796927613000,
+    "last_login_timestamp": 1797047154000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -276,33 +276,33 @@
           }
         },
         "durability": {
-          "value": 76,
-          "display_string": "Durability 76 / 80"
+          "value": 79,
+          "display_string": "Durability 79 / 80"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279833?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13141?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279833
+          "id": 13141
         },
         "slot": {
           "type": "NECK",
           "name": "Neck"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Courier's Clasp",
+        "name": "Tooth of Gnarr",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279833?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13141?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279833
+          "id": 13141
         },
         "item_class": {
           "key": {
@@ -332,9 +332,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 10,
+            "value": 11,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+11 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -345,30 +345,29 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
-            },
-            "value": 8,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+8 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
             "value": 7,
+            "display": {
+              "display_string": "+7 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 5,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Spirit",
+              "display_string": "+5 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -379,13 +378,30 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_SPELL_DAMAGE_VS_HUMANOID,",
-              "name": "Spell Damage Vs Humanoids"
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
             },
-            "value": 10,
+            "value": 15,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spell Damage Vs Humanoids",
+              "display_string": "+15 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 3,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+3 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -396,12 +412,18 @@
           }
         ],
         "sell_price": {
-          "value": 14869,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "48",
-            "copper": "69"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "is_subclass_hidden": true
@@ -547,8 +569,8 @@
           }
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 80"
+          "value": 77,
+          "display_string": "Durability 77 / 80"
         }
       },
       {
@@ -793,8 +815,8 @@
           }
         },
         "durability": {
-          "value": 134,
-          "display_string": "Durability 134 / 135"
+          "value": 131,
+          "display_string": "Durability 131 / 135"
         }
       },
       {
@@ -1092,8 +1114,8 @@
           "display_string": "Soulforge Armor (3/8)"
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1239,8 +1261,8 @@
           }
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 75"
+          "value": 71,
+          "display_string": "Durability 71 / 75"
         }
       },
       {
@@ -1384,8 +1406,8 @@
           }
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 65"
+          "value": 64,
+          "display_string": "Durability 64 / 65"
         }
       },
       {
@@ -1666,8 +1688,8 @@
           "display_string": "Soulforge Armor (3/8)"
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
