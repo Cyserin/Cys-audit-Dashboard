@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 52,
-    "experience": 467,
+    "experience": 84203,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/yockmier-skyharth/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/yockmier-skyharth/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797089899000,
+    "last_login_timestamp": 1797112831000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/yockmier-skyharth/specializations?namespace=profile-forever-us"
     },
@@ -219,8 +219,8 @@
           }
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 50"
+          "value": 26,
+          "display_string": "Durability 26 / 50"
         }
       },
       {
@@ -318,9 +318,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/17749?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/276741?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17749
+          "id": 276741
         },
         "slot": {
           "type": "SHOULDER",
@@ -332,12 +332,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Phytoskin Spaulders",
+        "name": "Defias Enforcer's Shoulderpads",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/17749?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/276741?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17749
+          "id": 276741
         },
         "item_class": {
           "key": {
@@ -362,9 +362,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 111,
+          "value": 115,
           "display": {
-            "display_string": "111 Armor",
+            "display_string": "115 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -376,28 +376,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 15,
-            "display": {
-              "display_string": "+15 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 9,
+            "value": 13,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+13 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -408,12 +392,30 @@
           },
           {
             "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 10,
+            "value": 7,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Nature Resistance",
+              "display_string": "+7 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 28,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+28 Attack Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -424,23 +426,99 @@
           }
         ],
         "sell_price": {
-          "value": 11282,
+          "value": 12060,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "12",
-            "copper": "82"
+            "silver": "20",
+            "copper": "60"
           }
         },
         "requirements": {
           "level": {
-            "value": 46,
-            "display_string": "Requires Level 46"
+            "value": 48,
+            "display_string": "Requires Level 48"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/2136?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Defias Enforcer's Garb",
+            "id": 2136
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/287019?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Defias Enforcer's Mask",
+                "id": 287019
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/276741?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Defias Enforcer's Shoulderpads",
+                "id": 276741
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/287020?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Defias Enforcer's Chest",
+                "id": 287020
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/276746?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Defias Enforcer's Legguards",
+                "id": 276746
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/287021?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Defias Enforcer's Prowlers",
+                "id": 287021
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: +10 Fire Resistance.",
+              "required_count": 2
+            },
+            {
+              "display_string": "(3) Set: +15 Stamina.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: Increased Swords +1.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Melee attacks have a chance to increase your Critical Strike chance by 2% for 20 sec. This effect is doubled in swamps.",
+              "required_count": 5
+            }
+          ],
+          "display_string": "Defias Enforcer's Garb (1/5)"
+        },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 60"
+          "value": 58,
+          "display_string": "Durability 58 / 60"
         }
       },
       {
@@ -631,8 +709,8 @@
           }
         },
         "durability": {
-          "value": 77,
-          "display_string": "Durability 77 / 85"
+          "value": 56,
+          "display_string": "Durability 56 / 85"
         }
       },
       {
@@ -737,8 +815,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 30"
+          "value": 16,
+          "display_string": "Durability 16 / 30"
         }
       },
       {
@@ -883,8 +961,8 @@
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 75"
+          "value": 42,
+          "display_string": "Durability 42 / 75"
         }
       },
       {
@@ -1006,8 +1084,8 @@
           }
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 27,
+          "display_string": "Durability 27 / 45"
         }
       },
       {
@@ -1119,8 +1197,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 35"
+          "value": 23,
+          "display_string": "Durability 23 / 35"
         }
       },
       {
@@ -1242,8 +1320,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 13,
+          "display_string": "Durability 13 / 30"
         }
       },
       {
@@ -1348,9 +1426,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/2933?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/276899?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 2933
+          "id": 276899
         },
         "slot": {
           "type": "FINGER_2",
@@ -1362,12 +1440,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Seal of Wrynn",
+        "name": "Knucklebound Thimble",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/2933?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/276899?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 2933
+          "id": 276899
         },
         "item_class": {
           "key": {
@@ -1391,64 +1469,15 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
         "stats": [
-          {
-            "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
           {
             "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 4,
+            "value": 8,
             "display": {
-              "display_string": "+4 Stamina",
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1459,13 +1488,30 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "HEALTH_REGEN",
+              "name": "Health Per 5 Sec."
             },
-            "value": 3,
+            "value": 9,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Spirit",
+              "display_string": "+9 Health Per 5 Sec.",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
+            },
+            "value": 50,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+50 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1476,12 +1522,12 @@
           }
         ],
         "sell_price": {
-          "value": 2371,
+          "value": 4399,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "23",
-            "copper": "71"
+            "silver": "43",
+            "copper": "99"
           }
         },
         "is_subclass_hidden": true
@@ -1629,9 +1675,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/17739?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/276737?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17739
+          "id": 276737
         },
         "slot": {
           "type": "BACK",
@@ -1643,12 +1689,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Grovekeeper's Drape",
+        "name": "Cloak of the Tidemistress",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/17739?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/276737?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17739
+          "id": 276737
         },
         "item_class": {
           "key": {
@@ -1690,9 +1736,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 13,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+13 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1703,12 +1749,30 @@
           },
           {
             "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 10,
+            "value": 5,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Nature Resistance",
+              "display_string": "+5 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
+            },
+            "value": 60,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+60 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1718,24 +1782,12 @@
             }
           }
         ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1294786?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Resist Charm 05",
-              "id": 1294786
-            },
-            "description": "Equip: Reduces the hit chance of Charm effects against you by 5%."
-          }
-        ],
         "sell_price": {
-          "value": 9541,
+          "value": 9641,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "95",
+            "silver": "96",
             "copper": "41"
           }
         },
@@ -1750,26 +1802,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279480?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/276732?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279480
+          "id": 276732
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Bigger Rock on Bigger Stick",
+        "name": "Alcaz Willcrusher",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279480?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/276732?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279480
+          "id": 276732
         },
         "item_class": {
           "key": {
@@ -1795,21 +1847,21 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 112,
-            "max_value": 168,
-            "display_string": "112 - 168 Damage",
+            "min_value": 115,
+            "max_value": 173,
+            "display_string": "115 - 173 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3400,
-            "display_string": "Speed 3.40"
+            "value": 3200,
+            "display_string": "Speed 3.20"
           },
           "dps": {
-            "value": 41.176468,
-            "display_string": "(41.2 damage per second)"
+            "value": 45,
+            "display_string": "(45 damage per second)"
           }
         },
         "stats": [
@@ -1818,9 +1870,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 14,
+            "value": 20,
             "display": {
-              "display_string": "+14 Strength",
+              "display_string": "+20 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1828,33 +1880,60 @@
                 "a": 1
               }
             }
-          }
-        ],
-        "spells": [
+          },
           {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1306816?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Bigger Rock to the Face",
-              "id": 1306816
+            "type": {
+              "type": "DODGE_RATING",
+              "name": "Dodge"
             },
-            "description": "Chance on hit: Bash the target in the face, causing 14.6 Physical damage every 2 sec for 20 sec."
+            "value": 12,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+12 Dodge",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 28448,
+          "value": 39439,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "84",
-            "copper": "48"
+            "gold": "3",
+            "silver": "94",
+            "copper": "39"
           }
         },
-        "description": "That's more like it!",
+        "requirements": {
+          "level": {
+            "value": 47,
+            "display_string": "Requires Level 47"
+          }
+        },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 100"
+          "value": 96,
+          "display_string": "Durability 96 / 100"
         }
       },
       {
@@ -1938,6 +2017,84 @@
             "display_string": "Classes: Druid"
           }
         }
+      }
+    ],
+    "equipped_item_sets": [
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/2136?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Defias Enforcer's Garb",
+          "id": 2136
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/287019?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Defias Enforcer's Mask",
+              "id": 287019
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/276741?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Defias Enforcer's Shoulderpads",
+              "id": 276741
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/287020?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Defias Enforcer's Chest",
+              "id": 287020
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/276746?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Defias Enforcer's Legguards",
+              "id": 276746
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/287021?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Defias Enforcer's Prowlers",
+              "id": 287021
+            }
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: +10 Fire Resistance.",
+            "required_count": 2
+          },
+          {
+            "display_string": "(3) Set: +15 Stamina.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: Increased Swords +1.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: Melee attacks have a chance to increase your Critical Strike chance by 2% for 20 sec. This effect is doubled in swamps.",
+            "required_count": 5
+          }
+        ],
+        "display_string": "Defias Enforcer's Garb (1/5)"
       }
     ]
   }

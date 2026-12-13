@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797054273000,
+    "last_login_timestamp": 1797110921000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/specializations?namespace=profile-forever-us"
     },
@@ -405,8 +405,8 @@
           "item_modified_appearance_id": 159419
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 61,
+          "display_string": "Durability 61 / 70"
         }
       },
       {
@@ -786,8 +786,8 @@
           "second_item_modified_appearance_id": 157553
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 54,
+          "display_string": "Durability 54 / 60"
         }
       },
       {
@@ -1147,8 +1147,8 @@
           "item_modified_appearance_id": 158578
         },
         "durability": {
-          "value": 120,
-          "display_string": "Durability 120 / 120"
+          "value": 107,
+          "display_string": "Durability 107 / 120"
         }
       },
       {
@@ -1299,8 +1299,8 @@
           "item_modified_appearance_id": 160036
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 35,
+          "display_string": "Durability 35 / 40"
         }
       },
       {
@@ -1495,8 +1495,8 @@
           "item_modified_appearance_id": 158581
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 68,
+          "display_string": "Durability 68 / 75"
         }
       },
       {
@@ -1770,8 +1770,8 @@
           "item_modified_appearance_id": 160035
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 53,
+          "display_string": "Durability 53 / 60"
         }
       },
       {
@@ -2067,8 +2067,8 @@
           "item_modified_appearance_id": 157147
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 31,
+          "display_string": "Durability 31 / 35"
         }
       },
       {
@@ -2263,8 +2263,8 @@
           "item_modified_appearance_id": 308613
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 32,
+          "display_string": "Durability 32 / 35"
         }
       },
       {
@@ -2500,13 +2500,83 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/260205?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 260205
+        },
+        "slot": {
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Highborne Research Tablet",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/260205?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 260205
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318159?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Ancient Power",
+              "id": 1318159
+            },
+            "description": "Equip: Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs."
+          }
+        ],
+        "sell_price": {
+          "value": 12966,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "29",
+            "copper": "66"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/280032?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 280032
         },
         "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
         },
         "quantity": 1,
         "context": 1,
@@ -2569,76 +2639,6 @@
           "level": {
             "value": 58,
             "display_string": "Requires Level 58"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/260205?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 260205
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Highborne Research Tablet",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/260205?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 260205
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318159?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Ancient Power",
-              "id": 1318159
-            },
-            "description": "Equip: Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs."
-          }
-        ],
-        "sell_price": {
-          "value": 12966,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "29",
-            "copper": "66"
           }
         },
         "is_subclass_hidden": true
@@ -2805,23 +2805,6 @@
           },
           "id": 279474
         },
-        "enchantments": [
-          {
-            "display_string": "Instant Poison VI (231 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison VI",
-              "id": 8928
-            },
-            "enchantment_id": 625,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 231
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2935,8 +2918,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 59,
+          "display_string": "Durability 59 / 65"
         }
       },
       {
@@ -2946,23 +2929,6 @@
           },
           "id": 13368
         },
-        "enchantments": [
-          {
-            "display_string": "Instant Poison VI (238 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison VI",
-              "id": 8928
-            },
-            "enchantment_id": 625,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 238
-          }
-        ],
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"
@@ -3067,8 +3033,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 57,
+          "display_string": "Durability 57 / 65"
         }
       },
       {
@@ -3182,8 +3148,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 68,
+          "display_string": "Durability 68 / 75"
         }
       },
       {

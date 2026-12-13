@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 31,
-    "experience": 10721,
+    "experience": 17688,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797052809000,
+    "last_login_timestamp": 1797114271000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/specializations?namespace=profile-forever-us"
     },
@@ -223,8 +223,8 @@
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 40"
+          "value": 26,
+          "display_string": "Durability 26 / 40"
         }
       },
       {
@@ -413,8 +413,8 @@
           }
         },
         "durability": {
-          "value": 71,
-          "display_string": "Durability 71 / 85"
+          "value": 62,
+          "display_string": "Durability 62 / 85"
         }
       },
       {
@@ -524,53 +524,33 @@
           }
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 25"
+          "value": 17,
+          "display_string": "Durability 17 / 25"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9781?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/281295?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9781
+          "id": 281295
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Stamina +2 and Armor +16",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/2313?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Medium Armor Kit",
-              "id": 2313
-            },
-            "enchantment_id": 8481,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "LEGS",
           "name": "Legs"
         },
         "quantity": 1,
-        "context": 0,
-        "bonus_list": [
-          12719
-        ],
+        "context": 11,
         "quality": {
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Bandit Pants of the Whale",
+        "name": "Pelt Pants",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9781?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/281295?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9781
+          "id": 281295
         },
         "item_class": {
           "key": {
@@ -591,13 +571,13 @@
           "name": "Legs"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 71,
+          "value": 80,
           "display": {
-            "display_string": "71 Armor",
+            "display_string": "80 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -609,12 +589,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 5,
+            "value": 6,
             "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+6 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -625,40 +605,33 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 5,
-            "is_equip_bonus": true,
+            "value": 8,
             "display": {
-              "display_string": "+5 Spirit",
+              "display_string": "+8 Strength",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 982,
+          "value": 1951,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "9",
-            "copper": "82"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 17,
-            "display_string": "Requires Level 17"
+            "silver": "19",
+            "copper": "51"
           }
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 55"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -807,8 +780,8 @@
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 40"
+          "value": 30,
+          "display_string": "Durability 30 / 40"
         }
       },
       {
@@ -902,8 +875,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 21,
+          "display_string": "Durability 21 / 25"
         }
       },
       {
@@ -1050,8 +1023,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 30"
+          "value": 22,
+          "display_string": "Durability 22 / 30"
         }
       },
       {
@@ -1411,8 +1384,8 @@
           }
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 55"
+          "value": 42,
+          "display_string": "Durability 42 / 55"
         }
       },
       {
@@ -1518,8 +1491,8 @@
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 40"
+          "value": 29,
+          "display_string": "Durability 29 / 40"
         }
       },
       {
@@ -1622,8 +1595,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 60"
+          "value": 44,
+          "display_string": "Durability 44 / 60"
         }
       },
       {

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797047164000,
+    "last_login_timestamp": 1797110675000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -482,8 +482,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -713,8 +713,8 @@
           }
         },
         "durability": {
-          "value": 92,
-          "display_string": "Durability 92 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -859,8 +859,8 @@
           }
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1024,8 +1024,8 @@
           }
         },
         "durability": {
-          "value": 71,
-          "display_string": "Durability 71 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1169,8 +1169,8 @@
           }
         },
         "durability": {
-          "value": 46,
-          "display_string": "Durability 46 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1314,8 +1314,8 @@
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1583,8 +1583,8 @@
           "display_string": "Shadowcraft Armor (1/8)"
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1857,9 +1857,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_2",
@@ -1868,15 +1868,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Carrot on a Stick",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -1905,21 +1905,31 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mount Speed",
-              "id": 13587
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
           }
         },
         "is_subclass_hidden": true
@@ -2059,21 +2069,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Instant Poison VI (126 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison VI",
-              "id": 8928
-            },
-            "enchantment_id": 625,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 126
           }
         ],
         "slot": {
@@ -2204,8 +2199,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2230,21 +2225,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Deadly Poison IV (112 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Deadly Poison IV",
-              "id": 8985
-            },
-            "enchantment_id": 627,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 112
           }
         ],
         "slot": {
@@ -2373,8 +2353,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {

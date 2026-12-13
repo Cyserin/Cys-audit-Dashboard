@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797054727000,
+    "last_login_timestamp": 1797112846000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -239,8 +239,8 @@
           }
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 70"
+          "value": 66,
+          "display_string": "Durability 66 / 70"
         }
       },
       {
@@ -703,33 +703,33 @@
           }
         },
         "durability": {
-          "value": 94,
-          "display_string": "Durability 94 / 100"
+          "value": 95,
+          "display_string": "Durability 95 / 100"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16680
+          "id": 226888
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Beaststalker's Belt",
+        "name": "Beastmaster's Belt",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16680?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226888?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16680
+          "id": 226888
         },
         "item_class": {
           "key": {
@@ -750,13 +750,13 @@
           "name": "Waist"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 193,
+          "value": 214,
           "display": {
-            "display_string": "193 Armor",
+            "display_string": "214 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -771,9 +771,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 9,
+            "value": 10,
             "display": {
-              "display_string": "+9 Intellect",
+              "display_string": "+10 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -787,25 +787,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 10,
+            "value": 16,
             "display": {
-              "display_string": "+10 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Strength",
+              "display_string": "+16 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -819,9 +803,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 6,
+            "value": 16,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+16 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -829,120 +813,112 @@
                 "a": 1
               }
             }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 11,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+11 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
           }
         ],
         "sell_price": {
-          "value": 13535,
+          "value": 18691,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "35",
-            "copper": "35"
+            "silver": "86",
+            "copper": "91"
           }
         },
         "requirements": {
-          "level": {
-            "value": 53,
-            "display_string": "Requires Level 53"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Hunter",
+                "id": 3
+              }
+            ],
+            "display_string": "Classes: Hunter"
           }
         },
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1669?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Beaststalker Armor",
-            "id": 186
+            "name": "Beastmaster Armor",
+            "id": 1669
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226903?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Belt",
-                "id": 16680
+                "name": "Beastmaster's Boots",
+                "id": 226903
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226904?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Chest",
+                "id": 226904
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226883?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Gauntlets",
+                "id": 226883
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226901?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Boots",
-                "id": 16675
+                "name": "Beastmaster's Helm",
+                "id": 226901
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226900?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Bindings",
-                "id": 16681
+                "name": "Beastmaster's Legs",
+                "id": 226900
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226899?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Cap",
-                "id": 16677
+                "name": "Beastmaster's Shoulders",
+                "id": 226899
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Tunic",
-                "id": 16674
-              }
+                "name": "Beastmaster's Belt",
+                "id": 226888
+              },
+              "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226885?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Pants",
-                "id": 16678
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Mantle",
-                "id": 16679
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Gloves",
-                "id": 16676
+                "name": "Beastmaster's Bindings",
+                "id": 226885
               },
               "is_equipped": true
             }
@@ -954,27 +930,28 @@
               "is_active": true
             },
             {
-              "display_string": "(3) Set: +30 Attack Power.",
-              "required_count": 3
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+              "display_string": "(4) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
               "required_count": 4
             },
             {
-              "display_string": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+              "display_string": "(5) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
               "required_count": 5
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "display_string": "(6) Set: +40 Attack Power.",
               "required_count": 6
             }
           ],
-          "display_string": "Beaststalker Armor (2/8)"
+          "display_string": "Beastmaster Armor (3/8)"
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1096,8 +1073,8 @@
           }
         },
         "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 75"
+          "value": 72,
+          "display_string": "Durability 72 / 75"
         }
       },
       {
@@ -1202,8 +1179,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 41,
+          "display_string": "Durability 41 / 45"
         }
       },
       {
@@ -1384,11 +1361,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226902?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226883?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Gloves",
-                "id": 226902
-              }
+                "name": "Beastmaster's Gauntlets",
+                "id": 226883
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1420,11 +1398,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Waist",
-                "id": 226898
-              }
+                "name": "Beastmaster's Belt",
+                "id": 226888
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1439,12 +1418,14 @@
           ],
           "effects": [
             {
-              "display_string": "(2) Set: +8 All Resistances.",
-              "required_count": 2
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
             },
             {
-              "display_string": "(3) Set: Restores 8 mana per 5 sec.",
-              "required_count": 3
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
             },
             {
               "display_string": "(4) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
@@ -1459,36 +1440,36 @@
               "required_count": 6
             }
           ],
-          "display_string": "Beastmaster Armor (1/8)"
+          "display_string": "Beastmaster Armor (3/8)"
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 38,
+          "display_string": "Durability 38 / 40"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226883?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16676
+          "id": 226883
         },
         "slot": {
           "type": "HANDS",
           "name": "Hands"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Beaststalker's Gloves",
+        "name": "Beastmaster's Gauntlets",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16676?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226883?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16676
+          "id": 226883
         },
         "item_class": {
           "key": {
@@ -1509,13 +1490,13 @@
           "name": "Hands"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 218,
+          "value": 223,
           "display": {
-            "display_string": "218 Armor",
+            "display_string": "223 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1562,9 +1543,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 10,
+            "value": 12,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1572,120 +1553,124 @@
                 "a": 1
               }
             }
-          },
+          }
+        ],
+        "spells": [
           {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/27043?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Increased Pet Crit +2%",
+              "id": 27043
             },
-            "value": 10,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+10 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
+            "description": "Equip: Increases your pet's critical strike chance by 2%."
           }
         ],
         "sell_price": {
-          "value": 14211,
+          "value": 14593,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "42",
-            "copper": "11"
+            "silver": "45",
+            "copper": "93"
           }
         },
         "requirements": {
-          "level": {
-            "value": 54,
-            "display_string": "Requires Level 54"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Hunter",
+                "id": 3
+              }
+            ],
+            "display_string": "Classes: Hunter"
           }
         },
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1669?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Beaststalker Armor",
-            "id": 186
+            "name": "Beastmaster Armor",
+            "id": 1669
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226903?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Belt",
-                "id": 16680
+                "name": "Beastmaster's Boots",
+                "id": 226903
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226904?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Chest",
+                "id": 226904
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226883?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Gauntlets",
+                "id": 226883
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226901?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Boots",
-                "id": 16675
+                "name": "Beastmaster's Helm",
+                "id": 226901
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226900?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Bindings",
-                "id": 16681
+                "name": "Beastmaster's Legs",
+                "id": 226900
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226899?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Cap",
-                "id": 16677
+                "name": "Beastmaster's Shoulders",
+                "id": 226899
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Tunic",
-                "id": 16674
-              }
+                "name": "Beastmaster's Belt",
+                "id": 226888
+              },
+              "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226885?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beaststalker's Pants",
-                "id": 16678
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Mantle",
-                "id": 16679
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Gloves",
-                "id": 16676
+                "name": "Beastmaster's Bindings",
+                "id": 226885
               },
               "is_equipped": true
             }
@@ -1697,27 +1682,28 @@
               "is_active": true
             },
             {
-              "display_string": "(3) Set: +30 Attack Power.",
-              "required_count": 3
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+              "display_string": "(4) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
               "required_count": 4
             },
             {
-              "display_string": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+              "display_string": "(5) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
               "required_count": 5
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "display_string": "(6) Set: +40 Attack Power.",
               "required_count": 6
             }
           ],
-          "display_string": "Beaststalker Armor (2/8)"
+          "display_string": "Beastmaster Armor (3/8)"
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -2272,43 +2258,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6256?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/20083?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6256
+          "id": 20083
         },
-        "enchantments": [
-          {
-            "display_string": "Fishing Lure +50",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/6811?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Aquadynamic Fish Lens",
-              "id": 6811
-            },
-            "enchantment_id": 264,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 14,
+        "context": 11,
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Fishing Pole",
+        "name": "Hunting Spear",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6256?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/20083?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6256
+          "id": 20083
         },
         "item_class": {
           "key": {
@@ -2319,46 +2288,102 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/20?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Fishing Pole",
-          "id": 20
+          "name": "Polearm",
+          "id": 6
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
           "name": "Two-Hand"
         },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
         "weapon": {
           "damage": {
-            "min_value": 2,
-            "max_value": 4,
-            "display_string": "2 - 4 Damage",
+            "min_value": 111,
+            "max_value": 168,
+            "display_string": "111 - 168 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3000,
-            "display_string": "Speed 3.00"
+            "value": 3100,
+            "display_string": "Speed 3.10"
           },
           "dps": {
-            "value": 0.99999994,
-            "display_string": "(1.0 damage per second)"
+            "value": 44.999996,
+            "display_string": "(45.0 damage per second)"
           }
         },
+        "stats": [
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 17,
+            "display": {
+              "display_string": "+17 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Mana Regeneration per 5 sec",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "sell_price": {
-          "value": 4,
+          "value": 39757,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "0",
-            "copper": "4"
+            "gold": "3",
+            "silver": "97",
+            "copper": "57"
           }
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 16"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -2599,115 +2624,6 @@
       {
         "item_set": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Beaststalker Armor",
-          "id": 186
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Belt",
-              "id": 16680
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Boots",
-              "id": 16675
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Bindings",
-              "id": 16681
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Cap",
-              "id": 16677
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Tunic",
-              "id": 16674
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Pants",
-              "id": 16678
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Mantle",
-              "id": 16679
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Gloves",
-              "id": 16676
-            },
-            "is_equipped": true
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "Set: +8 All Resistances.",
-            "required_count": 2,
-            "is_active": true
-          },
-          {
-            "display_string": "(3) Set: +30 Attack Power.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-            "required_count": 6
-          }
-        ],
-        "display_string": "Beaststalker Armor (2/8)"
-      },
-      {
-        "item_set": {
-          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item-set/2136?namespace=static-1.60.1_70399-forever-us"
           },
           "name": "Defias Enforcer's Garb",
@@ -2811,11 +2727,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226902?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226883?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Beastmaster's Gloves",
-              "id": 226902
-            }
+              "name": "Beastmaster's Gauntlets",
+              "id": 226883
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2847,11 +2764,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Beastmaster's Waist",
-              "id": 226898
-            }
+              "name": "Beastmaster's Belt",
+              "id": 226888
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2866,12 +2784,14 @@
         ],
         "effects": [
           {
-            "display_string": "(2) Set: +8 All Resistances.",
-            "required_count": 2
+            "display_string": "Set: +8 All Resistances.",
+            "required_count": 2,
+            "is_active": true
           },
           {
-            "display_string": "(3) Set: Restores 8 mana per 5 sec.",
-            "required_count": 3
+            "display_string": "Set: Restores 8 mana per 5 sec.",
+            "required_count": 3,
+            "is_active": true
           },
           {
             "display_string": "(4) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
@@ -2886,7 +2806,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Beastmaster Armor (1/8)"
+        "display_string": "Beastmaster Armor (3/8)"
       }
     ]
   }

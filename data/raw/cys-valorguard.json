@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797091186000,
+    "last_login_timestamp": 1797113446000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -242,8 +242,8 @@
           }
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -603,8 +603,8 @@
           "display_string": "Battlegear of Valor (1/8)"
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -812,8 +812,8 @@
           }
         },
         "durability": {
-          "value": 113,
-          "display_string": "Durability 113 / 135"
+          "value": 135,
+          "display_string": "Durability 135 / 135"
         }
       },
       {
@@ -1076,8 +1076,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1222,8 +1222,8 @@
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1367,8 +1367,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1648,8 +1648,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1930,8 +1930,8 @@
           "display_string": "Battlegear of Heroism (3/8)"
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -2166,13 +2166,93 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13965
+        },
+        "slot": {
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Blackhand's Breadth",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13965
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
+            },
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/20130?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 20130
         },
         "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
         },
         "quantity": 1,
         "context": 11,
@@ -2246,110 +2326,6 @@
           }
         },
         "description": "Served on the rocks.",
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/260308?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 260308
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Hyjal Postal Clasp",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/260308?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 260308
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Frost Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Nature Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1284734?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Mod Speed 05",
-              "id": 1284734
-            },
-            "description": "Equip: Increases running and swimming speed by 5%."
-          }
-        ],
-        "sell_price": {
-          "value": 14493,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "44",
-            "copper": "93"
-          }
-        },
-        "description": "...stays these couriers from the swift completion of their appointed rounds.",
         "is_subclass_hidden": true
       },
       {
@@ -2587,16 +2563,16 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12602?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13375?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12602
+          "id": 13375
         },
         "enchantments": [
           {
@@ -2625,12 +2601,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Draconian Deflector",
+        "name": "Crest of Retribution",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12602?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13375?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12602
+          "id": 13375
         },
         "item_class": {
           "key": {
@@ -2655,9 +2631,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 2153,
+          "value": 2057,
           "display": {
-            "display_string": "2,153 Armor",
+            "display_string": "2,057 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2667,9 +2643,9 @@
           }
         },
         "shield_block": {
-          "value": 5382,
+          "value": 5142,
           "display": {
-            "display_string": "5,382 Block",
+            "display_string": "5,142 Block",
             "color": {
               "r": 255,
               "g": 255,
@@ -2681,12 +2657,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 7,
+            "value": 14,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+14 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2697,29 +2673,13 @@
           },
           {
             "type": {
-              "type": "DEFENSE_SKILL_RATING",
-              "name": "Defense"
+              "type": "BLOCK_RATING",
+              "name": "Block"
             },
-            "value": 10,
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Defense",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Fire Resistance",
+              "display_string": "+6 Block",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2729,24 +2689,36 @@
             }
           }
         ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/17495?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Crest of Retribution",
+              "id": 17495
+            },
+            "description": "Equip: Deals 6 to 39 Physical damage every time you block."
+          }
+        ],
         "sell_price": {
-          "value": 36852,
+          "value": 31835,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "3",
-            "silver": "68",
-            "copper": "52"
+            "silver": "18",
+            "copper": "35"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
         },
         "durability": {
-          "value": 92,
-          "display_string": "Durability 92 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2874,8 +2846,8 @@
           }
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
