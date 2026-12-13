@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797112846000,
+    "last_login_timestamp": 1797134295000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -123,26 +123,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11124?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18325?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11124
+          "id": 18325
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Helm of Exile",
+        "name": "Felhide Cap",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11124?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18325?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11124
+          "id": 18325
         },
         "item_class": {
           "key": {
@@ -153,10 +153,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mail",
-          "id": 3
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "HEAD",
@@ -167,9 +167,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 266,
+          "value": 134,
           "display": {
-            "display_string": "266 Armor",
+            "display_string": "134 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -181,28 +181,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 18,
-            "display": {
-              "display_string": "+18 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 11,
+            "value": 21,
             "display": {
-              "display_string": "+11 Agility",
+              "display_string": "+21 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -213,13 +197,60 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 17,
-            "is_equip_bonus": true,
+            "value": 14,
             "display": {
-              "display_string": "+17 Spirit",
+              "display_string": "+14 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "FIRE_RESISTANCE",
+              "name": "Fire Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Fire Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
+            },
+            "value": 9,
+            "display": {
+              "display_string": "+9 Shadow Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ARCANE_RESISTANCE",
+              "name": "Arcane Resistance"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Arcane Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -230,17 +261,23 @@
           }
         ],
         "sell_price": {
-          "value": 17122,
+          "value": 16964,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "71",
-            "copper": "22"
+            "silver": "69",
+            "copper": "64"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 53,
+            "display_string": "Requires Level 53"
           }
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 70"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -344,9 +381,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/276741?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18320?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276741
+          "id": 18320
         },
         "slot": {
           "type": "SHOULDER",
@@ -358,12 +395,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Defias Enforcer's Shoulderpads",
+        "name": "Demondash Spaulders",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/276741?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18320?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276741
+          "id": 18320
         },
         "item_class": {
           "key": {
@@ -374,10 +411,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "SHOULDER",
@@ -388,9 +425,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 115,
+          "value": 258,
           "display": {
-            "display_string": "115 Armor",
+            "display_string": "258 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -402,12 +439,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 13,
+            "value": 14,
             "display": {
-              "display_string": "+13 Stamina",
+              "display_string": "+14 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -418,133 +455,55 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 7,
-            "is_equip_bonus": true,
+            "value": 9,
             "display": {
-              "display_string": "+7 Critical Strike",
+              "display_string": "+9 Strength",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 28,
-            "is_equip_bonus": true,
+            "value": 14,
             "display": {
-              "display_string": "+28 Attack Power",
+              "display_string": "+14 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 12060,
+          "value": 20393,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "20",
-            "copper": "60"
+            "gold": "2",
+            "silver": "3",
+            "copper": "93"
           }
         },
         "requirements": {
           "level": {
-            "value": 48,
-            "display_string": "Requires Level 48"
+            "value": 53,
+            "display_string": "Requires Level 53"
           }
         },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/2136?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Defias Enforcer's Garb",
-            "id": 2136
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/287019?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Defias Enforcer's Mask",
-                "id": 287019
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/276741?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Defias Enforcer's Shoulderpads",
-                "id": 276741
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/287020?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Defias Enforcer's Chest",
-                "id": 287020
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/276746?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Defias Enforcer's Legguards",
-                "id": 276746
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/287021?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Defias Enforcer's Prowlers",
-                "id": 287021
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(2) Set: +10 Fire Resistance.",
-              "required_count": 2
-            },
-            {
-              "display_string": "(3) Set: +15 Stamina.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(4) Set: Increased Swords +1.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: Melee attacks have a chance to increase your Critical Strike chance by 2% for 20 sec. This effect is doubled in swamps.",
-              "required_count": 5
-            }
-          ],
-          "display_string": "Defias Enforcer's Garb (1/5)"
-        },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 60"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -703,8 +662,8 @@
           }
         },
         "durability": {
-          "value": 95,
-          "display_string": "Durability 95 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1073,33 +1032,33 @@
           }
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9630?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9630
+          "id": 16675
         },
         "slot": {
           "type": "FEET",
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Pratt's Handcrafted Boots",
+        "name": "Beaststalker's Boots",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9630?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16675?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9630
+          "id": 16675
         },
         "item_class": {
           "key": {
@@ -1110,10 +1069,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "FEET",
@@ -1124,9 +1083,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 84,
+          "value": 240,
           "display": {
-            "display_string": "84 Armor",
+            "display_string": "240 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1138,12 +1097,28 @@
         "stats": [
           {
             "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 3,
+            "display": {
+              "display_string": "+3 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 11,
+            "value": 21,
             "display": {
-              "display_string": "+11 Agility",
+              "display_string": "+21 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1157,9 +1132,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 6,
+            "value": 9,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1170,17 +1145,130 @@
           }
         ],
         "sell_price": {
-          "value": 5780,
+          "value": 21412,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "57",
-            "copper": "80"
+            "gold": "2",
+            "silver": "14",
+            "copper": "12"
           }
         },
+        "requirements": {
+          "level": {
+            "value": 54,
+            "display_string": "Requires Level 54"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Beaststalker Armor",
+            "id": 186
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Belt",
+                "id": 16680
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Boots",
+                "id": 16675
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Bindings",
+                "id": 16681
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Cap",
+                "id": 16677
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Tunic",
+                "id": 16674
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Pants",
+                "id": 16678
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Mantle",
+                "id": 16679
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Gloves",
+                "id": 16676
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: +8 All Resistances.",
+              "required_count": 2
+            },
+            {
+              "display_string": "(3) Set: +30 Attack Power.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Beaststalker Armor (1/8)"
+        },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1443,8 +1531,8 @@
           "display_string": "Beastmaster Armor (3/8)"
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -2382,8 +2470,8 @@
           }
         },
         "durability": {
-          "value": 99,
-          "display_string": "Durability 99 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2495,8 +2583,8 @@
           }
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -2555,24 +2643,24 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11285?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19316?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11285
+          "id": 19316
         },
         "slot": {
           "type": "AMMO",
           "name": "Ammo"
         },
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Jagged Arrow",
+        "name": "Ice Threaded Arrow",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11285?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19316?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11285
+          "id": 19316
         },
         "item_class": {
           "key": {
@@ -2592,11 +2680,15 @@
           "type": "AMMO",
           "name": "Ammo"
         },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
         "weapon": {
           "damage": {
-            "min_value": 13,
-            "max_value": 13,
-            "display_string": "Adds 13 damage per second",
+            "min_value": 16,
+            "max_value": 17,
+            "display_string": "Adds 16.5 damage per second",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
@@ -2604,18 +2696,18 @@
           }
         },
         "sell_price": {
-          "value": 2,
+          "value": 7,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
             "silver": "0",
-            "copper": "2"
+            "copper": "7"
           }
         },
         "requirements": {
           "level": {
-            "value": 40,
-            "display_string": "Requires Level 40"
+            "value": 51,
+            "display_string": "Requires Level 51"
           }
         }
       }
@@ -2624,78 +2716,109 @@
       {
         "item_set": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/2136?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Defias Enforcer's Garb",
-          "id": 2136
+          "name": "Beaststalker Armor",
+          "id": 186
         },
         "items": [
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/287019?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Defias Enforcer's Mask",
-              "id": 287019
+              "name": "Beaststalker's Belt",
+              "id": 16680
             }
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/276741?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Defias Enforcer's Shoulderpads",
-              "id": 276741
+              "name": "Beaststalker's Boots",
+              "id": 16675
             },
             "is_equipped": true
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/287020?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Defias Enforcer's Chest",
-              "id": 287020
+              "name": "Beaststalker's Bindings",
+              "id": 16681
             }
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/276746?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Defias Enforcer's Legguards",
-              "id": 276746
+              "name": "Beaststalker's Cap",
+              "id": 16677
             }
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/287021?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Defias Enforcer's Prowlers",
-              "id": 287021
+              "name": "Beaststalker's Tunic",
+              "id": 16674
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Beaststalker's Pants",
+              "id": 16678
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Beaststalker's Mantle",
+              "id": 16679
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Beaststalker's Gloves",
+              "id": 16676
             }
           }
         ],
         "effects": [
           {
-            "display_string": "(2) Set: +10 Fire Resistance.",
+            "display_string": "(2) Set: +8 All Resistances.",
             "required_count": 2
           },
           {
-            "display_string": "(3) Set: +15 Stamina.",
+            "display_string": "(3) Set: +30 Attack Power.",
             "required_count": 3
           },
           {
-            "display_string": "(4) Set: Increased Swords +1.",
+            "display_string": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
             "required_count": 4
           },
           {
-            "display_string": "(5) Set: Melee attacks have a chance to increase your Critical Strike chance by 2% for 20 sec. This effect is doubled in swamps.",
+            "display_string": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
             "required_count": 5
+          },
+          {
+            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+            "required_count": 6
           }
         ],
-        "display_string": "Defias Enforcer's Garb (1/5)"
+        "display_string": "Beaststalker Armor (1/8)"
       },
       {
         "item_set": {

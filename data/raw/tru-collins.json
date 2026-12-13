@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 49,
-    "experience": 130259,
+    "level": 50,
+    "experience": 54849,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797115511000,
+    "last_login_timestamp": 1797146545000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -221,8 +221,8 @@
           }
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -826,8 +826,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 28,
+          "display_string": "Durability 28 / 30"
         }
       },
       {
@@ -955,8 +955,8 @@
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 63,
+          "display_string": "Durability 63 / 65"
         }
       },
       {
@@ -1062,8 +1062,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 32,
+          "display_string": "Durability 32 / 35"
         }
       },
       {
@@ -1203,8 +1203,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 24,
+          "display_string": "Durability 24 / 25"
         }
       },
       {
@@ -1315,8 +1315,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 21,
+          "display_string": "Durability 21 / 25"
         }
       },
       {
@@ -1607,26 +1607,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274615
+          "id": 270276
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Heart of the Primeval",
+        "name": "Cleansed Vilebranch Icon",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274615?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274615
+          "id": 270276
         },
         "item_class": {
           "key": {
@@ -1654,12 +1654,13 @@
         "stats": [
           {
             "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 18,
+            "value": 7,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Frost Resistance",
+              "display_string": "+7 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1673,27 +1674,21 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1295233?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318004?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Heart of the Primeval",
-              "id": 1295233
+              "name": "Stolen Power",
+              "id": 1318004
             },
-            "description": "Use: Increases damage and healing done by magical spells and effects by up to 19 for 30 sec. (6 Min Cooldown)"
+            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
           }
         ],
         "sell_price": {
-          "value": 5444,
+          "value": 9576,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "54",
-            "copper": "44"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 35,
-            "display_string": "Requires Level 35"
+            "silver": "95",
+            "copper": "76"
           }
         },
         "is_subclass_hidden": true
@@ -2031,9 +2026,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11262?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270112?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11262
+          "id": 270112
         },
         "slot": {
           "type": "OFF_HAND",
@@ -2042,15 +2037,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Orb of Lorica",
+        "name": "Gryphon Rider's Crop",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11262?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270112?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11262
+          "id": 270112
         },
         "item_class": {
           "key": {
@@ -2080,9 +2075,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 10,
+            "value": 7,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+7 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2093,30 +2088,13 @@
           },
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 6,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 18,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+18 Spell Healing",
+              "display_string": "+12 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2127,12 +2105,12 @@
           }
         ],
         "sell_price": {
-          "value": 7201,
+          "value": 11137,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "72",
-            "copper": "1"
+            "gold": "1",
+            "silver": "11",
+            "copper": "37"
           }
         },
         "is_subclass_hidden": true
@@ -2249,8 +2227,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 61,
+          "display_string": "Durability 61 / 65"
         }
       },
       {
