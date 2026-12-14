@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 51,
-    "experience": 19752,
+    "level": 53,
+    "experience": 18951,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797130391000,
+    "last_login_timestamp": 1797214461000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/specializations?namespace=profile-forever-us"
     },
@@ -686,26 +686,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19125?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22242?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19125
+          "id": 22242
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Seared Mail Girdle",
+        "name": "Verek's Leash",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19125?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22242?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19125
+          "id": 22242
         },
         "item_class": {
           "key": {
@@ -730,9 +730,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 151,
+          "value": 187,
           "display": {
-            "display_string": "151 Armor",
+            "display_string": "187 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -744,12 +744,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 12,
+            "value": 8,
             "display": {
-              "display_string": "+12 Agility",
+              "display_string": "+8 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -760,12 +760,12 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
             },
             "value": 7,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+7 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -773,89 +773,15 @@
                 "a": 1
               }
             }
-          }
-        ],
-        "sell_price": {
-          "value": 6652,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "66",
-            "copper": "52"
-          }
-        },
-        "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/4108?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4108
-        },
-        "slot": {
-          "type": "LEGS",
-          "name": "Legs"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Panther Hunter Leggings",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/4108?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 4108
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Leather",
-          "id": 2
-        },
-        "inventory_type": {
-          "type": "LEGS",
-          "name": "Legs"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "armor": {
-          "value": 96,
-          "display": {
-            "display_string": "96 Armor",
-            "color": {
-              "r": 255,
-              "g": 255,
-              "b": 255,
-              "a": 1
-            }
-          }
-        },
-        "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 10,
+            "value": 8,
             "display": {
-              "display_string": "+10 Agility",
+              "display_string": "+8 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -868,136 +794,27 @@
             "type": {
               "type": "STAMINA",
               "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
             "value": 11,
-            "display": {
-              "display_string": "+11 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 5403,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "54",
-            "copper": "3"
-          }
-        },
-        "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/7409?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 7409
-        },
-        "slot": {
-          "type": "FEET",
-          "name": "Feet"
-        },
-        "quantity": 1,
-        "context": 1,
-        "bonus_list": [
-          12751
-        ],
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Infiltrator Boots of the Bandit",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/7409?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 7409
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Leather",
-          "id": 2
-        },
-        "inventory_type": {
-          "type": "FEET",
-          "name": "Feet"
-        },
-        "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
-        },
-        "armor": {
-          "value": 68,
-          "display": {
-            "display_string": "68 Armor",
-            "color": {
-              "r": 255,
-              "g": 255,
-              "b": 255,
-              "a": 1
-            }
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Attack Power",
+              "display_string": "+11 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1008,23 +825,330 @@
           }
         ],
         "sell_price": {
-          "value": 2289,
+          "value": 12046,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "22",
-            "copper": "89"
+            "gold": "1",
+            "silver": "20",
+            "copper": "46"
           }
         },
         "requirements": {
           "level": {
-            "value": 28,
-            "display_string": "Requires Level 28"
+            "value": 51,
+            "display_string": "Requires Level 51"
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/11749?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11749
+        },
+        "slot": {
+          "type": "LEGS",
+          "name": "Legs"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Searingscale Leggings",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11749?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11749
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Mail",
+          "id": 3
+        },
+        "inventory_type": {
+          "type": "LEGS",
+          "name": "Legs"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 277,
+          "display": {
+            "display_string": "277 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 13,
+            "display": {
+              "display_string": "+13 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 13,
+            "display": {
+              "display_string": "+13 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 13,
+            "display": {
+              "display_string": "+13 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "FIRE_RESISTANCE",
+              "name": "Fire Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Fire Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 20228,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "2",
+            "copper": "28"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 48,
+            "display_string": "Requires Level 48"
+          }
+        },
+        "durability": {
+          "value": 90,
+          "display_string": "Durability 90 / 90"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/22240?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 22240
+        },
+        "slot": {
+          "type": "FEET",
+          "name": "Feet"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Greaves of Withering Despair",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22240?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 22240
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Mail",
+          "id": 3
+        },
+        "inventory_type": {
+          "type": "FEET",
+          "name": "Feet"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 218,
+          "display": {
+            "display_string": "218 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 11,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+11 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 15239,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "52",
+            "copper": "39"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 48,
+            "display_string": "Requires Level 48"
+          }
+        },
+        "durability": {
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1146,9 +1270,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279849?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11867?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279849
+          "id": 11867
         },
         "slot": {
           "type": "HANDS",
@@ -1160,12 +1284,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Runebound Gloves",
+        "name": "Maddening Gauntlets",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279849?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11867?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279849
+          "id": 11867
         },
         "item_class": {
           "key": {
@@ -1176,10 +1300,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "HAND",
@@ -1190,9 +1314,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 64,
+          "value": 180,
           "display": {
-            "display_string": "64 Armor",
+            "display_string": "180 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1204,12 +1328,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 7,
+            "value": 5,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+5 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1220,51 +1344,33 @@
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 12,
-            "is_equip_bonus": true,
+            "value": 15,
             "display": {
-              "display_string": "+12 Attack Power",
+              "display_string": "+15 Strength",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 4,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+4 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 1938,
+          "value": 8769,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "19",
-            "copper": "38"
+            "silver": "87",
+            "copper": "69"
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1502,9 +1608,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17759?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270276
+          "id": 17759
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1516,12 +1622,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Cleansed Vilebranch Icon",
+        "name": "Mark of Resolution",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270276?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17759?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270276
+          "id": 17759
         },
         "item_class": {
           "key": {
@@ -1546,44 +1652,35 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318004?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/21958?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Stolen Power",
-              "id": 1318004
+              "name": "Stout Heart",
+              "id": 21958
             },
-            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+            "description": "Equip: Reduces the hit chance of Stun and Fear effects against you by 1%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/21956?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Physical Protection",
+              "id": 21956
+            },
+            "description": "Use: Absorbs 546 to 1,014 Physical damage.  Lasts 10 sec. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9576,
+          "value": 16580,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "95",
-            "copper": "76"
+            "gold": "1",
+            "silver": "65",
+            "copper": "80"
           }
         },
         "is_subclass_hidden": true
@@ -1804,6 +1901,15 @@
           },
           "id": 274654
         },
+        "enchantments": [
+          {
+            "display_string": "Windfury 3",
+            "enchantment_id": 525,
+            "enchantment_slot": {
+              "id": 8
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"

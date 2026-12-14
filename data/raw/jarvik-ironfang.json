@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797047241000,
+    "last_login_timestamp": 1797217010000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -258,8 +258,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 70"
+          "value": 50,
+          "display_string": "Durability 50 / 70"
         }
       },
       {
@@ -639,8 +639,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 70"
+          "value": 52,
+          "display_string": "Durability 52 / 70"
         }
       },
       {
@@ -975,8 +975,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 120"
+          "value": 88,
+          "display_string": "Durability 88 / 120"
         }
       },
       {
@@ -1239,8 +1239,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 40"
+          "value": 31,
+          "display_string": "Durability 31 / 40"
         }
       },
       {
@@ -1503,8 +1503,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 90"
+          "value": 71,
+          "display_string": "Durability 71 / 90"
         }
       },
       {
@@ -1779,8 +1779,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 70"
+          "value": 53,
+          "display_string": "Durability 53 / 70"
         }
       },
       {
@@ -2060,8 +2060,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 40"
+          "value": 29,
+          "display_string": "Durability 29 / 40"
         }
       },
       {
@@ -2336,8 +2336,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 50"
+          "value": 38,
+          "display_string": "Durability 38 / 50"
         }
       },
       {
@@ -2458,26 +2458,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/275831?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272408?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275831
+          "id": 272408
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Highfeather Bangle",
+        "name": "Cutthroat's Signet",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/275831?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272408?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275831
+          "id": 272408
         },
         "item_class": {
           "key": {
@@ -2501,15 +2501,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 5,
+            "value": 14,
             "display": {
-              "display_string": "+5 Intellect",
+              "display_string": "+14 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2520,12 +2521,12 @@
           },
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 12,
+            "value": 8,
             "display": {
-              "display_string": "+12 Agility",
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2533,15 +2534,38 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 15084,
+          "value": 25457,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "50",
-            "copper": "84"
+            "gold": "2",
+            "silver": "54",
+            "copper": "57"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -2909,26 +2933,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280021?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/279910?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280021
+          "id": 279910
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Tooth of the Matriarch",
+        "name": "Beastslayer's Trident",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280021?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/279910?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280021
+          "id": 279910
         },
         "item_class": {
           "key": {
@@ -2939,14 +2963,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Dagger",
-          "id": 15
+          "name": "Polearm",
+          "id": 6
         },
         "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
+          "type": "TWOHWEAPON",
+          "name": "Two-Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -2954,21 +2978,21 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 49,
-            "max_value": 92,
-            "display_string": "49 - 92 Damage",
+            "min_value": 140,
+            "max_value": 210,
+            "display_string": "140 - 210 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1700,
-            "display_string": "Speed 1.70"
+            "value": 3300,
+            "display_string": "Speed 3.30"
           },
           "dps": {
-            "value": 41.47059,
-            "display_string": "(41.5 damage per second)"
+            "value": 53.0303,
+            "display_string": "(53.0 damage per second)"
           }
         },
         "stats": [
@@ -2977,9 +3001,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 10,
+            "value": 26,
             "display": {
-              "display_string": "+10 Agility",
+              "display_string": "+26 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2990,13 +3014,13 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 7,
+            "value": 16,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Critical Strike",
+              "display_string": "+16 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3007,12 +3031,13 @@
           },
           {
             "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
+              "type": "BONUS_STAT_ATTACK_POWER_VS_BEAST,",
+              "name": "Attack Power Vs Beasts"
             },
-            "value": 7,
+            "value": 33,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Nature Resistance",
+              "display_string": "+33 Attack Power Vs Beasts",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3023,182 +3048,28 @@
           }
         ],
         "sell_price": {
-          "value": 56943,
+          "value": 68297,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "5",
-            "silver": "69",
-            "copper": "43"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "gold": "6",
+            "silver": "82",
+            "copper": "97"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/280059?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Eater of the Dead",
-            "id": 10805
+            "name": "Tuskblade Halberd",
+            "id": 280059
           },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
+          "display_string": "Transmogrified to:\nTuskblade Halberd",
+          "item_modified_appearance_id": 311399
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 65"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280029?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 280029
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Cinderedge Crescent",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280029?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 280029
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Axe",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 69,
-            "max_value": 129,
-            "display_string": "69 - 129 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
-            }
-          },
-          "attack_speed": {
-            "value": 2400,
-            "display_string": "Speed 2.40"
-          },
-          "dps": {
-            "value": 41.25,
-            "display_string": "(41.3 damage per second)"
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 14,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+14 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 58636,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "5",
-            "silver": "86",
-            "copper": "36"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
-          }
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Eater of the Dead",
-            "id": 10805
-          },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
-        },
-        "durability": {
-          "value": 86,
-          "display_string": "Durability 86 / 90"
+          "value": 79,
+          "display_string": "Durability 79 / 100"
         }
       },
       {
@@ -3353,17 +3224,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/280059?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Eater of the Dead",
-            "id": 10805
+            "name": "Tuskblade Halberd",
+            "id": 280059
           },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
+          "display_string": "Transmogrified to:\nTuskblade Halberd",
+          "item_modified_appearance_id": 311399
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 75"
+          "value": 46,
+          "display_string": "Durability 46 / 75"
         }
       },
       {

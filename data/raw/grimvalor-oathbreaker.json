@@ -43,7 +43,7 @@
     },
     "level": 60,
     "experience": 0,
-    "achievement_points": 0,
+    "achievement_points": 1,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/achievements?namespace=profile-forever-us"
     },
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797142115000,
+    "last_login_timestamp": 1797223245000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -279,33 +279,33 @@
           "item_modified_appearance_id": 304962
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 52,
+          "display_string": "Durability 52 / 60"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/276740?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18404?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276740
+          "id": 18404
         },
         "slot": {
           "type": "NECK",
           "name": "Neck"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Sentimental Locket",
+        "name": "Onyxia Tooth Pendant",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/276740?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18404?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276740
+          "id": 18404
         },
         "item_class": {
           "key": {
@@ -332,12 +332,28 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "AGILITY",
+              "name": "Agility"
             },
             "value": 7,
             "display": {
-              "display_string": "+7 Strength",
+              "display_string": "+7 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -365,12 +381,29 @@
           },
           {
             "type": {
-              "type": "SHADOW_RESISTANCE",
-              "name": "Shadow Resistance"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 9,
+            "value": 14,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Shadow Resistance",
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "FIRE_RESISTANCE",
+              "name": "Fire Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Fire Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -381,18 +414,12 @@
           }
         ],
         "sell_price": {
-          "value": 14600,
+          "value": 33858,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "46",
-            "copper": "0"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 49,
-            "display_string": "Requires Level 49"
+            "gold": "3",
+            "silver": "38",
+            "copper": "58"
           }
         },
         "is_subclass_hidden": true
@@ -699,8 +726,8 @@
           "second_item_modified_appearance_id": 223452
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 69,
+          "display_string": "Durability 69 / 80"
         }
       },
       {
@@ -936,8 +963,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 135,
-          "display_string": "Durability 135 / 135"
+          "value": 113,
+          "display_string": "Durability 113 / 135"
         }
       },
       {
@@ -1234,8 +1261,8 @@
           "item_modified_appearance_id": 223454
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 41,
+          "display_string": "Durability 41 / 45"
         }
       },
       {
@@ -1532,8 +1559,8 @@
           "item_modified_appearance_id": 223455
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 85,
+          "display_string": "Durability 85 / 100"
         }
       },
       {
@@ -1847,8 +1874,8 @@
           "item_modified_appearance_id": 223457
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 65,
+          "display_string": "Durability 65 / 75"
         }
       },
       {
@@ -2117,8 +2144,8 @@
           "display_string": "Soulforge Armor (6/8)"
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 39,
+          "display_string": "Durability 39 / 45"
         }
       },
       {
@@ -2432,8 +2459,8 @@
           "item_modified_appearance_id": 223458
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 48,
+          "display_string": "Durability 48 / 55"
         }
       },
       {
@@ -2865,6 +2892,23 @@
           },
           "id": 272411
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: +5 Agility",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273604?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Cloak - Agility",
+              "id": 273604
+            },
+            "enchantment_id": 7667,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "BACK",
           "name": "Back"
@@ -3117,8 +3161,8 @@
           "item_modified_appearance_id": 164307
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 86,
+          "display_string": "Durability 86 / 100"
         }
       },
       {

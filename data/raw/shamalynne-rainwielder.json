@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 44,
-    "experience": 702,
+    "level": 45,
+    "experience": 21717,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797134095000,
+    "last_login_timestamp": 1797224800000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/specializations?namespace=profile-forever-us"
     },
@@ -812,26 +812,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/273289?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/275023?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273289
+          "id": 275023
         },
         "slot": {
           "type": "LEGS",
           "name": "Legs"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Ogre Loincloth",
+        "name": "Bolder'ok Loincloth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/273289?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/275023?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273289
+          "id": 275023
         },
         "item_class": {
           "key": {
@@ -856,9 +856,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 35,
+          "value": 56,
           "display": {
-            "display_string": "35 Armor",
+            "display_string": "56 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -870,45 +870,13 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 6,
-            "display": {
-              "display_string": "+6 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 6,
+            "value": 9,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Damage",
+              "display_string": "+9 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -922,10 +890,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 18,
+            "value": 26,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Spell Healing",
+              "display_string": "+26 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 13,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+13 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -936,23 +921,17 @@
           }
         ],
         "sell_price": {
-          "value": 895,
+          "value": 7303,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "8",
-            "copper": "95"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 17,
-            "display_string": "Requires Level 17"
+            "silver": "73",
+            "copper": "3"
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1762,15 +1741,6 @@
           },
           "id": 271767
         },
-        "enchantments": [
-          {
-            "display_string": "Rockbiter 5",
-            "enchantment_id": 1663,
-            "enchantment_slot": {
-              "id": 8
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797128677000,
+    "last_login_timestamp": 1797216644000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -482,8 +482,8 @@
           }
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -713,16 +713,16 @@
           }
         },
         "durability": {
-          "value": 97,
-          "display_string": "Durability 97 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11686?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13252?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11686
+          "id": 13252
         },
         "slot": {
           "type": "WAIST",
@@ -734,12 +734,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Girdle of Beastial Fury",
+        "name": "Cloudrunner Girdle",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11686?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13252?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11686
+          "id": 13252
         },
         "item_class": {
           "key": {
@@ -764,9 +764,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 89,
+          "value": 95,
           "display": {
-            "display_string": "89 Armor",
+            "display_string": "95 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -778,12 +778,28 @@
         "stats": [
           {
             "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 14,
+            "display": {
+              "display_string": "+14 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 8,
+            "value": 13,
             "display": {
-              "display_string": "+8 Strength",
+              "display_string": "+13 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -794,46 +810,13 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
             },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "DEFENSE_SKILL_RATING",
-              "name": "Defense"
-            },
-            "value": 6,
+            "value": 120,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Defense",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 30,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+30 Attack Power",
+              "display_string": "+120 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -844,18 +827,18 @@
           }
         ],
         "sell_price": {
-          "value": 9546,
+          "value": 12535,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "95",
-            "copper": "46"
+            "gold": "1",
+            "silver": "25",
+            "copper": "35"
           }
         },
         "requirements": {
           "level": {
-            "value": 50,
-            "display_string": "Requires Level 50"
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
         },
         "durability": {
@@ -1024,16 +1007,16 @@
           }
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/17728?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13210?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17728
+          "id": 13210
         },
         "enchantments": [
           {
@@ -1062,12 +1045,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Albino Crocscale Boots",
+        "name": "Pads of the Dread Wolf",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/17728?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13210?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17728
+          "id": 13210
         },
         "item_class": {
           "key": {
@@ -1092,9 +1075,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 105,
+          "value": 116,
           "display": {
-            "display_string": "105 Armor",
+            "display_string": "116 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1106,28 +1089,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 20,
-            "display": {
-              "display_string": "+20 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 5,
+            "value": 14,
             "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+14 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1138,12 +1105,13 @@
           },
           {
             "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
             },
-            "value": 6,
+            "value": 40,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Nature Resistance",
+              "display_string": "+40 Attack Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1154,23 +1122,23 @@
           }
         ],
         "sell_price": {
-          "value": 12676,
+          "value": 18703,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "26",
-            "copper": "76"
+            "silver": "87",
+            "copper": "3"
           }
         },
         "requirements": {
           "level": {
-            "value": 48,
-            "display_string": "Requires Level 48"
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1583,16 +1551,16 @@
           "display_string": "Shadowcraft Armor (1/8)"
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11975?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17713?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11975
+          "id": 17713
         },
         "slot": {
           "type": "FINGER_1",
@@ -1600,116 +1568,16 @@
         },
         "quantity": 1,
         "context": 1,
-        "bonus_list": [
-          12727
-        ],
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Topaz Ring of the Tiger",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11975?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11975
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
-        },
-        "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 4739,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "47",
-            "copper": "39"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 44,
-            "display_string": "Requires Level 44"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9533?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 9533
-        },
-        "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
-        },
-        "quantity": 1,
-        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Masons Fraternity Ring",
+        "name": "Blackstone Ring",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9533?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17713?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9533
+          "id": 17713
         },
         "item_class": {
           "key": {
@@ -1733,6 +1601,123 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 6,
+            "display": {
+              "display_string": "+6 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 20,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+20 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 14295,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "42",
+            "copper": "95"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 49,
+            "display_string": "Requires Level 49"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/272408?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 272408
+        },
+        "slot": {
+          "type": "FINGER_2",
+          "name": "Ring 2"
+        },
+        "quantity": 1,
+        "context": 14,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Cutthroat's Signet",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272408?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 272408
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
@@ -1755,9 +1740,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 5,
+            "value": 8,
             "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1765,15 +1750,38 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 10483,
+          "value": 25457,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "4",
-            "copper": "83"
+            "gold": "2",
+            "silver": "54",
+            "copper": "57"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -1937,9 +1945,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10098?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10258?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10098
+          "id": 10258
         },
         "enchantments": [
           {
@@ -1965,18 +1973,18 @@
         "quantity": 1,
         "context": 1,
         "bonus_list": [
-          12728
+          12751
         ],
         "quality": {
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Councillor's Cloak of Agility",
+        "name": "Adventurer's Cape of the Bandit",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10098?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10258?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10098
+          "id": 10258
         },
         "item_class": {
           "key": {
@@ -2001,9 +2009,9 @@
           "name": "Binds when equipped"
         },
         "armor": {
-          "value": 34,
+          "value": 39,
           "display": {
-            "display_string": "34 Armor",
+            "display_string": "39 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2018,9 +2026,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 13,
+            "value": 5,
             "display": {
-              "display_string": "+13 Agility",
+              "display_string": "+5 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2028,21 +2036,54 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 12,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+12 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 8736,
+          "value": 12292,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "87",
-            "copper": "36"
+            "gold": "1",
+            "silver": "22",
+            "copper": "92"
           }
         },
         "requirements": {
           "level": {
-            "value": 48,
-            "display_string": "Requires Level 48"
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
         },
         "is_subclass_hidden": true
@@ -2069,6 +2110,36 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          },
+          {
+            "display_string": "Instant Poison VI (78 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Instant Poison VI",
+              "id": 8928
+            },
+            "enchantment_id": 625,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 78
           }
         ],
         "slot": {
@@ -2199,8 +2270,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2225,6 +2296,21 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Deadly Poison IV (74 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Deadly Poison IV",
+              "id": 8985
+            },
+            "enchantment_id": 627,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 74
           }
         ],
         "slot": {
@@ -2353,8 +2439,8 @@
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {

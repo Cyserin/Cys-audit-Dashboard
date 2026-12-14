@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797110921000,
+    "last_login_timestamp": 1797209040000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/specializations?namespace=profile-forever-us"
     },
@@ -405,8 +405,8 @@
           "item_modified_appearance_id": 159419
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 70"
+          "value": 50,
+          "display_string": "Durability 50 / 70"
         }
       },
       {
@@ -786,8 +786,8 @@
           "second_item_modified_appearance_id": 157553
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 60"
+          "value": 47,
+          "display_string": "Durability 47 / 60"
         }
       },
       {
@@ -1147,8 +1147,8 @@
           "item_modified_appearance_id": 158578
         },
         "durability": {
-          "value": 107,
-          "display_string": "Durability 107 / 120"
+          "value": 86,
+          "display_string": "Durability 86 / 120"
         }
       },
       {
@@ -1299,8 +1299,8 @@
           "item_modified_appearance_id": 160036
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 40"
+          "value": 29,
+          "display_string": "Durability 29 / 40"
         }
       },
       {
@@ -1495,8 +1495,8 @@
           "item_modified_appearance_id": 158581
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 75"
+          "value": 59,
+          "display_string": "Durability 59 / 75"
         }
       },
       {
@@ -1770,8 +1770,8 @@
           "item_modified_appearance_id": 160035
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 60"
+          "value": 43,
+          "display_string": "Durability 43 / 60"
         }
       },
       {
@@ -2067,8 +2067,8 @@
           "item_modified_appearance_id": 157147
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 35"
+          "value": 26,
+          "display_string": "Durability 26 / 35"
         }
       },
       {
@@ -2263,8 +2263,8 @@
           "item_modified_appearance_id": 308613
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 35"
+          "value": 27,
+          "display_string": "Durability 27 / 35"
         }
       },
       {
@@ -2801,137 +2801,45 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279474?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279474
+          "id": 12940
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Crusader",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273566?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Weapon - Crusader",
+              "id": 273566
+            },
+            "enchantment_id": 1900,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          },
+          {
+            "display_string": "Instant Poison VI (177 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Instant Poison VI",
+              "id": 8928
+            },
+            "enchantment_id": 625,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 177
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Dustwallow Dirk",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279474?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 279474
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Dagger",
-          "id": 15
-        },
-        "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 43,
-            "max_value": 81,
-            "display_string": "43 - 81 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
-            }
-          },
-          "attack_speed": {
-            "value": 1700,
-            "display_string": "Speed 1.70"
-          },
-          "dps": {
-            "value": 36.47059,
-            "display_string": "(36.5 damage per second)"
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 6,
-            "display": {
-              "display_string": "+6 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 37180,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "3",
-            "silver": "71",
-            "copper": "80"
-          }
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/273637?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Blade of Silverlaine",
-            "id": 273637
-          },
-          "display_string": "Transmogrified to:\nBlade of Silverlaine",
-          "item_modified_appearance_id": 308573
-        },
-        "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 65"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13368?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13368
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
         },
         "quantity": 1,
         "context": 1,
@@ -2939,12 +2847,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Bonescraper",
+        "name": "Dal'Rend's Sacred Charge",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13368?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12940?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13368
+          "id": 12940
         },
         "item_class": {
           "key": {
@@ -2955,14 +2863,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Dagger",
-          "id": 15
+          "name": "Sword",
+          "id": 7
         },
         "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
+          "type": "WEAPONMAINHAND",
+          "name": "Main Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -2970,33 +2878,49 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 40,
-            "max_value": 74,
-            "display_string": "40 - 74 Damage",
+            "min_value": 81,
+            "max_value": 151,
+            "display_string": "81 - 151 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1400,
-            "display_string": "Speed 1.40"
+            "value": 2800,
+            "display_string": "Speed 2.80"
           },
           "dps": {
-            "value": 40.714283,
-            "display_string": "(40.7 damage per second)"
+            "value": 41.42857,
+            "display_string": "(41.4 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 30,
+            "value": 4,
+            "display": {
+              "display_string": "+4 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+30 Attack Power",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3007,19 +2931,58 @@
           }
         ],
         "sell_price": {
-          "value": 54840,
+          "value": 57582,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "5",
-            "silver": "48",
-            "copper": "40"
+            "silver": "75",
+            "copper": "82"
           }
         },
         "requirements": {
           "level": {
-            "value": 57,
-            "display_string": "Requires Level 57"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Dal'Rend's Arms",
+            "id": 41
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dal'Rend's Sacred Charge",
+                "id": 12940
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dal'Rend's Tribal Guardian",
+                "id": 12939
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +50 Attack Power.",
+              "required_count": 2,
+              "is_active": true
+            }
+          ],
+          "display_string": "Dal'Rend's Arms (2/2)"
         },
         "transmog": {
           "item": {
@@ -3033,8 +2996,211 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 65"
+          "value": 74,
+          "display_string": "Durability 74 / 90"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 12939
+        },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Crusader",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273566?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Weapon - Crusader",
+              "id": 273566
+            },
+            "enchantment_id": 1900,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          },
+          {
+            "display_string": "Instant Poison VI (213 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Instant Poison VI",
+              "id": 8928
+            },
+            "enchantment_id": 625,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 213
+          }
+        ],
+        "slot": {
+          "type": "OFF_HAND",
+          "name": "Off Hand"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Dal'Rend's Tribal Guardian",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12939?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 12939
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Weapon",
+          "id": 2
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Sword",
+          "id": 7
+        },
+        "inventory_type": {
+          "type": "WEAPONOFFHAND",
+          "name": "Off Hand"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "weapon": {
+          "damage": {
+            "min_value": 52,
+            "max_value": 97,
+            "display_string": "52 - 97 Damage",
+            "damage_class": {
+              "type": "PHYSICAL",
+              "name": "Physical"
+            }
+          },
+          "attack_speed": {
+            "value": 1800,
+            "display_string": "Speed 1.80"
+          },
+          "dps": {
+            "value": 41.388885,
+            "display_string": "(41.4 damage per second)"
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
+            },
+            "value": 100,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+100 Bonus Armor",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 57582,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "5",
+            "silver": "75",
+            "copper": "82"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Dal'Rend's Arms",
+            "id": 41
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dal'Rend's Sacred Charge",
+                "id": 12940
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dal'Rend's Tribal Guardian",
+                "id": 12939
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +50 Attack Power.",
+              "required_count": 2,
+              "is_active": true
+            }
+          ],
+          "display_string": "Dal'Rend's Arms (2/2)"
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/273637?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Blade of Silverlaine",
+            "id": 273637
+          },
+          "display_string": "Transmogrified to:\nBlade of Silverlaine",
+          "item_modified_appearance_id": 308573
+        },
+        "durability": {
+          "value": 72,
+          "display_string": "Durability 72 / 90"
         }
       },
       {
@@ -3148,8 +3314,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 75"
+          "value": 61,
+          "display_string": "Durability 61 / 75"
         }
       },
       {
@@ -3390,6 +3556,45 @@
           }
         ],
         "display_string": "Darkmantle Armor (5/8)"
+      },
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/41?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Dal'Rend's Arms",
+          "id": 41
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12940?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dal'Rend's Sacred Charge",
+              "id": 12940
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12939?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dal'Rend's Tribal Guardian",
+              "id": 12939
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "Set: +50 Attack Power.",
+            "required_count": 2,
+            "is_active": true
+          }
+        ],
+        "display_string": "Dal'Rend's Arms (2/2)"
       },
       {
         "item_set": {
