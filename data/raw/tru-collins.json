@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 51,
-    "experience": 95921,
+    "level": 52,
+    "experience": 23263,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797224346000,
+    "last_login_timestamp": 1797303531000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -120,26 +120,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270099?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17715?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270099
+          "id": 17715
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Magister Cowl",
+        "name": "Eye of Theradras",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270099?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17715?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270099
+          "id": 17715
         },
         "item_class": {
           "key": {
@@ -164,9 +164,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 57,
+          "value": 63,
           "display": {
-            "display_string": "57 Armor",
+            "display_string": "63 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -178,13 +178,45 @@
         "stats": [
           {
             "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 8,
+            "value": 19,
+            "display": {
+              "display_string": "+19 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Mana Regeneration per 5 sec",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -195,13 +227,13 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 18,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Spell Power",
+              "display_string": "+10 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -212,17 +244,23 @@
           }
         ],
         "sell_price": {
-          "value": 7994,
+          "value": 10721,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "79",
-            "copper": "94"
+            "gold": "1",
+            "silver": "7",
+            "copper": "21"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 49,
+            "display_string": "Requires Level 49"
           }
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -459,8 +497,8 @@
           }
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -679,8 +717,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 80"
+          "value": 75,
+          "display_string": "Durability 75 / 80"
         }
       },
       {
@@ -826,8 +864,8 @@
           }
         },
         "durability": {
-          "value": 21,
-          "display_string": "Durability 21 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -955,8 +993,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 65"
+          "value": 62,
+          "display_string": "Durability 62 / 65"
         }
       },
       {
@@ -1062,8 +1100,8 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 35"
+          "value": 32,
+          "display_string": "Durability 32 / 35"
         }
       },
       {
@@ -1203,8 +1241,8 @@
           }
         },
         "durability": {
-          "value": 21,
-          "display_string": "Durability 21 / 25"
+          "value": 22,
+          "display_string": "Durability 22 / 25"
         }
       },
       {
@@ -1322,9 +1360,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/273031?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11118?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273031
+          "id": 11118
         },
         "slot": {
           "type": "FINGER_1",
@@ -1332,16 +1370,19 @@
         },
         "quantity": 1,
         "context": 1,
+        "bonus_list": [
+          13096
+        ],
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Runemender's Seal",
+        "name": "Archaedic Stone of the Physician",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/273031?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11118?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273031
+          "id": 11118
         },
         "item_class": {
           "key": {
@@ -1372,9 +1413,25 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 6,
+            "value": 5,
             "display": {
-              "display_string": "+6 Intellect",
+              "display_string": "+5 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1405,10 +1462,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 9,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spell Healing",
+              "display_string": "+8 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1419,13 +1476,13 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
             },
-            "value": 6,
+            "value": 50,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spirit",
+              "display_string": "+50 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1436,18 +1493,18 @@
           }
         ],
         "sell_price": {
-          "value": 2664,
+          "value": 9071,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "26",
-            "copper": "64"
+            "silver": "90",
+            "copper": "71"
           }
         },
         "requirements": {
           "level": {
-            "value": 27,
-            "display_string": "Requires Level 27"
+            "value": 42,
+            "display_string": "Requires Level 42"
           }
         },
         "is_subclass_hidden": true
@@ -1940,8 +1997,8 @@
           }
         },
         "durability": {
-          "value": 81,
-          "display_string": "Durability 81 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -2148,8 +2205,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {

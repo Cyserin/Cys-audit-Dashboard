@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 45,
-    "experience": 21717,
+    "experience": 103218,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797224800000,
+    "last_login_timestamp": 1797310867000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/specializations?namespace=profile-forever-us"
     },
@@ -237,16 +237,16 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 48,
+          "display_string": "Durability 48 / 50"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/7746?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/279850?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 7746
+          "id": 279850
         },
         "slot": {
           "type": "NECK",
@@ -258,12 +258,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Explorers' League Commendation",
+        "name": "Curio-Adorned Necklace",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/7746?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/279850?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 7746
+          "id": 279850
         },
         "item_class": {
           "key": {
@@ -290,12 +290,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
             "value": 9,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+9 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -306,13 +306,30 @@
           },
           {
             "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 5,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+5 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 9,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spirit",
+              "display_string": "+7 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -323,12 +340,12 @@
           }
         ],
         "sell_price": {
-          "value": 5293,
+          "value": 6986,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "52",
-            "copper": "93"
+            "silver": "69",
+            "copper": "86"
           }
         },
         "is_subclass_hidden": true
@@ -658,8 +675,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 75,
+          "display_string": "Durability 75 / 80"
         }
       },
       {
@@ -930,8 +947,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 60,
+          "display_string": "Durability 60 / 65"
         }
       },
       {
@@ -1070,8 +1087,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 47,
+          "display_string": "Durability 47 / 50"
         }
       },
       {
@@ -1307,8 +1324,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 24,
+          "display_string": "Durability 24 / 25"
         }
       },
       {
@@ -1431,26 +1448,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6750?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/286428?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6750
+          "id": 286428
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Snake Hoop",
+        "name": "Band of Bossman",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6750?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/286428?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6750
+          "id": 286428
         },
         "item_class": {
           "key": {
@@ -1474,15 +1491,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 5,
+            "value": 6,
             "display": {
-              "display_string": "+5 Intellect",
+              "display_string": "+6 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1493,13 +1511,47 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
-            "value": 6,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Power",
+              "display_string": "+7 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 22,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+22 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 5,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+5 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1510,12 +1562,18 @@
           }
         ],
         "sell_price": {
-          "value": 2174,
+          "value": 8070,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "21",
-            "copper": "74"
+            "silver": "80",
+            "copper": "70"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 40,
+            "display_string": "Requires Level 40"
           }
         },
         "is_subclass_hidden": true
@@ -1737,10 +1795,19 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/271767?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/279853?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 271767
+          "id": 279853
         },
+        "enchantments": [
+          {
+            "display_string": "Rockbiter 5",
+            "enchantment_id": 1663,
+            "enchantment_slot": {
+              "id": 8
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -1751,12 +1818,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Healer's Staff",
+        "name": "Stick No Rock",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/271767?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/279853?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 271767
+          "id": 279853
         },
         "item_class": {
           "key": {
@@ -1782,32 +1849,32 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 43,
-            "max_value": 65,
-            "display_string": "43 - 65 Damage",
+            "min_value": 80,
+            "max_value": 121,
+            "display_string": "80 - 121 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2600,
-            "display_string": "Speed 2.60"
+            "value": 3300,
+            "display_string": "Speed 3.30"
           },
           "dps": {
-            "value": 20.76923,
-            "display_string": "(20.8 damage per second)"
+            "value": 30.454544,
+            "display_string": "(30.5 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 12,
+            "value": 10,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+10 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1818,13 +1885,30 @@
           },
           {
             "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
+              "type": "HEALTH_REGEN",
+              "name": "Health Per 5 Sec."
             },
-            "value": 5,
+            "value": 22,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Mana Regeneration per 5 sec",
+              "display_string": "+22 Health Per 5 Sec.",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 18,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+18 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1835,14 +1919,15 @@
           }
         ],
         "sell_price": {
-          "value": 8889,
+          "value": 27815,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "88",
-            "copper": "89"
+            "gold": "2",
+            "silver": "78",
+            "copper": "15"
           }
         },
+        "description": "Need rock.",
         "durability": {
           "value": 100,
           "display_string": "Durability 100 / 100"

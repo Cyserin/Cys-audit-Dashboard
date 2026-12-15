@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 47,
-    "experience": 98032,
+    "level": 49,
+    "experience": 132961,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796963390000,
+    "last_login_timestamp": 1797308732000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -226,8 +226,8 @@
           }
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -524,8 +524,8 @@
           "display_string": "Violet Sorcerer's Vestments (1/5)"
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -770,8 +770,8 @@
           }
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -917,8 +917,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1030,8 +1030,8 @@
           }
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1160,8 +1160,8 @@
           }
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1284,33 +1284,33 @@
           }
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 25"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18083?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16738?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18083
+          "id": 16738
         },
         "slot": {
           "type": "HANDS",
           "name": "Hands"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Jumanza Grips",
+        "name": "Witherseed Gloves",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18083?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16738?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18083
+          "id": 16738
         },
         "item_class": {
           "key": {
@@ -1335,9 +1335,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 43,
+          "value": 39,
           "display": {
-            "display_string": "43 Armor",
+            "display_string": "39 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1349,45 +1349,13 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
-            },
-            "value": 6,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Damage",
+              "display_string": "+8 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1398,30 +1366,13 @@
           },
           {
             "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 18,
+            "value": 13,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
-            },
-            "value": 4,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+4 Mana Regeneration per 5 sec",
+              "display_string": "+13 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1432,23 +1383,17 @@
           }
         ],
         "sell_price": {
-          "value": 4898,
+          "value": 3893,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "48",
-            "copper": "98"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 43,
-            "display_string": "Requires Level 43"
+            "silver": "38",
+            "copper": "93"
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 30"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -1646,13 +1591,107 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/3456?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 3456
+        },
+        "slot": {
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Dog Whistle",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/3456?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 3456
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
+            },
+            "value": 5,
+            "display": {
+              "display_string": "+5 Shadow Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/9515?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Summon Tracking Hound",
+              "id": 9515
+            },
+            "description": "Use: Summons a tracking hound that will protect you for 3 min. (10 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 2156,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "21",
+            "copper": "56"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 25,
+            "display_string": "Requires Level 25"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 274615
         },
         "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
         },
         "quantity": 1,
         "context": 1,
@@ -1733,76 +1772,6 @@
           "level": {
             "value": 35,
             "display_string": "Requires Level 35"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11122
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Carrot on a Stick",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11122
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Mount Speed",
-              "id": 13587
-            },
-            "description": "Equip: Increases mount speed by 3%."
-          }
-        ],
-        "sell_price": {
-          "value": 9347,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "93",
-            "copper": "47"
           }
         },
         "is_subclass_hidden": true
@@ -1937,15 +1906,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Spellstone 1",
+            "display_string": "Spellstone 2",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/5522?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/13602?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Spellstone",
-              "id": 5522
+              "name": "Greater Spellstone",
+              "id": 13602
             },
-            "enchantment_id": 8059,
+            "enchantment_id": 8060,
             "enchantment_slot": {
               "id": 8
             }
@@ -2059,8 +2028,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2302,8 +2271,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       }
     ],

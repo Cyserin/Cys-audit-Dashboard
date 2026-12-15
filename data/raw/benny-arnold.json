@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797217670000,
+    "last_login_timestamp": 1797297313000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/specializations?namespace=profile-forever-us"
     },
@@ -1490,27 +1490,10 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12966?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13211?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12966
+          "id": 13211
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Strength +7",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273539?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Enchant Bracer - Greater Strength",
-              "id": 273539
-            },
-            "enchantment_id": 927,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
@@ -1521,12 +1504,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blackmist Armguards",
+        "name": "Slashclaw Bracers",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12966?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13211?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12966
+          "id": 13211
         },
         "item_class": {
           "key": {
@@ -1537,10 +1520,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "WRIST",
@@ -1551,9 +1534,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 77,
+          "value": 155,
           "display": {
-            "display_string": "77 Armor",
+            "display_string": "155 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1565,12 +1548,12 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 5,
+            "value": 7,
             "display": {
-              "display_string": "+5 Strength",
+              "display_string": "+7 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1584,9 +1567,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 13,
+            "value": 7,
             "display": {
-              "display_string": "+13 Stamina",
+              "display_string": "+7 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1614,12 +1597,13 @@
           },
           {
             "type": {
-              "type": "SHADOW_RESISTANCE",
-              "name": "Shadow Resistance"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 7,
+            "value": 9,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Shadow Resistance",
+              "display_string": "+9 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1630,23 +1614,23 @@
           }
         ],
         "sell_price": {
-          "value": 14510,
+          "value": 14922,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "45",
-            "copper": "10"
+            "silver": "49",
+            "copper": "22"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -2359,6 +2343,13 @@
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
+            }
+          },
+          {
+            "display_string": "Windfury 4",
+            "enchantment_id": 1669,
+            "enchantment_slot": {
+              "id": 8
             }
           }
         ],

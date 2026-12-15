@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 57,
-    "experience": 35332,
+    "level": 58,
+    "experience": 8892,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797055080000,
+    "last_login_timestamp": 1797305160000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -250,16 +250,16 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/15799?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16623?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15799
+          "id": 16623
         },
         "slot": {
           "type": "NECK",
@@ -271,12 +271,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Heroic Commendation Medal",
+        "name": "Opaline Medallion",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/15799?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16623?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15799
+          "id": 16623
         },
         "item_class": {
           "key": {
@@ -303,12 +303,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 12,
+            "value": 13,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+13 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -319,29 +319,28 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 5,
-            "is_equip_bonus": true,
+            "value": 3,
             "display": {
-              "display_string": "+5 Spirit",
+              "display_string": "+3 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 7108,
+          "value": 7783,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "71",
-            "copper": "8"
+            "silver": "77",
+            "copper": "83"
           }
         },
         "is_subclass_hidden": true
@@ -465,8 +464,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 60"
+          "value": 58,
+          "display_string": "Durability 58 / 60"
         }
       },
       {
@@ -525,9 +524,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19128?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/15787?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19128
+          "id": 15787
         },
         "slot": {
           "type": "CHEST",
@@ -539,12 +538,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Seared Mail Vest",
+        "name": "Willow Band Hauberk",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19128?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/15787?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19128
+          "id": 15787
         },
         "item_class": {
           "key": {
@@ -569,9 +568,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 273,
+          "value": 317,
           "display": {
-            "display_string": "273 Armor",
+            "display_string": "317 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -586,9 +585,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 11,
+            "value": 6,
             "display": {
-              "display_string": "+11 Intellect",
+              "display_string": "+6 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -602,9 +601,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 11,
+            "value": 20,
             "display": {
-              "display_string": "+11 Agility",
+              "display_string": "+20 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -618,9 +617,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 11,
+            "value": 10,
             "display": {
-              "display_string": "+11 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -631,17 +630,17 @@
           }
         ],
         "sell_price": {
-          "value": 13358,
+          "value": 22592,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "33",
-            "copper": "58"
+            "gold": "2",
+            "silver": "25",
+            "copper": "92"
           }
         },
         "durability": {
-          "value": 91,
-          "display_string": "Durability 91 / 100"
+          "value": 97,
+          "display_string": "Durability 97 / 100"
         }
       },
       {
@@ -747,8 +746,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 35"
+          "value": 33,
+          "display_string": "Durability 33 / 35"
         }
       },
       {
@@ -915,8 +914,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 75"
+          "value": 73,
+          "display_string": "Durability 73 / 75"
         }
       },
       {
@@ -1038,8 +1037,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 45"
+          "value": 43,
+          "display_string": "Durability 43 / 45"
         }
       },
       {
@@ -1338,8 +1337,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
@@ -2109,8 +2108,8 @@
           }
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 75"
+          "value": 74,
+          "display_string": "Durability 74 / 75"
         }
       },
       {

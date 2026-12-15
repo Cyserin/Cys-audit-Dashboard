@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 53,
-    "experience": 18951,
+    "experience": 36443,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797214461000,
+    "last_login_timestamp": 1797302715000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/specializations?namespace=profile-forever-us"
     },
@@ -387,9 +387,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274996?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10237?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274996
+          "id": 10237
         },
         "slot": {
           "type": "SHOULDER",
@@ -397,16 +397,19 @@
         },
         "quantity": 1,
         "context": 1,
+        "bonus_list": [
+          12723
+        ],
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Resistance Breaker Spaulder",
+        "name": "Engraved Pauldrons of the Gorilla",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274996?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10237?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274996
+          "id": 10237
         },
         "item_class": {
           "key": {
@@ -427,13 +430,13 @@
           "name": "Shoulder"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 202,
+          "value": 234,
           "display": {
-            "display_string": "202 Armor",
+            "display_string": "234 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -445,12 +448,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 10,
+            "value": 13,
             "display": {
-              "display_string": "+10 Agility",
+              "display_string": "+13 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -461,12 +464,12 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 15,
+            "value": 13,
             "display": {
-              "display_string": "+15 Stamina",
+              "display_string": "+13 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -477,23 +480,23 @@
           }
         ],
         "sell_price": {
-          "value": 7829,
+          "value": 16287,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "78",
-            "copper": "29"
+            "gold": "1",
+            "silver": "62",
+            "copper": "87"
           }
         },
         "requirements": {
           "level": {
-            "value": 39,
-            "display_string": "Requires Level 39"
+            "value": 53,
+            "display_string": "Requires Level 53"
           }
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1517,9 +1520,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9533?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10780?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9533
+          "id": 10780
         },
         "slot": {
           "type": "FINGER_2",
@@ -1528,15 +1531,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Masons Fraternity Ring",
+        "name": "Mark of Hakkar",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9533?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10780?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9533
+          "id": 10780
         },
         "item_class": {
           "key": {
@@ -1563,12 +1566,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 14,
+            "value": 6,
             "display": {
-              "display_string": "+14 Agility",
+              "display_string": "+6 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1582,9 +1585,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 5,
+            "value": 9,
             "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1595,12 +1598,12 @@
           }
         ],
         "sell_price": {
-          "value": 10483,
+          "value": 10002,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "4",
-            "copper": "83"
+            "silver": "0",
+            "copper": "2"
           }
         },
         "is_subclass_hidden": true
@@ -1897,19 +1900,10 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274654?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13003?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274654
+          "id": 13003
         },
-        "enchantments": [
-          {
-            "display_string": "Windfury 3",
-            "enchantment_id": 525,
-            "enchantment_slot": {
-              "id": 8
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -1920,12 +1914,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Sandfury Guillotine",
+        "name": "Lord Alexander's Battle Axe",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274654?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13003?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274654
+          "id": 13003
         },
         "item_class": {
           "key": {
@@ -1946,94 +1940,91 @@
           "name": "Two-Hand"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "weapon": {
           "damage": {
-            "min_value": 112,
-            "max_value": 168,
-            "display_string": "112 - 168 Damage",
+            "min_value": 123,
+            "max_value": 185,
+            "display_string": "123 - 185 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3400,
-            "display_string": "Speed 3.40"
+            "value": 3200,
+            "display_string": "Speed 3.20"
           },
           "dps": {
-            "value": 41.176468,
-            "display_string": "(41.2 damage per second)"
+            "value": 48.125,
+            "display_string": "(48.1 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 14,
-            "is_equip_bonus": true,
+            "value": 17,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+17 Agility",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
             "value": 16,
-            "is_equip_bonus": true,
             "display": {
-              "display_string": "+16 Spell Damage",
+              "display_string": "+16 Strength",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 47,
-            "is_equip_bonus": true,
+            "value": 16,
             "display": {
-              "display_string": "+47 Spell Healing",
+              "display_string": "+16 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 26962,
+          "value": 49640,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "69",
-            "copper": "62"
+            "gold": "4",
+            "silver": "96",
+            "copper": "40"
           }
         },
         "requirements": {
           "level": {
-            "value": 43,
-            "display_string": "Requires Level 43"
+            "value": 51,
+            "display_string": "Requires Level 51"
           }
         },
         "durability": {

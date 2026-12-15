@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797216644000,
+    "last_login_timestamp": 1797297590000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -1789,26 +1789,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280032?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280032
+          "id": 11122
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Bolt's Charged Eyeball",
+        "name": "Carrot on a Stick",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280032?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280032
+          "id": 11122
         },
         "item_class": {
           "key": {
@@ -1837,27 +1837,21 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1311505?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Grounded Electroshocks",
-              "id": 1311505
+              "name": "Mount Speed",
+              "id": 13587
             },
-            "description": "Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs."
+            "description": "Equip: Increases mount speed by 3%."
           }
         ],
         "sell_price": {
-          "value": 23707,
+          "value": 9347,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "37",
-            "copper": "7"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true
@@ -2110,36 +2104,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Sharpened +8",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Dense Sharpening Stone",
-              "id": 12404
-            },
-            "enchantment_id": 1643,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
-          },
-          {
-            "display_string": "Instant Poison VI (78 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison VI",
-              "id": 8928
-            },
-            "enchantment_id": 625,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 78
           }
         ],
         "slot": {
@@ -2270,8 +2234,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 63,
+          "display_string": "Durability 63 / 65"
         }
       },
       {
@@ -2296,21 +2260,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Deadly Poison IV (74 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Deadly Poison IV",
-              "id": 8985
-            },
-            "enchantment_id": 627,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 74
           }
         ],
         "slot": {
@@ -2439,8 +2388,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 63,
+          "display_string": "Durability 63 / 65"
         }
       },
       {

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/magia-veloestelar/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797224910000,
+    "last_login_timestamp": 1797305320000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/magia-veloestelar/specializations?namespace=profile-forever-us"
     },
@@ -255,8 +255,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 39,
+          "display_string": "Durability 39 / 50"
         }
       },
       {
@@ -653,8 +653,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 40,
+          "display_string": "Durability 40 / 50"
         }
       },
       {
@@ -862,8 +862,8 @@
           "item_modified_appearance_id": 157896
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 69,
+          "display_string": "Durability 69 / 80"
         }
       },
       {
@@ -1144,8 +1144,8 @@
           "item_modified_appearance_id": 84223
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 26,
+          "display_string": "Durability 26 / 30"
         }
       },
       {
@@ -1432,8 +1432,8 @@
           "display_string": "Sorcerer's Regalia (6/8)"
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 58,
+          "display_string": "Durability 58 / 65"
         }
       },
       {
@@ -1714,8 +1714,8 @@
           "item_modified_appearance_id": 157464
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 40,
+          "display_string": "Durability 40 / 50"
         }
       },
       {
@@ -1996,8 +1996,8 @@
           "item_modified_appearance_id": 309950
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 27,
+          "display_string": "Durability 27 / 30"
         }
       },
       {
@@ -2295,8 +2295,8 @@
           "item_modified_appearance_id": 94331
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 32,
+          "display_string": "Durability 32 / 35"
         }
       },
       {
@@ -2842,6 +2842,20 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Balefrost",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/277496?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Scroll of Imbue Balefrost",
+              "id": 277496
+            },
+            "enchantment_id": 8714,
+            "enchantment_slot": {
+              "id": 8
+            }
           }
         ],
         "slot": {
@@ -2980,16 +2994,16 @@
           "item_modified_appearance_id": 158054
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 90,
+          "display_string": "Durability 90 / 100"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/22408?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13938?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22408
+          "id": 13938
         },
         "slot": {
           "type": "RANGED",
@@ -3001,12 +3015,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Ritssyn's Wand of Bad Mojo",
+        "name": "Bonecreeper Stylus",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/22408?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13938?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22408
+          "id": 13938
         },
         "item_class": {
           "key": {
@@ -3032,32 +3046,32 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 58,
-            "max_value": 108,
-            "display_string": "58 - 108 Shadow Damage",
+            "min_value": 83,
+            "max_value": 155,
+            "display_string": "83 - 155 Arcane Damage",
             "damage_class": {
-              "type": "SHADOW",
-              "name": "Shadow"
+              "type": "ARCANE",
+              "name": "Arcane"
             }
           },
           "attack_speed": {
-            "value": 1300,
-            "display_string": "Speed 1.30"
+            "value": 1900,
+            "display_string": "Speed 1.90"
           },
           "dps": {
-            "value": 63.84615,
-            "display_string": "(63.8 damage per second)"
+            "value": 62.631577,
+            "display_string": "(62.6 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
             "value": 5,
             "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+5 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -3085,18 +3099,18 @@
           }
         ],
         "sell_price": {
-          "value": 43186,
+          "value": 41130,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "4",
-            "silver": "31",
-            "copper": "86"
+            "silver": "11",
+            "copper": "30"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "transmog": {
@@ -3111,8 +3125,8 @@
           "item_modified_appearance_id": 158054
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 59,
+          "display_string": "Durability 59 / 65"
         }
       }
     ],

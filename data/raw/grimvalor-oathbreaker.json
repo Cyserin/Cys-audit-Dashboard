@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797223245000,
+    "last_login_timestamp": 1797301475000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -279,17 +279,34 @@
           "item_modified_appearance_id": 304962
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 60"
+          "value": 55,
+          "display_string": "Durability 55 / 60"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18404?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/15411?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18404
+          "id": 15411
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: +6 Spell Power",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273631?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Necklace - Spell Power",
+              "id": 273631
+            },
+            "enchantment_id": 8218,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "NECK",
           "name": "Neck"
@@ -297,15 +314,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "EPIC",
-          "name": "Epic"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Onyxia Tooth Pendant",
+        "name": "Mark of Fordring",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18404?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/15411?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18404
+          "id": 15411
         },
         "item_class": {
           "key": {
@@ -332,55 +349,6 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
-            },
-            "value": 10,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+10 Hit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "CRIT_RATING",
               "name": "Critical Strike"
             },
@@ -398,12 +366,13 @@
           },
           {
             "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
             },
-            "value": 10,
+            "value": 26,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Fire Resistance",
+              "display_string": "+26 Attack Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -414,12 +383,12 @@
           }
         ],
         "sell_price": {
-          "value": 33858,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "3",
-            "silver": "38",
-            "copper": "58"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
           }
         },
         "is_subclass_hidden": true
@@ -726,8 +695,8 @@
           "second_item_modified_appearance_id": 223452
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 80"
+          "value": 71,
+          "display_string": "Durability 71 / 80"
         }
       },
       {
@@ -963,8 +932,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 113,
-          "display_string": "Durability 113 / 135"
+          "value": 117,
+          "display_string": "Durability 117 / 135"
         }
       },
       {
@@ -1261,8 +1230,8 @@
           "item_modified_appearance_id": 223454
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 40,
+          "display_string": "Durability 40 / 45"
         }
       },
       {
@@ -1559,8 +1528,8 @@
           "item_modified_appearance_id": 223455
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 100"
+          "value": 90,
+          "display_string": "Durability 90 / 100"
         }
       },
       {
@@ -1885,6 +1854,23 @@
           },
           "id": 226970
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: +16 Spell Power",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273606?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Bracer - Greater Spellpower",
+              "id": 273606
+            },
+            "enchantment_id": 7665,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
@@ -2144,8 +2130,8 @@
           "display_string": "Soulforge Armor (6/8)"
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 45"
+          "value": 38,
+          "display_string": "Durability 38 / 45"
         }
       },
       {
@@ -2459,8 +2445,8 @@
           "item_modified_appearance_id": 223458
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 55"
+          "value": 51,
+          "display_string": "Durability 51 / 55"
         }
       },
       {
@@ -2794,26 +2780,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/22321?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22321
+          "id": 13209
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Heart of Wyrmthalak",
+        "name": "Seal of the Dawn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/22321?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22321
+          "id": 13209
         },
         "item_class": {
           "key": {
@@ -2837,52 +2823,19 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
-            },
-            "value": 13,
-            "display": {
-              "display_string": "+13 Fire Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/27656?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Flame Lash",
-              "id": 27656
+              "name": "Seal of the Dawn",
+              "id": 23930
             },
-            "description": "Equip: Melee and Ranged attacks have a chance to deal 112 to 168 Fire damage. Deals 3 times as much damage to Orcs."
+            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
-        "sell_price": {
-          "value": 20891,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "8",
-            "copper": "91"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
-          }
-        },
         "is_subclass_hidden": true
       },
       {
@@ -3043,27 +2996,10 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12583?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13348?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12583
+          "id": 13348
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Weapon Chain - Immune Disarm",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/6041?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Steel Weapon Chain",
-              "id": 6041
-            },
-            "enchantment_id": 37,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -3074,12 +3010,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blackhand Doomsaw",
+        "name": "Demonshear",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12583?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13348?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12583
+          "id": 13348
         },
         "item_class": {
           "key": {
@@ -3090,10 +3026,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/8?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Polearm",
-          "id": 6
+          "name": "Sword",
+          "id": 8
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -3105,33 +3041,33 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 151,
-            "max_value": 227,
-            "display_string": "151 - 227 Damage",
+            "min_value": 163,
+            "max_value": 246,
+            "display_string": "163 - 246 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3500,
-            "display_string": "Speed 3.50"
+            "value": 3800,
+            "display_string": "Speed 3.80"
           },
           "dps": {
-            "value": 53.999996,
-            "display_string": "(54.0 damage per second)"
+            "value": 53.81579,
+            "display_string": "(53.8 damage per second)"
           }
         },
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/16549?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/17483?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Fatal Wound",
-              "id": 16549
+              "name": "Shadow Bolt",
+              "id": 17483
             },
-            "description": "Chance on hit: Delivers a fatal wound for 395 to 555 Physical damage. Deals 50% increased damage to targets below 25% health."
+            "description": "Chance on hit: Sends a shadowy bolt at the enemy causing 150 Shadow damage and dealing 34 damage every 2 sec for 6 sec."
           }
         ],
         "sell_price": {
@@ -3161,8 +3097,8 @@
           "item_modified_appearance_id": 164307
         },
         "durability": {
-          "value": 86,
-          "display_string": "Durability 86 / 100"
+          "value": 89,
+          "display_string": "Durability 89 / 100"
         }
       },
       {

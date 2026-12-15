@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797216669000,
+    "last_login_timestamp": 1797300391000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -275,16 +275,16 @@
           }
         },
         "durability": {
-          "value": 10,
-          "display_string": "Durability 10 / 80"
+          "value": 66,
+          "display_string": "Durability 66 / 80"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279833?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22150?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279833
+          "id": 22150
         },
         "slot": {
           "type": "NECK",
@@ -296,12 +296,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Courier's Clasp",
+        "name": "Beads of Ogre Might",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279833?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22150?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279833
+          "id": 22150
         },
         "item_class": {
           "key": {
@@ -328,12 +328,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 10,
+            "value": 7,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+7 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -344,47 +344,30 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
-            },
-            "value": 8,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+8 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "BONUS_STAT_SPELL_DAMAGE_VS_HUMANOID,",
-              "name": "Spell Damage Vs Humanoids"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
             "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spell Damage Vs Humanoids",
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 24,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+24 Attack Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -395,12 +378,12 @@
           }
         ],
         "sell_price": {
-          "value": 14869,
+          "value": 10283,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "48",
-            "copper": "69"
+            "silver": "2",
+            "copper": "83"
           }
         },
         "is_subclass_hidden": true
@@ -546,8 +529,8 @@
           }
         },
         "durability": {
-          "value": 4,
-          "display_string": "Durability 4 / 80"
+          "value": 70,
+          "display_string": "Durability 70 / 80"
         }
       },
       {
@@ -879,8 +862,8 @@
           "display_string": "Blessed Plate (1/8)"
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 115"
+          "value": 94,
+          "display_string": "Durability 94 / 115"
         }
       },
       {
@@ -1160,8 +1143,8 @@
           "display_string": "Soulforge Armor (3/8)"
         },
         "durability": {
-          "value": 10,
-          "display_string": "Durability 10 / 45"
+          "value": 36,
+          "display_string": "Durability 36 / 45"
         }
       },
       {
@@ -1430,8 +1413,8 @@
           "display_string": "Lightforge Armor (2/8)"
         },
         "durability": {
-          "value": 14,
-          "display_string": "Durability 14 / 100"
+          "value": 87,
+          "display_string": "Durability 87 / 100"
         }
       },
       {
@@ -1668,8 +1651,8 @@
           "display_string": "Lightforge Armor (2/8)"
         },
         "durability": {
-          "value": 10,
-          "display_string": "Durability 10 / 65"
+          "value": 53,
+          "display_string": "Durability 53 / 65"
         }
       },
       {
@@ -1949,8 +1932,8 @@
           "display_string": "Soulforge Armor (3/8)"
         },
         "durability": {
-          "value": 9,
-          "display_string": "Durability 9 / 45"
+          "value": 41,
+          "display_string": "Durability 41 / 45"
         }
       },
       {
@@ -2247,8 +2230,8 @@
           "display_string": "Soulforge Armor (3/8)"
         },
         "durability": {
-          "value": 14,
-          "display_string": "Durability 14 / 55"
+          "value": 49,
+          "display_string": "Durability 49 / 55"
         }
       },
       {
@@ -2825,21 +2808,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Wizard Oil",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/20750?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wizard Oil",
-              "id": 20750
-            },
-            "enchantment_id": 2627,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
           }
         ],
         "slot": {
@@ -2928,8 +2896,8 @@
           }
         },
         "durability": {
-          "value": 8,
-          "display_string": "Durability 8 / 100"
+          "value": 81,
+          "display_string": "Durability 81 / 100"
         }
       },
       {
