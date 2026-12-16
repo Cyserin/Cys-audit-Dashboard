@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 58,
-    "experience": 58578,
+    "level": 60,
+    "experience": 0,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797379594000,
+    "last_login_timestamp": 1797404399000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -250,8 +250,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 70"
+          "value": 67,
+          "display_string": "Durability 67 / 70"
         }
       },
       {
@@ -464,8 +464,8 @@
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 60"
+          "value": 57,
+          "display_string": "Durability 57 / 60"
         }
       },
       {
@@ -639,8 +639,8 @@
           }
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 100"
+          "value": 95,
+          "display_string": "Durability 95 / 100"
         }
       },
       {
@@ -746,8 +746,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 35"
+          "value": 33,
+          "display_string": "Durability 33 / 35"
         }
       },
       {
@@ -914,8 +914,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 75"
+          "value": 73,
+          "display_string": "Durability 73 / 75"
         }
       },
       {
@@ -1037,8 +1037,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1169,8 +1169,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 35"
+          "value": 33,
+          "display_string": "Durability 33 / 35"
         }
       },
       {
@@ -1337,8 +1337,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1435,29 +1435,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12013?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/275831?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12013
+          "id": 275831
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 0,
-        "bonus_list": [
-          12751
-        ],
+        "context": 11,
         "quality": {
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Desert Ring of the Bandit",
+        "name": "Highfeather Bangle",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12013?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/275831?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12013
+          "id": 275831
         },
         "item_class": {
           "key": {
@@ -1478,73 +1475,50 @@
           "name": "Finger"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 5,
+            "display": {
+              "display_string": "+5 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 4,
+            "value": 12,
             "display": {
-              "display_string": "+4 Agility",
+              "display_string": "+12 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
                 "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 9,
-            "display": {
-              "display_string": "+9 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 10,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+10 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 4649,
+          "value": 15084,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "46",
-            "copper": "49"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 44,
-            "display_string": "Requires Level 44"
+            "gold": "1",
+            "silver": "50",
+            "copper": "84"
           }
         },
         "is_subclass_hidden": true
@@ -1552,9 +1526,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19992?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19992
+          "id": 11122
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1563,15 +1537,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Devilsaur Tooth",
+        "name": "Carrot on a Stick",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19992?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19992
+          "id": 11122
         },
         "item_class": {
           "key": {
@@ -1595,58 +1569,26 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24353?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devilsaur Tooth",
-              "id": 24353
+              "name": "Mount Speed",
+              "id": 13587
             },
-            "description": "Use: Reduces the Mana cost of your next Revive Pet cast within 30 sec by 100%. (10 Min Cooldown)"
+            "description": "Equip: Increases mount speed by 3%."
           }
         ],
         "sell_price": {
-          "value": 12722,
+          "value": 9347,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
-          }
-        },
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Hunter",
-                "id": 3
-              }
-            ],
-            "display_string": "Classes: Hunter"
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true
@@ -1866,9 +1808,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20083?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/275701?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20083
+          "id": 275701
         },
         "slot": {
           "type": "MAIN_HAND",
@@ -1877,15 +1819,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Hunting Spear",
+        "name": "Copper Plated Pipe",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20083?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/275701?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20083
+          "id": 275701
         },
         "item_class": {
           "key": {
@@ -1896,10 +1838,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/10?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Polearm",
-          "id": 6
+          "name": "Staff",
+          "id": 10
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -1911,32 +1853,32 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 111,
-            "max_value": 168,
-            "display_string": "111 - 168 Damage",
+            "min_value": 115,
+            "max_value": 173,
+            "display_string": "115 - 173 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3100,
-            "display_string": "Speed 3.10"
+            "value": 3200,
+            "display_string": "Speed 3.20"
           },
           "dps": {
-            "value": 44.999996,
-            "display_string": "(45.0 damage per second)"
+            "value": 45,
+            "display_string": "(45 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 17,
+            "value": 12,
             "display": {
-              "display_string": "+17 Stamina",
+              "display_string": "+12 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1947,51 +1889,33 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 14,
-            "is_equip_bonus": true,
+            "value": 20,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+20 Agility",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Mana Regeneration per 5 sec",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 39757,
+          "value": 47664,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "3",
-            "silver": "97",
-            "copper": "57"
+            "gold": "4",
+            "silver": "76",
+            "copper": "64"
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 100"
+          "value": 85,
+          "display_string": "Durability 85 / 85"
         }
       },
       {
@@ -2108,8 +2032,8 @@
           }
         },
         "durability": {
-          "value": 67,
-          "display_string": "Durability 67 / 75"
+          "value": 69,
+          "display_string": "Durability 69 / 75"
         }
       },
       {
@@ -2172,9 +2096,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11285?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/2512?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11285
+          "id": 2512
         },
         "slot": {
           "type": "AMMO",
@@ -2184,12 +2108,12 @@
           "type": "COMMON",
           "name": "Common"
         },
-        "name": "Jagged Arrow",
+        "name": "Rough Arrow",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11285?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/2512?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11285
+          "id": 2512
         },
         "item_class": {
           "key": {
@@ -2211,28 +2135,13 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 13,
-            "max_value": 13,
-            "display_string": "Adds 13 damage per second",
+            "min_value": 1,
+            "max_value": 2,
+            "display_string": "Adds 1.5 damage per second",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
-          }
-        },
-        "sell_price": {
-          "value": 2,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "0",
-            "copper": "2"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 40,
-            "display_string": "Requires Level 40"
           }
         }
       }
