@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797300391000,
+    "last_login_timestamp": 1797377808000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -275,8 +275,8 @@
           }
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -391,26 +391,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11632?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226969?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11632
+          "id": 226969
         },
         "slot": {
           "type": "SHOULDER",
           "name": "Shoulders"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Earthslag Shoulders",
+        "name": "Soulforge Spaulders",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11632?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226969?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11632
+          "id": 226969
         },
         "item_class": {
           "key": {
@@ -435,9 +435,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 410,
+          "value": 507,
           "display": {
-            "display_string": "410 Armor",
+            "display_string": "507 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -452,9 +452,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 8,
+            "value": 11,
             "display": {
-              "display_string": "+8 Intellect",
+              "display_string": "+11 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -468,9 +468,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 13,
+            "value": 10,
             "display": {
-              "display_string": "+13 Strength",
+              "display_string": "+10 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -484,9 +484,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 8,
+            "value": 11,
             "display": {
-              "display_string": "+8 Stamina",
+              "display_string": "+11 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -497,13 +497,30 @@
           },
           {
             "type": {
+              "type": "EXPERTISE_RATING",
+              "name": "Expertise"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Expertise",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 11,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Spell Power",
+              "display_string": "+8 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -514,23 +531,148 @@
           }
         ],
         "sell_price": {
-          "value": 16666,
+          "value": 33635,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "66",
-            "copper": "66"
+            "gold": "3",
+            "silver": "36",
+            "copper": "35"
           }
         },
         "requirements": {
-          "level": {
-            "value": 47,
-            "display_string": "Requires Level 47"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Soulforge Armor",
+            "id": 1673
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226974?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Warboots",
+                "id": 226974
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Chest",
+                "id": 227000
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226975?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Gauntlets",
+                "id": 226975
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Helm",
+                "id": 226997
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226972?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Legplates",
+                "id": 226972
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226969?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Spaulders",
+                "id": 226969
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226971?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Belt",
+                "id": 226971
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226970?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Bracers",
+                "id": 226970
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
+            }
+          ],
+          "display_string": "Soulforge Armor (6/8)"
+        },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 80"
+          "value": 79,
+          "display_string": "Durability 79 / 80"
         }
       },
       {
@@ -862,8 +1004,8 @@
           "display_string": "Blessed Plate (1/8)"
         },
         "durability": {
-          "value": 94,
-          "display_string": "Durability 94 / 115"
+          "value": 115,
+          "display_string": "Durability 115 / 115"
         }
       },
       {
@@ -1043,11 +1185,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226974?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Boots",
-                "id": 226999
-              }
+                "name": "Soulforge Warboots",
+                "id": 226974
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1080,20 +1223,22 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226972?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Legs",
-                "id": 226996
-              }
+                "name": "Soulforge Legplates",
+                "id": 226972
+              },
+              "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226969?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Shoulders",
-                "id": 226995
-              }
+                "name": "Soulforge Spaulders",
+                "id": 226969
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1128,48 +1273,51 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-              "required_count": 4
+              "display_string": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Soulforge Armor (3/8)"
+          "display_string": "Soulforge Armor (6/8)"
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16728?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226972?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16728
+          "id": 226972
         },
         "slot": {
           "type": "LEGS",
           "name": "Legs"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Lightforge Legplates",
+        "name": "Soulforge Legplates",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16728?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226972?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16728
+          "id": 226972
         },
         "item_class": {
           "key": {
@@ -1194,9 +1342,279 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 557,
+          "value": 601,
           "display": {
-            "display_string": "557 Armor",
+            "display_string": "601 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 19,
+            "display": {
+              "display_string": "+19 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 17,
+            "display": {
+              "display_string": "+17 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 17,
+            "display": {
+              "display_string": "+17 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 11,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+11 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 47692,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "4",
+            "silver": "76",
+            "copper": "92"
+          }
+        },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Soulforge Armor",
+            "id": 1673
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226974?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Warboots",
+                "id": 226974
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Chest",
+                "id": 227000
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226975?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Gauntlets",
+                "id": 226975
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Helm",
+                "id": 226997
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226972?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Legplates",
+                "id": 226972
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226969?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Spaulders",
+                "id": 226969
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226971?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Belt",
+                "id": 226971
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226970?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Bracers",
+                "id": 226970
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
+            }
+          ],
+          "display_string": "Soulforge Armor (6/8)"
+        },
+        "durability": {
+          "value": 100,
+          "display_string": "Durability 100 / 100"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/226974?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 226974
+        },
+        "slot": {
+          "type": "FEET",
+          "name": "Feet"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "EPIC",
+          "name": "Epic"
+        },
+        "name": "Soulforge Warboots",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226974?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 226974
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Plate",
+          "id": 4
+        },
+        "inventory_type": {
+          "type": "FEET",
+          "name": "Feet"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 470,
+          "display": {
+            "display_string": "470 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1224,28 +1642,12 @@
           },
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 9,
-            "display": {
-              "display_string": "+9 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 20,
+            "value": 12,
             "display": {
-              "display_string": "+20 Strength",
+              "display_string": "+12 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1259,9 +1661,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 14,
+            "value": 13,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+13 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1275,10 +1677,27 @@
               "type": "MANA_REGENERATION",
               "name": "Mana Regeneration per 5 sec"
             },
-            "value": 3,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Mana Regeneration per 5 sec",
+              "display_string": "+4 Mana Regeneration per 5 sec",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 13,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+13 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1289,102 +1708,114 @@
           }
         ],
         "sell_price": {
-          "value": 36560,
+          "value": 35778,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "3",
-            "silver": "65",
-            "copper": "60"
+            "silver": "57",
+            "copper": "78"
           }
         },
         "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
           }
         },
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/188?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Lightforge Armor",
-            "id": 188
+            "name": "Soulforge Armor",
+            "id": 1673
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16723?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226974?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Lightforge Belt",
-                "id": 16723
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16725?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Boots",
-                "id": 16725
+                "name": "Soulforge Warboots",
+                "id": 226974
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16722?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Lightforge Bracers",
-                "id": 16722
+                "name": "Soulforge Chest",
+                "id": 227000
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16726?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226975?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Lightforge Breastplate",
-                "id": 16726
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16724?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Gauntlets",
-                "id": 16724
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16728?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Legplates",
-                "id": 16728
+                "name": "Soulforge Gauntlets",
+                "id": 226975
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16729?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Lightforge Spaulders",
-                "id": 16729
+                "name": "Soulforge Helm",
+                "id": 226997
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16727?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226972?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Lightforge Helm",
-                "id": 16727
-              }
+                "name": "Soulforge Legplates",
+                "id": 226972
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226969?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Spaulders",
+                "id": 226969
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226971?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Belt",
+                "id": 226971
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226970?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Bracers",
+                "id": 226970
+              },
+              "is_equipped": true
             }
           ],
           "effects": [
@@ -1394,265 +1825,31 @@
               "is_active": true
             },
             {
-              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-              "required_count": 5
-            },
-            {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
-            }
-          ],
-          "display_string": "Lightforge Armor (2/8)"
-        },
-        "durability": {
-          "value": 87,
-          "display_string": "Durability 87 / 100"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16725?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 16725
-        },
-        "slot": {
-          "type": "FEET",
-          "name": "Feet"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Lightforge Boots",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16725?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 16725
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Plate",
-          "id": 4
-        },
-        "inventory_type": {
-          "type": "FEET",
-          "name": "Feet"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "armor": {
-          "value": 424,
-          "display": {
-            "display_string": "424 Armor",
-            "color": {
-              "r": 255,
-              "g": 255,
-              "b": 255,
-              "a": 1
-            }
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 11,
-            "display": {
-              "display_string": "+11 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 18,
-            "display": {
-              "display_string": "+18 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 9,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+9 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 24823,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "48",
-            "copper": "23"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 54,
-            "display_string": "Requires Level 54"
-          }
-        },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/188?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Lightforge Armor",
-            "id": 188
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16723?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Belt",
-                "id": 16723
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16725?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Boots",
-                "id": 16725
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16722?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Bracers",
-                "id": 16722
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16726?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Breastplate",
-                "id": 16726
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16724?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Gauntlets",
-                "id": 16724
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16728?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Legplates",
-                "id": 16728
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16729?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Spaulders",
-                "id": 16729
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16727?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lightforge Helm",
-                "id": 16727
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "Set: +8 All Resistances.",
-              "required_count": 2,
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
               "is_active": true
             },
             {
-              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-              "required_count": 3
+              "display_string": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-              "required_count": 5
-            },
-            {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Lightforge Armor (2/8)"
+          "display_string": "Soulforge Armor (6/8)"
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 65"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1832,11 +2029,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226974?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Boots",
-                "id": 226999
-              }
+                "name": "Soulforge Warboots",
+                "id": 226974
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1869,20 +2067,22 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226972?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Legs",
-                "id": 226996
-              }
+                "name": "Soulforge Legplates",
+                "id": 226972
+              },
+              "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226969?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Shoulders",
-                "id": 226995
-              }
+                "name": "Soulforge Spaulders",
+                "id": 226969
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1917,23 +2117,26 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-              "required_count": 4
+              "display_string": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Soulforge Armor (3/8)"
+          "display_string": "Soulforge Armor (6/8)"
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -2130,11 +2333,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226974?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Boots",
-                "id": 226999
-              }
+                "name": "Soulforge Warboots",
+                "id": 226974
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2167,20 +2371,22 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226972?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Legs",
-                "id": 226996
-              }
+                "name": "Soulforge Legplates",
+                "id": 226972
+              },
+              "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226969?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Shoulders",
-                "id": 226995
-              }
+                "name": "Soulforge Spaulders",
+                "id": 226969
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2215,23 +2421,26 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-              "required_count": 4
+              "display_string": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Soulforge Armor (3/8)"
+          "display_string": "Soulforge Armor (6/8)"
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -2896,8 +3105,8 @@
           }
         },
         "durability": {
-          "value": 81,
-          "display_string": "Durability 81 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -3096,11 +3305,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226999?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226974?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Soulforge Boots",
-              "id": 226999
-            }
+              "name": "Soulforge Warboots",
+              "id": 226974
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3133,20 +3343,22 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226996?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226972?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Soulforge Legs",
-              "id": 226996
-            }
+              "name": "Soulforge Legplates",
+              "id": 226972
+            },
+            "is_equipped": true
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226995?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226969?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Soulforge Shoulders",
-              "id": 226995
-            }
+              "name": "Soulforge Spaulders",
+              "id": 226969
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3181,128 +3393,22 @@
             "is_active": true
           },
           {
-            "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-            "required_count": 6
-          }
-        ],
-        "display_string": "Soulforge Armor (3/8)"
-      },
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/188?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Lightforge Armor",
-          "id": 188
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16723?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lightforge Belt",
-              "id": 16723
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16725?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lightforge Boots",
-              "id": 16725
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16722?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lightforge Bracers",
-              "id": 16722
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16726?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lightforge Breastplate",
-              "id": 16726
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16724?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lightforge Gauntlets",
-              "id": 16724
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16728?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lightforge Legplates",
-              "id": 16728
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16729?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lightforge Spaulders",
-              "id": 16729
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16727?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lightforge Helm",
-              "id": 16727
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "Set: +8 All Resistances.",
-            "required_count": 2,
+            "display_string": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "required_count": 4,
             "is_active": true
           },
           {
-            "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-            "required_count": 3
+            "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+            "required_count": 5,
+            "is_active": true
           },
           {
-            "display_string": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-            "required_count": 6
+            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+            "required_count": 6,
+            "is_active": true
           }
         ],
-        "display_string": "Lightforge Armor (2/8)"
+        "display_string": "Soulforge Armor (6/8)"
       }
     ]
   }

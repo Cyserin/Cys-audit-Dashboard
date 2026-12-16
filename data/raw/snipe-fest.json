@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797291717000,
+    "last_login_timestamp": 1797389148000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -276,8 +276,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 60"
+          "value": 56,
+          "display_string": "Durability 56 / 60"
         }
       },
       {
@@ -502,8 +502,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 70"
+          "value": 66,
+          "display_string": "Durability 66 / 70"
         }
       },
       {
@@ -662,8 +662,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 100"
+          "value": 90,
+          "display_string": "Durability 90 / 100"
         }
       },
       {
@@ -909,8 +909,8 @@
           "display_string": "Beastmaster Armor (3/8)"
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 40"
+          "value": 38,
+          "display_string": "Durability 38 / 40"
         }
       },
       {
@@ -1032,8 +1032,8 @@
           }
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 75"
+          "value": 72,
+          "display_string": "Durability 72 / 75"
         }
       },
       {
@@ -1267,8 +1267,8 @@
           "display_string": "Beaststalker Armor (1/8)"
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 60"
+          "value": 58,
+          "display_string": "Durability 58 / 60"
         }
       },
       {
@@ -1531,8 +1531,8 @@
           "display_string": "Beastmaster Armor (3/8)"
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 40"
+          "value": 38,
+          "display_string": "Durability 38 / 40"
         }
       },
       {
@@ -1790,8 +1790,8 @@
           "display_string": "Beastmaster Armor (3/8)"
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 50"
+          "value": 49,
+          "display_string": "Durability 49 / 50"
         }
       },
       {
@@ -2105,9 +2105,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/276337?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12846?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276337
+          "id": 12846
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2116,15 +2116,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "COMMON",
+          "name": "Common"
         },
-        "name": "Thaelemaches' Talisman",
+        "name": "Argent Dawn Commission",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/276337?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12846?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276337
+          "id": 12846
         },
         "item_class": {
           "key": {
@@ -2148,79 +2148,8 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 18,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+18 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
-            },
-            "value": 6,
-            "display": {
-              "display_string": "+6 Fire Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SHADOW_RESISTANCE",
-              "name": "Shadow Resistance"
-            },
-            "value": 6,
-            "display": {
-              "display_string": "+6 Shadow Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1299440?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Demonbane",
-              "id": 1299440
-            },
-            "description": "Use: Fear all Demons within 15 yds for 6 sec. (5 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 15484,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "54",
-            "copper": "84"
-          }
-        },
+        "unique_equipped": "Unique",
+        "description": "Equipping this badge is an indication of service to the Argent Dawn.",
         "is_subclass_hidden": true
       },
       {
@@ -2470,8 +2399,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 100"
+          "value": 98,
+          "display_string": "Durability 98 / 100"
         }
       },
       {
@@ -2583,8 +2512,8 @@
           }
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 75"
+          "value": 68,
+          "display_string": "Durability 68 / 75"
         }
       },
       {

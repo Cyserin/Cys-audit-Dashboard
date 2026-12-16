@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797277905000,
+    "last_login_timestamp": 1797386002000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/specializations?namespace=profile-forever-us"
     },
@@ -405,8 +405,8 @@
           "item_modified_appearance_id": 159419
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 70"
+          "value": 62,
+          "display_string": "Durability 62 / 70"
         }
       },
       {
@@ -786,8 +786,8 @@
           "second_item_modified_appearance_id": 157553
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 60"
+          "value": 51,
+          "display_string": "Durability 51 / 60"
         }
       },
       {
@@ -878,6 +878,23 @@
           },
           "id": 226825
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Attack Power +10 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252488?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Forceful Rugged Armor Kit",
+              "id": 252488
+            },
+            "enchantment_id": 8491,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
@@ -1147,8 +1164,8 @@
           "item_modified_appearance_id": 158578
         },
         "durability": {
-          "value": 86,
-          "display_string": "Durability 86 / 120"
+          "value": 116,
+          "display_string": "Durability 116 / 120"
         }
       },
       {
@@ -1299,8 +1316,8 @@
           "item_modified_appearance_id": 160036
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 40"
+          "value": 39,
+          "display_string": "Durability 39 / 40"
         }
       },
       {
@@ -1312,15 +1329,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Attack Power +8 and Armor +32",
+            "display_string": "Enchanted: Attack Power +10 and Armor +40",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/252463?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/252488?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Forceful Thick Armor Kit",
-              "id": 252463
+              "name": "Forceful Rugged Armor Kit",
+              "id": 252488
             },
-            "enchantment_id": 8488,
+            "enchantment_id": 8491,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -1495,8 +1512,8 @@
           "item_modified_appearance_id": 158581
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 75"
+          "value": 70,
+          "display_string": "Durability 70 / 75"
         }
       },
       {
@@ -1506,6 +1523,23 @@
           },
           "id": 226831
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Speed Increase",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/289559?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Boots - Speed",
+              "id": 289559
+            },
+            "enchantment_id": 8737,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
@@ -1770,8 +1804,8 @@
           "item_modified_appearance_id": 160035
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 60"
+          "value": 56,
+          "display_string": "Durability 56 / 60"
         }
       },
       {
@@ -2067,8 +2101,8 @@
           "item_modified_appearance_id": 157147
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 35"
+          "value": 32,
+          "display_string": "Durability 32 / 35"
         }
       },
       {
@@ -2263,8 +2297,8 @@
           "item_modified_appearance_id": 308613
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 35"
+          "value": 33,
+          "display_string": "Durability 33 / 35"
         }
       },
       {
@@ -2570,26 +2604,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280032?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280032
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Bolt's Charged Eyeball",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280032?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280032
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -2618,27 +2652,31 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1311505?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Grounded Electroshocks",
-              "id": 1311505
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs."
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 23707,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "37",
-            "copper": "7"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "silver": "30",
+            "copper": "33"
           }
         },
         "is_subclass_hidden": true
@@ -2822,7 +2860,7 @@
             }
           },
           {
-            "display_string": "Instant Poison VI (177 |4Charge:Charges;)",
+            "display_string": "Instant Poison VI (181 |4Charge:Charges;)",
             "source_item": {
               "key": {
                 "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
@@ -2834,7 +2872,7 @@
             "enchantment_slot": {
               "id": 8
             },
-            "charges": 177
+            "charges": 181
           }
         ],
         "slot": {
@@ -2996,8 +3034,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 90"
+          "value": 77,
+          "display_string": "Durability 77 / 90"
         }
       },
       {
@@ -3024,7 +3062,7 @@
             }
           },
           {
-            "display_string": "Instant Poison VI (213 |4Charge:Charges;)",
+            "display_string": "Instant Poison VI (198 |4Charge:Charges;)",
             "source_item": {
               "key": {
                 "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
@@ -3036,7 +3074,7 @@
             "enchantment_slot": {
               "id": 8
             },
-            "charges": 213
+            "charges": 198
           }
         ],
         "slot": {
@@ -3199,8 +3237,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 90"
+          "value": 78,
+          "display_string": "Durability 78 / 90"
         }
       },
       {
@@ -3314,8 +3352,8 @@
           "item_modified_appearance_id": 308573
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {

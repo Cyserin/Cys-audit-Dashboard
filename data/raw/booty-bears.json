@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796966775000,
+    "last_login_timestamp": 1797385967000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/specializations?namespace=profile-forever-us"
     },
@@ -120,26 +120,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/22407?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/280977?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22407
+          "id": 280977
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Helm of the New Moon",
+        "name": "Grovekeeper Cover",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/22407?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280977?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22407
+          "id": 280977
         },
         "item_class": {
           "key": {
@@ -164,9 +164,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 139,
+          "value": 171,
           "display": {
-            "display_string": "139 Armor",
+            "display_string": "171 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -181,9 +181,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 14,
+            "value": 18,
             "display": {
-              "display_string": "+14 Intellect",
+              "display_string": "+18 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -197,9 +197,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 14,
+            "value": 21,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+21 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -210,13 +210,63 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
-            "value": 23,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+23 Spell Power",
+              "display_string": "+11 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 34,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+34 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 5,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+5 Mana Regeneration per 5 sec",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Nature Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -230,10 +280,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 12,
+            "value": 17,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spirit",
+              "display_string": "+17 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -244,19 +294,116 @@
           }
         ],
         "sell_price": {
-          "value": 19638,
+          "value": 38959,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "96",
-            "copper": "38"
+            "gold": "3",
+            "silver": "89",
+            "copper": "59"
           }
         },
         "requirements": {
           "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "value": 60,
+            "display_string": "Requires Level 60"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Druid",
+                "id": 11
+              }
+            ],
+            "display_string": "Classes: Druid"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/2112?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Grovekeeper Raiment",
+            "id": 2112
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280977?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Grovekeeper Cover",
+                "id": 280977
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280976?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Grovekeeper Pauldrons",
+                "id": 280976
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280974?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Grovekeeper Chestguard",
+                "id": 280974
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280965?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Grovekeeper Handguards",
+                "id": 280965
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280971?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Grovekeeper Legguards",
+                "id": 280971
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280967?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Grovekeeper Boots",
+                "id": 280967
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: Increases Spirit by 10.",
+              "required_count": 2
+            },
+            {
+              "display_string": "(3) Set: Increases the range of your Rebirth spell by 15 yards and reduces its Mana cost by 50%.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: Increases healing done by up to 26 and damage done by up to 9 for all magical spells and effects.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Reduces the cooldown of your Swiftmend spell by 3.0 sec.",
+              "required_count": 5
+            }
+          ],
+          "display_string": "Grovekeeper Raiment (1/6)"
         },
         "transmog": {
           "item": {
@@ -270,16 +417,16 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 69,
+          "display_string": "Durability 69 / 70"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13141?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22327?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13141
+          "id": 22327
         },
         "slot": {
           "type": "NECK",
@@ -291,12 +438,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Tooth of Gnarr",
+        "name": "Amulet of the Redeemed",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13141?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22327?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13141
+          "id": 22327
         },
         "item_class": {
           "key": {
@@ -326,9 +473,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 11,
+            "value": 10,
             "display": {
-              "display_string": "+11 Intellect",
+              "display_string": "+10 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -342,9 +489,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 7,
+            "value": 9,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -389,13 +536,13 @@
           },
           {
             "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 3,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Mana Regeneration per 5 sec",
+              "display_string": "+8 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -711,8 +858,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 58,
+          "display_string": "Durability 58 / 60"
         }
       },
       {
@@ -960,8 +1107,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -1297,8 +1444,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 63,
+          "display_string": "Durability 63 / 65"
         }
       },
       {
@@ -1581,8 +1728,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
@@ -1739,8 +1886,8 @@
           "item_modified_appearance_id": 158447
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
@@ -2734,6 +2881,91 @@
       }
     ],
     "equipped_item_sets": [
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/2112?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Grovekeeper Raiment",
+          "id": 2112
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280977?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Grovekeeper Cover",
+              "id": 280977
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280976?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Grovekeeper Pauldrons",
+              "id": 280976
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280974?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Grovekeeper Chestguard",
+              "id": 280974
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280965?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Grovekeeper Handguards",
+              "id": 280965
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280971?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Grovekeeper Legguards",
+              "id": 280971
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280967?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Grovekeeper Boots",
+              "id": 280967
+            }
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: Increases Spirit by 10.",
+            "required_count": 2
+          },
+          {
+            "display_string": "(3) Set: Increases the range of your Rebirth spell by 15 yards and reduces its Mana cost by 50%.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: Increases healing done by up to 26 and damage done by up to 9 for all magical spells and effects.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: Reduces the cooldown of your Swiftmend spell by 3.0 sec.",
+            "required_count": 5
+          }
+        ],
+        "display_string": "Grovekeeper Raiment (1/6)"
+      },
       {
         "item_set": {
           "key": {

@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 52,
-    "experience": 23263,
+    "level": 53,
+    "experience": 96160,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797303531000,
+    "last_login_timestamp": 1797389765000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 49,
+          "display_string": "Durability 49 / 50"
         }
       },
       {
@@ -565,6 +565,23 @@
           },
           "id": 9415
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Stamina +4 and Armor +32",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8173?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Thick Armor Kit",
+              "id": 8173
+            },
+            "enchantment_id": 8487,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
@@ -717,8 +734,8 @@
           }
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -875,6 +892,23 @@
           },
           "id": 274999
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Stamina +4 and Armor +32",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8173?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Thick Armor Kit",
+              "id": 8173
+            },
+            "enchantment_id": 8487,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "LEGS",
           "name": "Legs"
@@ -993,8 +1027,8 @@
           }
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1100,8 +1134,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1241,8 +1275,8 @@
           }
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 25"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -1353,161 +1387,9 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11118?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11118
-        },
-        "slot": {
-          "type": "FINGER_1",
-          "name": "Ring 1"
-        },
-        "quantity": 1,
-        "context": 1,
-        "bonus_list": [
-          13096
-        ],
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Archaedic Stone of the Physician",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11118?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11118
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 5,
-            "display": {
-              "display_string": "+5 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
-            },
-            "value": 3,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+3 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 8,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+8 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "EXTRA_ARMOR",
-              "name": "Bonus Armor"
-            },
-            "value": 50,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+50 Bonus Armor",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 9071,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "90",
-            "copper": "71"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 42,
-            "display_string": "Requires Level 42"
-          }
-        },
-        "is_subclass_hidden": true
       },
       {
         "item": {
@@ -1517,8 +1399,8 @@
           "id": 17768
         },
         "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
+          "type": "FINGER_1",
+          "name": "Ring 1"
         },
         "quantity": 1,
         "context": 11,
@@ -1597,6 +1479,139 @@
             "gold": "0",
             "silver": "87",
             "copper": "36"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/273031?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 273031
+        },
+        "slot": {
+          "type": "FINGER_2",
+          "name": "Ring 2"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Runemender's Seal",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/273031?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 273031
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 6,
+            "display": {
+              "display_string": "+6 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 3,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+3 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 9,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+9 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 2664,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "26",
+            "copper": "64"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 27,
+            "display_string": "Requires Level 27"
           }
         },
         "is_subclass_hidden": true
@@ -1699,9 +1714,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 270276
         },
         "slot": {
           "type": "TRINKET_2",
@@ -1713,12 +1728,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Carrot on a Stick",
+        "name": "Cleansed Vilebranch Icon",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 270276
         },
         "item_class": {
           "key": {
@@ -1743,25 +1758,44 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318004?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mount Speed",
-              "id": 13587
+              "name": "Stolen Power",
+              "id": 1318004
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 9576,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "silver": "95",
+            "copper": "76"
           }
         },
         "is_subclass_hidden": true

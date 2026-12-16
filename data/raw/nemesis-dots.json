@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 49,
-    "experience": 132961,
+    "level": 51,
+    "experience": 48091,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797308732000,
+    "last_login_timestamp": 1797389587000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -342,26 +342,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/273051?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/14452?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273051
+          "id": 14452
         },
         "slot": {
           "type": "SHOULDER",
           "name": "Shoulders"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Violet Sorcerer's Mantle",
+        "name": "Highborne Pauldrons",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/273051?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/14452?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273051
+          "id": 14452
         },
         "item_class": {
           "key": {
@@ -382,13 +381,13 @@
           "name": "Shoulder"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 38,
+          "value": 53,
           "display": {
-            "display_string": "38 Armor",
+            "display_string": "53 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -400,12 +399,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 9,
+            "value": 11,
             "display": {
-              "display_string": "+9 Intellect",
+              "display_string": "+11 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -416,13 +415,13 @@
           },
           {
             "type": {
-              "type": "SPELL_PENETRATION",
-              "name": "Spell Piercing"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 4,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Spell Piercing",
+              "display_string": "+12 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -433,99 +432,23 @@
           }
         ],
         "sell_price": {
-          "value": 2659,
+          "value": 8836,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "26",
-            "copper": "59"
+            "silver": "88",
+            "copper": "36"
           }
         },
         "requirements": {
           "level": {
-            "value": 30,
-            "display_string": "Requires Level 30"
+            "value": 49,
+            "display_string": "Requires Level 49"
           }
         },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/2134?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Violet Sorcerer's Vestments",
-            "id": 2134
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/273051?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Violet Sorcerer's Mantle",
-                "id": 273051
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/286988?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Violet Sorcerer's Leggings",
-                "id": 286988
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/286987?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Violet Sorcerer's Sandals",
-                "id": 286987
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/286989?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Violet Sorcerer's Wraps",
-                "id": 286989
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/273044?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Violet Sorcerer's Robes",
-                "id": 273044
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(2) Set: +5 Arcane Resistance.",
-              "required_count": 2
-            },
-            {
-              "display_string": "(3) Set: +10 Spirit.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(4) Set: Chance on damaging spell to allow 15% of your Mana regeneration to continue while casting for 15 sec. This Mana Regeneration is doubled in Strongholds and Cities.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: Chance on damaging spell to summon an Arcane elemental to aid you in combat.",
-              "required_count": 5
-            }
-          ],
-          "display_string": "Violet Sorcerer's Vestments (1/5)"
-        },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1392,8 +1315,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 24,
+          "display_string": "Durability 24 / 25"
         }
       },
       {
@@ -1904,22 +1827,6 @@
           },
           "id": 274998
         },
-        "enchantments": [
-          {
-            "display_string": "Spellstone 2",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/13602?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Greater Spellstone",
-              "id": 13602
-            },
-            "enchantment_id": 8060,
-            "enchantment_slot": {
-              "id": 8
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2274,84 +2181,6 @@
           "value": 65,
           "display_string": "Durability 65 / 65"
         }
-      }
-    ],
-    "equipped_item_sets": [
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/2134?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Violet Sorcerer's Vestments",
-          "id": 2134
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273051?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Violet Sorcerer's Mantle",
-              "id": 273051
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/286988?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Violet Sorcerer's Leggings",
-              "id": 286988
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/286987?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Violet Sorcerer's Sandals",
-              "id": 286987
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/286989?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Violet Sorcerer's Wraps",
-              "id": 286989
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273044?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Violet Sorcerer's Robes",
-              "id": 273044
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +5 Arcane Resistance.",
-            "required_count": 2
-          },
-          {
-            "display_string": "(3) Set: +10 Spirit.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: Chance on damaging spell to allow 15% of your Mana regeneration to continue while casting for 15 sec. This Mana Regeneration is doubled in Strongholds and Cities.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Chance on damaging spell to summon an Arcane elemental to aid you in combat.",
-            "required_count": 5
-          }
-        ],
-        "display_string": "Violet Sorcerer's Vestments (1/5)"
       }
     ]
   }

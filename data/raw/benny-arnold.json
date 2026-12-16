@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797297313000,
+    "last_login_timestamp": 1797388105000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/specializations?namespace=profile-forever-us"
     },
@@ -1003,26 +1003,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18393?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/227018?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18393
+          "id": 227018
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Warpwood Binding",
+        "name": "Girdle of The Five Thunders",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18393?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/227018?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18393
+          "id": 227018
         },
         "item_class": {
           "key": {
@@ -1047,9 +1047,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 202,
+          "value": 214,
           "display": {
-            "display_string": "202 Armor",
+            "display_string": "214 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1064,9 +1064,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 6,
+            "value": 11,
             "display": {
-              "display_string": "+6 Intellect",
+              "display_string": "+11 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1077,12 +1077,12 @@
           },
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 13,
+            "value": 10,
             "display": {
-              "display_string": "+13 Agility",
+              "display_string": "+10 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1096,9 +1096,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 9,
+            "value": 11,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+11 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1109,13 +1109,30 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 14,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 8,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+8 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1126,19 +1143,136 @@
           }
         ],
         "sell_price": {
-          "value": 15668,
+          "value": 18479,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "56",
-            "copper": "68"
+            "silver": "84",
+            "copper": "79"
           }
         },
         "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/7?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shaman",
+                "id": 7
+              }
+            ],
+            "display_string": "Classes: Shaman"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1679?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "The Five Thunders",
+            "id": 1679
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227039?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Boots of The Five Thunders",
+                "id": 227039
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227040?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Chest of The Five Thunders",
+                "id": 227040
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227038?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Gloves of The Five Thunders",
+                "id": 227038
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227037?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Helm of The Five Thunders",
+                "id": 227037
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227036?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Legs of The Five Thunders",
+                "id": 227036
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227035?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shoulders of The Five Thunders",
+                "id": 227035
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227018?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Girdle of The Five Thunders",
+                "id": 227018
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227017?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bands of The Five Thunders",
+                "id": 227017
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "(3) Set: Restores 8 mana per 5 sec.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "The Five Thunders (2/8)"
         },
         "durability": {
           "value": 40,
@@ -1490,26 +1624,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13211?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/227017?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13211
+          "id": 227017
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Slashclaw Bracers",
+        "name": "Bands of The Five Thunders",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13211?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/227017?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13211
+          "id": 227017
         },
         "item_class": {
           "key": {
@@ -1534,9 +1668,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 155,
+          "value": 167,
           "display": {
-            "display_string": "155 Armor",
+            "display_string": "167 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1548,12 +1682,28 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 7,
+            "value": 9,
             "display": {
-              "display_string": "+7 Agility",
+              "display_string": "+9 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 9,
+            "display": {
+              "display_string": "+9 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1567,9 +1717,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 7,
+            "value": 10,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1580,30 +1730,13 @@
           },
           {
             "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
-            },
-            "value": 10,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+10 Hit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
             "value": 9,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spirit",
+              "display_string": "+9 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1614,19 +1747,136 @@
           }
         ],
         "sell_price": {
-          "value": 14922,
+          "value": 18409,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "49",
-            "copper": "22"
+            "silver": "84",
+            "copper": "9"
           }
         },
         "requirements": {
-          "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/7?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shaman",
+                "id": 7
+              }
+            ],
+            "display_string": "Classes: Shaman"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1679?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "The Five Thunders",
+            "id": 1679
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227039?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Boots of The Five Thunders",
+                "id": 227039
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227040?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Chest of The Five Thunders",
+                "id": 227040
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227038?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Gloves of The Five Thunders",
+                "id": 227038
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227037?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Helm of The Five Thunders",
+                "id": 227037
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227036?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Legs of The Five Thunders",
+                "id": 227036
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227035?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shoulders of The Five Thunders",
+                "id": 227035
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227018?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Girdle of The Five Thunders",
+                "id": 227018
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/227017?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bands of The Five Thunders",
+                "id": 227017
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "(3) Set: Restores 8 mana per 5 sec.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "The Five Thunders (2/8)"
         },
         "durability": {
           "value": 40,
@@ -1636,21 +1886,21 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18349?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/14815?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18349
+          "id": 14815
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Haste +1%",
+            "display_string": "Enchanted: Lotus Claw",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273544?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/274426?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Enchant Gloves - Minor Haste",
-              "id": 273544
+              "name": "Enchant Gloves - Lotus Claw",
+              "id": 274426
             },
-            "enchantment_id": 931,
+            "enchantment_id": 8695,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -1662,17 +1912,16 @@
           "name": "Hands"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Gauntlets of Accuracy",
+        "name": "Warstrike Gauntlets",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18349?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/14815?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18349
+          "id": 14815
         },
         "item_class": {
           "key": {
@@ -1693,13 +1942,13 @@
           "name": "Hands"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 225,
+          "value": 207,
           "display": {
-            "display_string": "225 Armor",
+            "display_string": "207 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1711,12 +1960,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 15,
+            "value": 10,
             "display": {
-              "display_string": "+15 Agility",
+              "display_string": "+10 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1727,17 +1976,16 @@
           },
           {
             "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 10,
-            "is_equip_bonus": true,
+            "value": 11,
             "display": {
-              "display_string": "+10 Hit",
+              "display_string": "+11 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
@@ -1747,10 +1995,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 13,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+13 Spirit",
+              "display_string": "+10 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1761,23 +2009,23 @@
           }
         ],
         "sell_price": {
-          "value": 15668,
+          "value": 13760,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "56",
-            "copper": "68"
+            "silver": "37",
+            "copper": "60"
           }
         },
         "requirements": {
           "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2182,43 +2430,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12968?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272414?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12968
+          "id": 272414
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Agility +3",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273528?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Enchant Cloak - Lesser Agility",
-              "id": 273528
-            },
-            "enchantment_id": 849,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Frostweaver Cape",
+        "name": "Howler's Furs",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12968?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272414?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12968
+          "id": 272414
         },
         "item_class": {
           "key": {
@@ -2243,9 +2474,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 45,
+          "value": 46,
           "display": {
-            "display_string": "45 Armor",
+            "display_string": "46 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2257,12 +2488,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 13,
+            "value": 8,
             "display": {
-              "display_string": "+13 Intellect",
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2273,12 +2504,13 @@
           },
           {
             "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
             "value": 10,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Frost Resistance",
+              "display_string": "+10 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2289,13 +2521,13 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_FROST_DAMAGE_DONE",
-              "name": "Frost Damage"
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
             },
-            "value": 13,
+            "value": 28,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+13 Frost Damage",
+              "display_string": "+28 Attack Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2306,18 +2538,18 @@
           }
         ],
         "sell_price": {
-          "value": 17274,
+          "value": 19513,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "72",
-            "copper": "74"
+            "silver": "95",
+            "copper": "13"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -2575,6 +2807,115 @@
       }
     ],
     "equipped_item_sets": [
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/1679?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "The Five Thunders",
+          "id": 1679
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227039?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Boots of The Five Thunders",
+              "id": 227039
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227040?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Chest of The Five Thunders",
+              "id": 227040
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227038?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Gloves of The Five Thunders",
+              "id": 227038
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227037?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Helm of The Five Thunders",
+              "id": 227037
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227036?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Legs of The Five Thunders",
+              "id": 227036
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227035?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Shoulders of The Five Thunders",
+              "id": 227035
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227018?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Girdle of The Five Thunders",
+              "id": 227018
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/227017?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Bands of The Five Thunders",
+              "id": 227017
+            },
+            "is_equipped": true
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "Set: +8 All Resistances.",
+            "required_count": 2,
+            "is_active": true
+          },
+          {
+            "display_string": "(3) Set: Restores 8 mana per 5 sec.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec.",
+            "required_count": 5
+          },
+          {
+            "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+            "required_count": 6
+          }
+        ],
+        "display_string": "The Five Thunders (2/8)"
+      },
       {
         "item_set": {
           "key": {
