@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797430625000,
+    "last_login_timestamp": 1797457584000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -273,6 +273,17 @@
             "value": 58,
             "display_string": "Requires Level 58"
           }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/134110?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Hidden Helm",
+            "id": 134110
+          },
+          "display_string": "Transmogrified to:\nHidden Helm",
+          "item_modified_appearance_id": 77344
         },
         "durability": {
           "value": 60,
@@ -670,6 +681,25 @@
           ],
           "display_string": "Soulforge Armor (6/8)"
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/279181?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Veteran Adventurer's Shoulderpads",
+            "id": 279181
+          },
+          "display_string": "Transmogrified to:\nVeteran Adventurer's Shoulderpads\nVeteran Adventurer's Shoulderpads",
+          "item_modified_appearance_id": 310905,
+          "second_item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/279181?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Veteran Adventurer's Shoulderpads",
+            "id": 279181
+          },
+          "second_item_modified_appearance_id": 310905
+        },
         "durability": {
           "value": 61,
           "display_string": "Durability 61 / 80"
@@ -746,13 +776,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/3342?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/142503?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Captain Sander's Shirt",
-            "id": 3342
+            "name": "Hidden Shirt",
+            "id": 142503
           },
-          "display_string": "Transmogrified to:\nCaptain Sander's Shirt",
-          "item_modified_appearance_id": 157258
+          "display_string": "Transmogrified to:\nHidden Shirt",
+          "item_modified_appearance_id": 83202
         },
         "is_subclass_hidden": true
       },
@@ -1002,6 +1032,17 @@
             }
           ],
           "display_string": "Blessed Plate (1/8)"
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/279173?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Veteran Adventurer's Chestpiece",
+            "id": 279173
+          },
+          "display_string": "Transmogrified to:\nVeteran Adventurer's Chestpiece",
+          "item_modified_appearance_id": 310897
         },
         "durability": {
           "value": 92,
@@ -1290,6 +1331,17 @@
           ],
           "display_string": "Soulforge Armor (6/8)"
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/279174?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Veteran Adventurer's Belt",
+            "id": 279174
+          },
+          "display_string": "Transmogrified to:\nVeteran Adventurer's Belt",
+          "item_modified_appearance_id": 310898
+        },
         "durability": {
           "value": 36,
           "display_string": "Durability 36 / 45"
@@ -1559,6 +1611,17 @@
             }
           ],
           "display_string": "Soulforge Armor (6/8)"
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/279175?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Veteran Adventurer's Legguards",
+            "id": 279175
+          },
+          "display_string": "Transmogrified to:\nVeteran Adventurer's Legguards",
+          "item_modified_appearance_id": 310899
         },
         "durability": {
           "value": 81,
@@ -1847,6 +1910,17 @@
           ],
           "display_string": "Soulforge Armor (6/8)"
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/279176?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Veteran Adventurer's Boots",
+            "id": 279176
+          },
+          "display_string": "Transmogrified to:\nVeteran Adventurer's Boots",
+          "item_modified_appearance_id": 310900
+        },
         "durability": {
           "value": 53,
           "display_string": "Durability 53 / 75"
@@ -2133,6 +2207,17 @@
             }
           ],
           "display_string": "Soulforge Armor (6/8)"
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/279177?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Veteran Adventurer's Bracer",
+            "id": 279177
+          },
+          "display_string": "Transmogrified to:\nVeteran Adventurer's Bracer",
+          "item_modified_appearance_id": 310901
         },
         "durability": {
           "value": 36,
@@ -2438,6 +2523,17 @@
           ],
           "display_string": "Soulforge Armor (6/8)"
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/279178?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Veteran Adventurer's Gloves",
+            "id": 279178
+          },
+          "display_string": "Transmogrified to:\nVeteran Adventurer's Gloves",
+          "item_modified_appearance_id": 310902
+        },
         "durability": {
           "value": 45,
           "display_string": "Durability 45 / 55"
@@ -2669,9 +2765,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19812?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19812
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2683,12 +2779,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Rune of the Dawn",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19812?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19812
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -2712,19 +2808,38 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24198?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Rune of the Dawn",
-              "id": 24198
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2966,13 +3081,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/271748?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/279179?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Shen'dorei Skyseer's Cloak",
-            "id": 271748
+            "name": "Veteran Adventurer's Cloak",
+            "id": 279179
           },
-          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Cloak",
-          "item_modified_appearance_id": 307677
+          "display_string": "Transmogrified to:\nVeteran Adventurer's Cloak",
+          "item_modified_appearance_id": 310903
         },
         "is_subclass_hidden": true
       },
@@ -3084,6 +3199,17 @@
             "value": 58,
             "display_string": "Requires Level 58"
           }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/13393?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Malown's Slam",
+            "id": 13393
+          },
+          "display_string": "Transmogrified to:\nMalown's Slam",
+          "item_modified_appearance_id": 160972
         },
         "durability": {
           "value": 77,

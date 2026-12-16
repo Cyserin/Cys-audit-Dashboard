@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797407674000,
+    "last_login_timestamp": 1797460881000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -254,8 +254,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 80"
+          "value": 78,
+          "display_string": "Durability 78 / 80"
         }
       },
       {
@@ -515,8 +515,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 80"
+          "value": 78,
+          "display_string": "Durability 78 / 80"
         }
       },
       {
@@ -711,8 +711,8 @@
           }
         },
         "durability": {
-          "value": 83,
-          "display_string": "Durability 83 / 115"
+          "value": 110,
+          "display_string": "Durability 110 / 115"
         }
       },
       {
@@ -973,8 +973,8 @@
           "display_string": "Battlegear of Heroism (2/8)"
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 45"
+          "value": 43,
+          "display_string": "Durability 43 / 45"
         }
       },
       {
@@ -1119,8 +1119,8 @@
           }
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 100"
+          "value": 98,
+          "display_string": "Durability 98 / 100"
         }
       },
       {
@@ -1264,8 +1264,8 @@
           }
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 65"
+          "value": 64,
+          "display_string": "Durability 64 / 65"
         }
       },
       {
@@ -1395,8 +1395,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1658,8 +1658,8 @@
           "display_string": "Battlegear of Heroism (2/8)"
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1894,9 +1894,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/260308?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 260308
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1905,15 +1905,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Blackhand's Breadth",
+        "name": "Hyjal Postal Clasp",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/260308?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 260308
         },
         "item_class": {
           "key": {
@@ -1937,46 +1937,70 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "FROST_RESISTANCE",
+              "name": "Frost Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Frost Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Nature Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1284734?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Increased Critical 1 - Melee and Ranged",
-              "id": 1318954
+              "name": "Mod Speed 05",
+              "id": 1284734
             },
-            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
-          },
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Blackhand's Breadth",
-              "id": 1318944
-            },
-            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+            "description": "Equip: Increases running and swimming speed by 5%."
           }
         ],
         "sell_price": {
-          "value": 23033,
+          "value": 14493,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
+            "gold": "1",
+            "silver": "44",
+            "copper": "93"
           }
         },
+        "description": "...stays these couriers from the swift completion of their appointed rounds.",
         "is_subclass_hidden": true
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270275?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/276337?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270275
+          "id": 276337
         },
         "slot": {
           "type": "TRINKET_2",
@@ -1988,12 +2012,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Cleansed Vilebranch Medallion",
+        "name": "Thaelemaches' Talisman",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270275?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/276337?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270275
+          "id": 276337
         },
         "item_class": {
           "key": {
@@ -2021,13 +2045,45 @@
         "stats": [
           {
             "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
             },
-            "value": 7,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Hit",
+              "display_string": "+18 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "FIRE_RESISTANCE",
+              "name": "Fire Resistance"
+            },
+            "value": 6,
+            "display": {
+              "display_string": "+6 Fire Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
+            },
+            "value": 6,
+            "display": {
+              "display_string": "+6 Shadow Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2041,21 +2097,21 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318001?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1299440?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Authority",
-              "id": 1318001
+              "name": "Demonbane",
+              "id": 1299440
             },
-            "description": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
+            "description": "Use: Fear all Demons within 15 yds for 6 sec. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9540,
+          "value": 15484,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "95",
-            "copper": "40"
+            "gold": "1",
+            "silver": "54",
+            "copper": "84"
           }
         },
         "is_subclass_hidden": true
@@ -2228,15 +2284,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Recovery",
+            "display_string": "Enchanted: Fiery Weapon",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273628?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273531?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Enchant Weapon - Recovery",
-              "id": 273628
+              "name": "Enchant Weapon - Fiery Weapon",
+              "id": 273531
             },
-            "enchantment_id": 8721,
+            "enchantment_id": 803,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -2391,8 +2447,8 @@
           "display_string": "Dal'Rend's Arms (2/2)"
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 90"
+          "value": 89,
+          "display_string": "Durability 89 / 90"
         }
       },
       {
@@ -2568,8 +2624,8 @@
           "display_string": "Dal'Rend's Arms (2/2)"
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 90"
+          "value": 89,
+          "display_string": "Durability 89 / 90"
         }
       },
       {
@@ -2687,8 +2743,8 @@
           }
         },
         "durability": {
-          "value": 180,
-          "display_string": "Durability 180 / 240"
+          "value": 240,
+          "display_string": "Durability 240 / 240"
         }
       },
       {
