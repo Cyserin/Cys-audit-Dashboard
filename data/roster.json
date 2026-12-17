@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T05:44:55.347Z",
+  "updated": "2026-12-17T15:02:56.407Z",
   "region": "us",
-  "raidAvg": 59.6,
+  "raidAvg": 59.7,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -179,28 +179,29 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797477249000,
-      "avgIlvl": 57.6,
+      "lastLogin": 1797493592000,
+      "avgIlvl": 58.8,
       "lowest": {
-        "slot": "TRINKET_1",
-        "ilvl": 1,
-        "name": "Argent Dawn Commission"
+        "slot": "RANGED",
+        "ilvl": 45,
+        "name": "Skypierce Javelin"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [
-        "TRINKET_2"
-      ],
+      "unknownIlvlSlots": [],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
+        "BACK",
+        "CHEST",
+        "WRIST",
         "FEET"
       ],
       "slots": {
         "HEAD": {
-          "name": "Helm of the Executioner",
-          "id": 22411,
+          "name": "Fury Visor",
+          "id": 20521,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "HEAD"
         },
@@ -213,10 +214,10 @@
           "inventoryType": "NECK"
         },
         "SHOULDER": {
-          "name": "Spaulders of Valor",
-          "id": 16733,
+          "name": "Razorsteel Shoulders",
+          "id": 20517,
           "quality": "RARE",
-          "ilvl": 60,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "SHOULDER"
         },
@@ -229,18 +230,18 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Ornate Adamantium Breastplate",
-          "id": 15413,
-          "quality": "RARE",
-          "ilvl": 63,
-          "enchanted": true,
+          "name": "Mighty Tunic of the Tiger",
+          "id": 10151,
+          "quality": "UNCOMMON",
+          "ilvl": 64,
+          "enchanted": false,
           "inventoryType": "CHEST"
         },
         "WAIST": {
-          "name": "Waistguard of Heroism",
-          "id": 226866,
-          "quality": "RARE",
-          "ilvl": 65,
+          "name": "Adventurer's Belt of the Tiger",
+          "id": 10259,
+          "quality": "UNCOMMON",
+          "ilvl": 62,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
@@ -253,24 +254,24 @@
           "inventoryType": "LEGS"
         },
         "FEET": {
-          "name": "Boots of Valor",
-          "id": 16734,
-          "quality": "RARE",
-          "ilvl": 59,
+          "name": "Mighty Boots of the Tiger",
+          "id": 10146,
+          "quality": "UNCOMMON",
+          "ilvl": 61,
           "enchanted": false,
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Wristguards of Heroism",
-          "id": 226865,
+          "name": "Battleborn Armbraces",
+          "id": 12936,
           "quality": "RARE",
-          "ilvl": 65,
-          "enchanted": true,
+          "ilvl": 63,
+          "enchanted": false,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Handguards of Heroism",
-          "id": 226870,
+          "name": "Gauntlets of Heroism",
+          "id": 226861,
           "quality": "EPIC",
           "ilvl": 55,
           "enchanted": true,
@@ -293,27 +294,27 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Argent Dawn Commission",
-          "id": 12846,
-          "quality": "COMMON",
-          "ilvl": 1,
+          "name": "Blackhand's Breadth",
+          "id": 13965,
+          "quality": "RARE",
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Hyjal Postal Clasp",
-          "id": 260308,
+          "name": "Cleansed Vilebranch Medallion",
+          "id": 270275,
           "quality": "UNCOMMON",
-          "ilvl": null,
+          "ilvl": 51,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "BACK": {
-          "name": "Pale Moon Cloak",
-          "id": 18734,
-          "quality": "RARE",
-          "ilvl": 62,
-          "enchanted": true,
+          "name": "Master's Cloak of the Tiger",
+          "id": 10249,
+          "quality": "UNCOMMON",
+          "ilvl": 61,
+          "enchanted": false,
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
@@ -325,20 +326,20 @@
           "inventoryType": "WEAPONMAINHAND"
         },
         "OFF_HAND": {
-          "name": "Crest of Retribution",
-          "id": 13375,
+          "name": "Dal'Rend's Tribal Guardian",
+          "id": 12939,
           "quality": "RARE",
-          "ilvl": 60,
+          "ilvl": 63,
           "enchanted": true,
-          "inventoryType": "SHIELD"
+          "inventoryType": "WEAPONOFFHAND"
         },
         "RANGED": {
-          "name": "Carapace Spine Crossbow",
-          "id": 18738,
+          "name": "Skypierce Javelin",
+          "id": 287070,
           "quality": "RARE",
-          "ilvl": 61,
+          "ilvl": 45,
           "enchanted": false,
-          "inventoryType": "RANGEDRIGHT"
+          "inventoryType": "THROWN"
         },
         "TABARD": {
           "name": "Guild Tabard",
@@ -538,7 +539,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797477540000,
+      "lastLogin": 1797514576000,
       "avgIlvl": 62.6,
       "lowest": {
         "slot": "HANDS",
@@ -701,7 +702,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797408944000,
+      "lastLogin": 1797488872000,
       "avgIlvl": 60.1,
       "lowest": {
         "slot": "FEET",
@@ -1060,7 +1061,7 @@
       "class": "Rogue",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797470377000,
+      "lastLogin": 1797488412000,
       "avgIlvl": 61.6,
       "lowest": {
         "slot": "TRINKET_1",
@@ -2284,7 +2285,7 @@
       "class": "Mage",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797433575000,
+      "lastLogin": 1797516260000,
       "avgIlvl": 61.2,
       "lowest": {
         "slot": "CHEST",
@@ -3812,7 +3813,7 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797483687000,
+      "lastLogin": 1797489080000,
       "avgIlvl": 20.2,
       "lowest": {
         "slot": "MAIN_HAND",
