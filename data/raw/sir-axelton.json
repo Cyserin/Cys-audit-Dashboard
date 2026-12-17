@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sir-axelton/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797494230000,
+    "last_login_timestamp": 1797541882000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sir-axelton/specializations?namespace=profile-forever-us"
     },
@@ -256,17 +256,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/22411?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/20640?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Helm of the Executioner",
-            "id": 22411
+            "name": "Southsea Head Bucket",
+            "id": 20640
           },
-          "display_string": "Transmogrified to:\nHelm of the Executioner",
-          "item_modified_appearance_id": 164934
+          "display_string": "Transmogrified to:\nSouthsea Head Bucket",
+          "item_modified_appearance_id": 164381
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 80"
+          "value": 79,
+          "display_string": "Durability 79 / 80"
         }
       },
       {
@@ -500,25 +500,25 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/9476?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/20517?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Big Bad Pauldrons",
-            "id": 9476
+            "name": "Razorsteel Shoulders",
+            "id": 20517
           },
-          "display_string": "Transmogrified to:\nBig Bad Pauldrons\nBig Bad Pauldrons",
-          "item_modified_appearance_id": 159385,
+          "display_string": "Transmogrified to:\nRazorsteel Shoulders\nRazorsteel Shoulders",
+          "item_modified_appearance_id": 164308,
           "second_item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/9476?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/20517?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Big Bad Pauldrons",
-            "id": 9476
+            "name": "Razorsteel Shoulders",
+            "id": 20517
           },
-          "second_item_modified_appearance_id": 159385
+          "second_item_modified_appearance_id": 164308
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -730,42 +730,42 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/6972?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/276739?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Fire Hardened Hauberk",
-            "id": 6972
+            "name": "Cutthroat Chestguard",
+            "id": 276739
           },
-          "display_string": "Transmogrified to:\nFire Hardened Hauberk",
-          "item_modified_appearance_id": 158731
+          "display_string": "Transmogrified to:\nCutthroat Chestguard",
+          "item_modified_appearance_id": 309762
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 120"
+          "value": 115,
+          "display_string": "Durability 115 / 120"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16736?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272403?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16736
+          "id": 272403
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Belt of Valor",
+        "name": "Valiant's Waistguard",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16736?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272403?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16736
+          "id": 272403
         },
         "item_class": {
           "key": {
@@ -786,13 +786,13 @@
           "name": "Waist"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 341,
+          "value": 385,
           "display": {
-            "display_string": "341 Armor",
+            "display_string": "385 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -807,9 +807,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 7,
+            "value": 24,
             "display": {
-              "display_string": "+7 Agility",
+              "display_string": "+24 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -839,9 +839,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 11,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+11 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -849,178 +849,49 @@
                 "a": 1
               }
             }
-          },
-          {
-            "type": {
-              "type": "DEFENSE_SKILL_RATING",
-              "name": "Defense"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Defense",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 4,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+4 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
           }
         ],
         "sell_price": {
-          "value": 15881,
+          "value": 50000,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "58",
-            "copper": "81"
+            "gold": "5",
+            "silver": "0",
+            "copper": "0"
           }
         },
         "requirements": {
           "level": {
-            "value": 53,
-            "display_string": "Requires Level 53"
-          }
-        },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/189?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Battlegear of Valor",
-            "id": 189
+            "value": 60,
+            "display_string": "Requires Level 60"
           },
-          "items": [
-            {
-              "item": {
+          "playable_classes": {
+            "links": [
+              {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16736?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Belt of Valor",
-                "id": 16736
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16734?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Boots of Valor",
-                "id": 16734
+                "name": "Warrior",
+                "id": 1
               }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16735?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Bracers of Valor",
-                "id": 16735
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16730?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Breastplate of Valor",
-                "id": 16730
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16737?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Gauntlets of Valor",
-                "id": 16737
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16731?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Helm of Valor",
-                "id": 16731
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16732?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Legplates of Valor",
-                "id": 16732
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16733?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Spaulders of Valor",
-                "id": 16733
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(2) Set: +8 All Resistances.",
-              "required_count": 2
-            },
-            {
-              "display_string": "(3) Set: +15 Strength.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
-              "required_count": 5
-            },
-            {
-              "display_string": "(6) Set: Restores 15 health per 5 sec.",
-              "required_count": 6
-            }
-          ],
-          "display_string": "Battlegear of Valor (1/8)"
+            ],
+            "display_string": "Classes: Warrior"
+          }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/16723?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/12115?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Lightforge Belt",
-            "id": 16723
+            "name": "Stalwart Clutch",
+            "id": 12115
           },
-          "display_string": "Transmogrified to:\nLightforge Belt",
-          "item_modified_appearance_id": 163038
+          "display_string": "Transmogrified to:\nStalwart Clutch",
+          "item_modified_appearance_id": 160446
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 45"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1189,17 +1060,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/270122?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/279900?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Yesterday's Pants",
-            "id": 270122
+            "name": "Deepgrave Trousers",
+            "id": 279900
           },
-          "display_string": "Transmogrified to:\nYesterday's Pants",
-          "item_modified_appearance_id": 304961
+          "display_string": "Transmogrified to:\nDeepgrave Trousers",
+          "item_modified_appearance_id": 311435
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 75"
+          "value": 73,
+          "display_string": "Durability 73 / 75"
         }
       },
       {
@@ -1329,17 +1200,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/9387?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/22270?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Revelosh's Boots",
-            "id": 9387
+            "name": "Entrenching Boots",
+            "id": 22270
           },
-          "display_string": "Transmogrified to:\nRevelosh's Boots",
-          "item_modified_appearance_id": 159317
+          "display_string": "Transmogrified to:\nEntrenching Boots",
+          "item_modified_appearance_id": 164876
         },
         "durability": {
-          "value": 46,
-          "display_string": "Durability 46 / 65"
+          "value": 62,
+          "display_string": "Durability 62 / 65"
         }
       },
       {
@@ -1484,8 +1355,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1671,17 +1542,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/7756?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/1302?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Dog Training Gloves",
-            "id": 7756
+            "name": "Black Whelp Gloves",
+            "id": 1302
           },
-          "display_string": "Transmogrified to:\nDog Training Gloves",
-          "item_modified_appearance_id": 159025
+          "display_string": "Transmogrified to:\nBlack Whelp Gloves",
+          "item_modified_appearance_id": 156256
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1895,9 +1766,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1909,12 +1780,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Seal of the Dawn",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -1938,19 +1809,38 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Seal of the Dawn",
-              "id": 23930
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2386,17 +2276,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/278555?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/15217?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Deepscar Knucklebreaker",
-            "id": 278555
+            "name": "Widow Blade",
+            "id": 15217
           },
-          "display_string": "Transmogrified to:\nDeepscar Knucklebreaker",
-          "item_modified_appearance_id": 310619
+          "display_string": "Transmogrified to:\nWidow Blade",
+          "item_modified_appearance_id": 162136
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 105"
+          "value": 104,
+          "display_string": "Durability 104 / 105"
         }
       },
       {
@@ -2556,17 +2446,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/278555?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/15217?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Deepscar Knucklebreaker",
-            "id": 278555
+            "name": "Widow Blade",
+            "id": 15217
           },
-          "display_string": "Transmogrified to:\nDeepscar Knucklebreaker",
-          "item_modified_appearance_id": 310619
+          "display_string": "Transmogrified to:\nWidow Blade",
+          "item_modified_appearance_id": 162136
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 90"
+          "value": 89,
+          "display_string": "Durability 89 / 90"
         }
       },
       {
@@ -2687,42 +2577,42 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/278555?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/15217?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Deepscar Knucklebreaker",
-            "id": 278555
+            "name": "Widow Blade",
+            "id": 15217
           },
-          "display_string": "Transmogrified to:\nDeepscar Knucklebreaker",
-          "item_modified_appearance_id": 310619
+          "display_string": "Transmogrified to:\nWidow Blade",
+          "item_modified_appearance_id": 162136
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/275042?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/5976?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275042
+          "id": 5976
         },
         "slot": {
           "type": "TABARD",
           "name": "Tabard"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
         "quality": {
           "type": "COMMON",
           "name": "Common"
         },
-        "name": "Farholde Keep Tabard",
+        "name": "Guild Tabard",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/275042?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/5976?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275042
+          "id": 5976
         },
         "item_class": {
           "key": {
@@ -2742,15 +2632,11 @@
           "type": "TABARD",
           "name": "Tabard"
         },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
         "sell_price": {
-          "value": 12500,
+          "value": 2500,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
+            "gold": "0",
             "silver": "25",
             "copper": "0"
           }
@@ -2758,13 +2644,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/142504?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/5976?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Tabard",
-            "id": 142504
+            "name": "Guild Tabard",
+            "id": 5976
           },
-          "display_string": "Transmogrified to:\nHidden Tabard",
-          "item_modified_appearance_id": 83203
+          "display_string": "Transmogrified to:\nGuild Tabard",
+          "item_modified_appearance_id": 158293
         },
         "is_subclass_hidden": true
       },
@@ -2837,113 +2723,6 @@
       }
     ],
     "equipped_item_sets": [
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/189?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Battlegear of Valor",
-          "id": 189
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16736?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Belt of Valor",
-              "id": 16736
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16734?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Boots of Valor",
-              "id": 16734
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16735?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Bracers of Valor",
-              "id": 16735
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16730?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Breastplate of Valor",
-              "id": 16730
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16737?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Gauntlets of Valor",
-              "id": 16737
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16731?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Helm of Valor",
-              "id": 16731
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16732?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Legplates of Valor",
-              "id": 16732
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16733?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Spaulders of Valor",
-              "id": 16733
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +8 All Resistances.",
-            "required_count": 2
-          },
-          {
-            "display_string": "(3) Set: +15 Strength.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Restores 15 health per 5 sec.",
-            "required_count": 6
-          }
-        ],
-        "display_string": "Battlegear of Valor (1/8)"
-      },
       {
         "item_set": {
           "key": {
