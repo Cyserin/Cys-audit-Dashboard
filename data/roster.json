@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T20:32:54.255Z",
+  "updated": "2026-12-17T20:35:30.334Z",
   "region": "us",
-  "raidAvg": 59.7,
+  "raidAvg": 59.8,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -189,26 +189,25 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797531798000,
-      "avgIlvl": 58.8,
+      "lastLogin": 1797539701000,
+      "avgIlvl": 61.8,
       "lowest": {
-        "slot": "RANGED",
-        "ilvl": 45,
-        "name": "Skypierce Javelin"
+        "slot": "HANDS",
+        "ilvl": 55,
+        "name": "Handguards of Heroism"
       },
       "emptySlots": [],
       "unknownIlvlSlots": [],
       "missingEnchants": [
         "HEAD",
-        "SHOULDER",
-        "WRIST"
+        "SHOULDER"
       ],
       "slots": {
         "HEAD": {
-          "name": "Fury Visor",
-          "id": 20521,
+          "name": "Helm of the Executioner",
+          "id": 22411,
           "quality": "RARE",
-          "ilvl": 52,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "HEAD"
         },
@@ -221,10 +220,10 @@
           "inventoryType": "NECK"
         },
         "SHOULDER": {
-          "name": "Razorsteel Shoulders",
-          "id": 20517,
+          "name": "Spaulders of Valor",
+          "id": 16733,
           "quality": "RARE",
-          "ilvl": 52,
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "SHOULDER"
         },
@@ -245,10 +244,10 @@
           "inventoryType": "CHEST"
         },
         "WAIST": {
-          "name": "Adventurer's Belt of the Tiger",
-          "id": 10259,
-          "quality": "UNCOMMON",
-          "ilvl": 62,
+          "name": "Waistguard of Heroism",
+          "id": 226866,
+          "quality": "RARE",
+          "ilvl": 65,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
@@ -269,16 +268,16 @@
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Battleborn Armbraces",
-          "id": 12936,
+          "name": "Wristguards of Heroism",
+          "id": 226865,
           "quality": "RARE",
-          "ilvl": 63,
-          "enchanted": false,
+          "ilvl": 65,
+          "enchanted": true,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Gauntlets of Heroism",
-          "id": 226861,
+          "name": "Handguards of Heroism",
+          "id": 226870,
           "quality": "EPIC",
           "ilvl": 55,
           "enchanted": true,
@@ -301,10 +300,10 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Carrot on a Stick",
-          "id": 11122,
-          "quality": "UNCOMMON",
-          "ilvl": 50,
+          "name": "Royal Seal of Eldre'Thalas",
+          "id": 18466,
+          "quality": "RARE",
+          "ilvl": 62,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -317,10 +316,10 @@
           "inventoryType": "TRINKET"
         },
         "BACK": {
-          "name": "Cape of the Black Baron",
-          "id": 13340,
+          "name": "Pale Moon Cloak",
+          "id": 18734,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 62,
           "enchanted": true,
           "inventoryType": "CLOAK"
         },
@@ -333,20 +332,20 @@
           "inventoryType": "WEAPONMAINHAND"
         },
         "OFF_HAND": {
-          "name": "Dal'Rend's Tribal Guardian",
-          "id": 12939,
+          "name": "Draconian Deflector",
+          "id": 12602,
           "quality": "RARE",
           "ilvl": 63,
           "enchanted": true,
-          "inventoryType": "WEAPONOFFHAND"
+          "inventoryType": "SHIELD"
         },
         "RANGED": {
-          "name": "Skypierce Javelin",
-          "id": 287070,
+          "name": "Carapace Spine Crossbow",
+          "id": 18738,
           "quality": "RARE",
-          "ilvl": 45,
+          "ilvl": 61,
           "enchanted": false,
-          "inventoryType": "THROWN"
+          "inventoryType": "RANGEDRIGHT"
         },
         "TABARD": {
           "name": "Guild Tabard",
@@ -1754,6 +1753,197 @@
           "ilvl": 65,
           "enchanted": false,
           "inventoryType": "RELIC"
+        }
+      }
+    },
+    {
+      "name": "Sir Axelton",
+      "group": "main",
+      "role": "melee",
+      "level": 60,
+      "class": "Warrior",
+      "spec": null,
+      "guild": "Forever In Exile",
+      "lastLogin": 1797494230000,
+      "avgIlvl": 59.1,
+      "lowest": {
+        "slot": "HEAD",
+        "ilvl": 52,
+        "name": "Fury Visor"
+      },
+      "emptySlots": [],
+      "unknownIlvlSlots": [
+        "BACK",
+        "CHEST",
+        "MAIN_HAND"
+      ],
+      "missingEnchants": [
+        "HEAD",
+        "SHOULDER",
+        "WRIST",
+        "LEGS",
+        "FEET"
+      ],
+      "slots": {
+        "HEAD": {
+          "name": "Fury Visor",
+          "id": 20521,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "HEAD"
+        },
+        "NECK": {
+          "name": "Imperial Jewel",
+          "id": 11933,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "NECK"
+        },
+        "SHOULDER": {
+          "name": "Razorsteel Shoulders",
+          "id": 20517,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "SHOULDER"
+        },
+        "SHIRT": {
+          "name": "Recruit's Shirt",
+          "id": 38,
+          "quality": "COMMON",
+          "ilvl": 1,
+          "enchanted": false,
+          "inventoryType": "BODY"
+        },
+        "CHEST": {
+          "name": "Cutthroat Chestguard",
+          "id": 276739,
+          "quality": "RARE",
+          "ilvl": null,
+          "enchanted": true,
+          "inventoryType": "CHEST"
+        },
+        "WAIST": {
+          "name": "Belt of Valor",
+          "id": 16736,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "WAIST"
+        },
+        "LEGS": {
+          "name": "Devilsaur Leggings",
+          "id": 15062,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "LEGS"
+        },
+        "FEET": {
+          "name": "Lavawalker Greaves",
+          "id": 13527,
+          "quality": "RARE",
+          "ilvl": 62,
+          "enchanted": false,
+          "inventoryType": "FEET"
+        },
+        "WRIST": {
+          "name": "Slashclaw Bracers",
+          "id": 13211,
+          "quality": "RARE",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "WRIST"
+        },
+        "HANDS": {
+          "name": "Devilsaur Gauntlets",
+          "id": 15063,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": true,
+          "inventoryType": "HAND"
+        },
+        "FINGER_1": {
+          "name": "Cutthroat's Signet",
+          "id": 272408,
+          "quality": "RARE",
+          "ilvl": 65,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "FINGER_2": {
+          "name": "Band of the Penitent",
+          "id": 13217,
+          "quality": "UNCOMMON",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "FINGER"
+        },
+        "TRINKET_1": {
+          "name": "Seal of the Dawn",
+          "id": 13209,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
+          "name": "Hand of Justice",
+          "id": 11815,
+          "quality": "RARE",
+          "ilvl": 58,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "BACK": {
+          "name": "Drape of the Black Thorn",
+          "id": 278215,
+          "quality": "EPIC",
+          "ilvl": null,
+          "enchanted": true,
+          "inventoryType": "CLOAK"
+        },
+        "MAIN_HAND": {
+          "name": "Deepscar Knucklebreaker",
+          "id": 278555,
+          "quality": "EPIC",
+          "ilvl": null,
+          "enchanted": true,
+          "inventoryType": "WEAPON"
+        },
+        "OFF_HAND": {
+          "name": "Argent Avenger",
+          "id": 13246,
+          "quality": "RARE",
+          "ilvl": 62,
+          "enchanted": true,
+          "inventoryType": "WEAPON"
+        },
+        "RANGED": {
+          "name": "Blackcrow",
+          "id": 12651,
+          "quality": "RARE",
+          "ilvl": 59,
+          "enchanted": false,
+          "inventoryType": "RANGEDRIGHT"
+        },
+        "TABARD": {
+          "name": "Farholde Keep Tabard",
+          "id": 275042,
+          "quality": "COMMON",
+          "ilvl": 20,
+          "enchanted": false,
+          "inventoryType": "TABARD"
+        },
+        "AMMO": {
+          "name": "Rockshard Pellets",
+          "id": 11630,
+          "quality": "RARE",
+          "ilvl": 52,
+          "enchanted": false,
+          "inventoryType": "AMMO"
         }
       }
     },
