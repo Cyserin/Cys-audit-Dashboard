@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797404399000,
+    "last_login_timestamp": 1797482448000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -250,8 +250,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 67,
-          "display_string": "Durability 67 / 70"
+          "value": 69,
+          "display_string": "Durability 69 / 70"
         }
       },
       {
@@ -464,8 +464,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -639,8 +639,8 @@
           }
         },
         "durability": {
-          "value": 95,
-          "display_string": "Durability 95 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -746,8 +746,8 @@
           }
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -914,8 +914,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 75"
+          "value": 72,
+          "display_string": "Durability 72 / 75"
         }
       },
       {
@@ -1037,8 +1037,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 43,
+          "display_string": "Durability 43 / 45"
         }
       },
       {
@@ -1169,8 +1169,8 @@
           }
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1337,8 +1337,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
@@ -1526,83 +1526,13 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11122
-        },
-        "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Carrot on a Stick",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11122
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Mount Speed",
-              "id": 13587
-            },
-            "description": "Equip: Increases mount speed by 3%."
-          }
-        ],
-        "sell_price": {
-          "value": 9347,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "93",
-            "copper": "47"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/19991?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 19991
         },
         "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
         },
         "quantity": 1,
         "context": 11,
@@ -1669,6 +1599,108 @@
               "id": 24352
             },
             "description": "Use: Your next melee or ranged attack within 10 sec will Root the target for 2.5 sec. The duration of this effect is doubled if the target was moving. Only works against Beasts. (5 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 12722,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "27",
+            "copper": "22"
+          }
+        },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Hunter",
+                "id": 3
+              }
+            ],
+            "display_string": "Classes: Hunter"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/19992?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 19992
+        },
+        "slot": {
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Devilsaur Tooth",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19992?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 19992
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique",
+        "stats": [
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/24353?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devilsaur Tooth",
+              "id": 24353
+            },
+            "description": "Use: Reduces the Mana cost of your next Revive Pet cast within 30 sec by 100%. (10 Min Cooldown)"
           }
         ],
         "sell_price": {
@@ -2032,8 +2064,8 @@
           }
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 75"
+          "value": 74,
+          "display_string": "Durability 74 / 75"
         }
       },
       {

@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797389673000,
+    "last_login_timestamp": 1797476205000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -258,8 +258,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 70"
+          "value": 60,
+          "display_string": "Durability 60 / 70"
         }
       },
       {
@@ -639,8 +639,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 70"
+          "value": 57,
+          "display_string": "Durability 57 / 70"
         }
       },
       {
@@ -975,8 +975,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 83,
-          "display_string": "Durability 83 / 120"
+          "value": 95,
+          "display_string": "Durability 95 / 120"
         }
       },
       {
@@ -1239,8 +1239,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 40"
+          "value": 33,
+          "display_string": "Durability 33 / 40"
         }
       },
       {
@@ -1503,8 +1503,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 90"
+          "value": 73,
+          "display_string": "Durability 73 / 90"
         }
       },
       {
@@ -1779,8 +1779,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 70"
+          "value": 59,
+          "display_string": "Durability 59 / 70"
         }
       },
       {
@@ -2060,8 +2060,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 40"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -2336,8 +2336,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 50"
+          "value": 44,
+          "display_string": "Durability 44 / 50"
         }
       },
       {
@@ -2573,172 +2573,13 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280074?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 280074
-        },
-        "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Scalding Flamehoof",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280074?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 280074
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 4,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+4 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1309551?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Scalding Flamehoof",
-              "id": 1309551
-            },
-            "description": "Use: Increases Fire damage taken by 14% and movement speed by 14% for 20 sec. (5 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 21120,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "11",
-            "copper": "20"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 57,
-            "display_string": "Requires Level 57"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 13209
         },
         "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
         },
         "quantity": 1,
         "context": 11,
@@ -2788,6 +2629,86 @@
             "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13965
+        },
+        "slot": {
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Blackhand's Breadth",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13965
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
+            },
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -3055,8 +2976,8 @@
           "item_modified_appearance_id": 160185
         },
         "durability": {
-          "value": 56,
-          "display_string": "Durability 56 / 90"
+          "value": 77,
+          "display_string": "Durability 77 / 90"
         }
       },
       {
@@ -3202,8 +3123,8 @@
           "item_modified_appearance_id": 160185
         },
         "durability": {
-          "value": 77,
-          "display_string": "Durability 77 / 90"
+          "value": 69,
+          "display_string": "Durability 69 / 90"
         }
       },
       {
@@ -3367,8 +3288,8 @@
           "item_modified_appearance_id": 160185
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 75"
+          "value": 67,
+          "display_string": "Durability 67 / 75"
         }
       },
       {

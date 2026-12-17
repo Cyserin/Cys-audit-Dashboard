@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797440352000,
+    "last_login_timestamp": 1797479689000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -80,11 +80,11 @@
     },
     "active_title": {
       "key": {
-        "href": "https://us.api.blizzard.com/data/wow/title/12?namespace=static-1.60.1_70399-forever-us"
+        "href": "https://us.api.blizzard.com/data/wow/title/13?namespace=static-1.60.1_70399-forever-us"
       },
-      "name": "Sergeant Major",
-      "id": 12,
-      "display_string": "Sergeant Major {name}"
+      "name": "Knight",
+      "id": 13,
+      "display_string": "Knight {name}"
     },
     "reputations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/reputations?namespace=profile-forever-us"
@@ -1843,8 +1843,8 @@
           "item_modified_appearance_id": 223457
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 74,
+          "display_string": "Durability 74 / 75"
         }
       },
       {
@@ -3033,6 +3033,23 @@
           },
           "id": 13348
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Weapon Chain - Immune Disarm",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/6041?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Steel Weapon Chain",
+              "id": 6041
+            },
+            "enchantment_id": 37,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"

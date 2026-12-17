@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 51,
-    "experience": 48091,
+    "experience": 74270,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797389587000,
+    "last_login_timestamp": 1797481872000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -226,8 +226,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 47,
+          "display_string": "Durability 47 / 50"
         }
       },
       {
@@ -447,8 +447,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 40,
+          "display_string": "Durability 40 / 45"
         }
       },
       {
@@ -693,8 +693,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 71,
+          "display_string": "Durability 71 / 80"
         }
       },
       {
@@ -953,8 +953,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 49,
+          "display_string": "Durability 49 / 55"
         }
       },
       {
@@ -1083,8 +1083,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 39,
+          "display_string": "Durability 39 / 40"
         }
       },
       {
@@ -1207,8 +1207,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 24,
+          "display_string": "Durability 24 / 25"
         }
       },
       {
@@ -1315,8 +1315,8 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 25"
+          "value": 23,
+          "display_string": "Durability 23 / 25"
         }
       },
       {
@@ -1514,26 +1514,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3456?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3456
+          "id": 11122
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Dog Whistle",
+        "name": "Carrot on a Stick",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3456?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3456
+          "id": 11122
         },
         "item_class": {
           "key": {
@@ -1558,49 +1558,25 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "SHADOW_RESISTANCE",
-              "name": "Shadow Resistance"
-            },
-            "value": 5,
-            "display": {
-              "display_string": "+5 Shadow Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/9515?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Summon Tracking Hound",
-              "id": 9515
+              "name": "Mount Speed",
+              "id": 13587
             },
-            "description": "Use: Summons a tracking hound that will protect you for 3 min. (10 Min Cooldown)"
+            "description": "Equip: Increases mount speed by 3%."
           }
         ],
         "sell_price": {
-          "value": 2156,
+          "value": 9347,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "21",
-            "copper": "56"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 25,
-            "display_string": "Requires Level 25"
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true
@@ -1827,6 +1803,22 @@
           },
           "id": 274998
         },
+        "enchantments": [
+          {
+            "display_string": "Spellstone 2",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/13602?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Greater Spellstone",
+              "id": 13602
+            },
+            "enchantment_id": 8060,
+            "enchantment_slot": {
+              "id": 8
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
