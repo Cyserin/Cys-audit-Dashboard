@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797468909000,
+    "last_login_timestamp": 1797562726000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -482,8 +482,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -713,8 +713,8 @@
           }
         },
         "durability": {
-          "value": 67,
-          "display_string": "Durability 67 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -842,8 +842,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1007,8 +1007,8 @@
           }
         },
         "durability": {
-          "value": 51,
-          "display_string": "Durability 51 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1137,8 +1137,8 @@
           }
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1282,8 +1282,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1551,8 +1551,8 @@
           "display_string": "Shadowcraft Armor (1/8)"
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1939,9 +1939,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10258?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22269?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10258
+          "id": 22269
         },
         "enchantments": [
           {
@@ -1966,19 +1966,16 @@
         },
         "quantity": 1,
         "context": 1,
-        "bonus_list": [
-          12751
-        ],
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Adventurer's Cape of the Bandit",
+        "name": "Shadow Prowler's Cloak",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10258?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22269?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10258
+          "id": 22269
         },
         "item_class": {
           "key": {
@@ -1999,13 +1996,13 @@
           "name": "Back"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 39,
+          "value": 45,
           "display": {
-            "display_string": "39 Armor",
+            "display_string": "45 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2020,9 +2017,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 5,
+            "value": 16,
             "display": {
-              "display_string": "+5 Agility",
+              "display_string": "+16 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2036,9 +2033,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 11,
+            "value": 9,
             "display": {
-              "display_string": "+11 Stamina",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2046,38 +2043,21 @@
                 "a": 1
               }
             }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 12,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+12 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
           }
         ],
         "sell_price": {
-          "value": 12292,
+          "value": 17274,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "22",
-            "copper": "92"
+            "silver": "72",
+            "copper": "74"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "is_subclass_hidden": true
@@ -2104,6 +2084,36 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          },
+          {
+            "display_string": "Instant Poison VI (185 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Instant Poison VI",
+              "id": 8928
+            },
+            "enchantment_id": 625,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 185
           }
         ],
         "slot": {
@@ -2234,8 +2244,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2260,6 +2270,36 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          },
+          {
+            "display_string": "Deadly Poison IV (189 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Deadly Poison IV",
+              "id": 8985
+            },
+            "enchantment_id": 627,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 189
           }
         ],
         "slot": {
@@ -2388,8 +2428,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2502,8 +2542,8 @@
           }
         },
         "durability": {
-          "value": 133,
-          "display_string": "Durability 133 / 200"
+          "value": 200,
+          "display_string": "Durability 200 / 200"
         }
       }
     ],

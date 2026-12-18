@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797549680000,
+    "last_login_timestamp": 1797570053000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -123,26 +123,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11124?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/252605?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11124
+          "id": 252605
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Helm of Exile",
+        "name": "Black Dragonscale Helm",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11124?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/252605?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11124
+          "id": 252605
         },
         "item_class": {
           "key": {
@@ -163,13 +162,13 @@
           "name": "Head"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 266,
+          "value": 319,
           "display": {
-            "display_string": "266 Armor",
+            "display_string": "319 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -184,9 +183,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 18,
+            "value": 38,
             "display": {
-              "display_string": "+18 Intellect",
+              "display_string": "+38 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -200,9 +199,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 11,
+            "value": 21,
             "display": {
-              "display_string": "+11 Agility",
+              "display_string": "+21 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -213,13 +212,13 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 17,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+17 Spirit",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -230,12 +229,18 @@
           }
         ],
         "sell_price": {
-          "value": 17122,
+          "value": 31936,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "71",
-            "copper": "22"
+            "gold": "3",
+            "silver": "19",
+            "copper": "36"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "transmog": {
@@ -250,8 +255,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 85,
+          "display_string": "Durability 85 / 85"
         }
       },
       {

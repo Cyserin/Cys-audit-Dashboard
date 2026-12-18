@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797476205000,
+    "last_login_timestamp": 1797563621000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -131,9 +131,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11124?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226887?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11124
+          "id": 226887
         },
         "slot": {
           "type": "HEAD",
@@ -142,15 +142,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Helm of Exile",
+        "name": "Beastmaster's Cap",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11124?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226887?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11124
+          "id": 226887
         },
         "item_class": {
           "key": {
@@ -175,9 +175,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 266,
+          "value": 314,
           "display": {
-            "display_string": "266 Armor",
+            "display_string": "314 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -192,9 +192,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 18,
+            "value": 14,
             "display": {
-              "display_string": "+18 Intellect",
+              "display_string": "+14 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -208,9 +208,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 11,
+            "value": 23,
             "display": {
-              "display_string": "+11 Agility",
+              "display_string": "+23 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -221,13 +221,29 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 17,
+            "value": 23,
+            "display": {
+              "display_string": "+23 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+17 Spirit",
+              "display_string": "+10 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -237,14 +253,158 @@
             }
           }
         ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/27038?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Increased Pet Health +3%",
+              "id": 27038
+            },
+            "description": "Equip: Increases your pet's maximum health by 3%."
+          }
+        ],
         "sell_price": {
-          "value": 17122,
+          "value": 29312,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "71",
-            "copper": "22"
+            "gold": "2",
+            "silver": "93",
+            "copper": "12"
           }
+        },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Hunter",
+                "id": 3
+              }
+            ],
+            "display_string": "Classes: Hunter"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1669?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Beastmaster Armor",
+            "id": 1669
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226881?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Treads",
+                "id": 226881
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226886?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Tunic",
+                "id": 226886
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226883?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Gauntlets",
+                "id": 226883
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226887?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Cap",
+                "id": 226887
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226882?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Pants",
+                "id": 226882
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226884?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Mantle",
+                "id": 226884
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Waist",
+                "id": 226898
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226885?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beastmaster's Bindings",
+                "id": 226885
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: +40 Attack Power.",
+              "required_count": 6,
+              "is_active": true
+            }
+          ],
+          "display_string": "Beastmaster Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -258,8 +418,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 70"
+          "value": 49,
+          "display_string": "Durability 49 / 85"
         }
       },
       {
@@ -524,11 +684,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226904?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226886?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Chest",
-                "id": 226904
-              }
+                "name": "Beastmaster's Tunic",
+                "id": 226886
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -543,11 +704,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226901?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226887?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Helm",
-                "id": 226901
-              }
+                "name": "Beastmaster's Cap",
+                "id": 226887
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -572,12 +734,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Belt",
-                "id": 226888
-              },
-              "is_equipped": true
+                "name": "Beastmaster's Waist",
+                "id": 226898
+              }
             },
             {
               "item": {
@@ -617,7 +778,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Beastmaster Armor (6/8)"
+          "display_string": "Beastmaster Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -639,8 +800,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 70"
+          "value": 42,
+          "display_string": "Durability 42 / 70"
         }
       },
       {
@@ -703,26 +864,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226886?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16674
+          "id": 226886
         },
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Beaststalker's Tunic",
+        "name": "Beastmaster's Tunic",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16674?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226886?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16674
+          "id": 226886
         },
         "item_class": {
           "key": {
@@ -747,9 +908,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 370,
+          "value": 387,
           "display": {
-            "display_string": "370 Armor",
+            "display_string": "387 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -780,25 +941,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 21,
+            "value": 25,
             "display": {
-              "display_string": "+21 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Strength",
+              "display_string": "+25 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -825,13 +970,13 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 6,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spirit",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -841,259 +986,25 @@
             }
           }
         ],
-        "sell_price": {
-          "value": 34549,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "3",
-            "silver": "45",
-            "copper": "49"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
-          }
-        },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Beaststalker Armor",
-            "id": 186
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Belt",
-                "id": 16680
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Boots",
-                "id": 16675
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Bindings",
-                "id": 16681
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Cap",
-                "id": 16677
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Tunic",
-                "id": 16674
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/27225?namespace=static-1.60.1_70399-forever-us"
               },
-              "is_equipped": true
+              "name": "Increased Pet Armor +10%",
+              "id": 27225
             },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Pants",
-                "id": 16678
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Mantle",
-                "id": 16679
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Beaststalker's Gloves",
-                "id": 16676
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(2) Set: +8 All Resistances.",
-              "required_count": 2
-            },
-            {
-              "display_string": "(3) Set: +30 Attack Power.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-              "required_count": 5
-            },
-            {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
-            }
-          ],
-          "display_string": "Beaststalker Armor (1/8)"
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/279173?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Veteran Adventurer's Chestpiece",
-            "id": 279173
-          },
-          "display_string": "Transmogrified to:\nVeteran Adventurer's Chestpiece",
-          "item_modified_appearance_id": 310897
-        },
-        "durability": {
-          "value": 95,
-          "display_string": "Durability 95 / 120"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 226888
-        },
-        "slot": {
-          "type": "WAIST",
-          "name": "Waist"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Beastmaster's Belt",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/226888?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 226888
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Mail",
-          "id": 3
-        },
-        "inventory_type": {
-          "type": "WAIST",
-          "name": "Waist"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "armor": {
-          "value": 214,
-          "display": {
-            "display_string": "214 Armor",
-            "color": {
-              "r": 255,
-              "g": 255,
-              "b": 255,
-              "a": 1
-            }
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 16,
-            "display": {
-              "display_string": "+16 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 16,
-            "display": {
-              "display_string": "+16 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
+            "description": "Equip: Increases your pet's armor by 10%."
           }
         ],
         "sell_price": {
-          "value": 18691,
+          "value": 38763,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "86",
-            "copper": "91"
+            "gold": "3",
+            "silver": "87",
+            "copper": "63"
           }
         },
         "requirements": {
@@ -1132,11 +1043,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226904?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226886?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Chest",
-                "id": 226904
-              }
+                "name": "Beastmaster's Tunic",
+                "id": 226886
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1151,11 +1063,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226901?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226887?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Helm",
-                "id": 226901
-              }
+                "name": "Beastmaster's Cap",
+                "id": 226887
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1180,12 +1093,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Belt",
-                "id": 226888
-              },
-              "is_equipped": true
+                "name": "Beastmaster's Waist",
+                "id": 226898
+              }
             },
             {
               "item": {
@@ -1225,7 +1137,158 @@
               "is_active": true
             }
           ],
-          "display_string": "Beastmaster Armor (6/8)"
+          "display_string": "Beastmaster Armor (7/8)"
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/279173?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Veteran Adventurer's Chestpiece",
+            "id": 279173
+          },
+          "display_string": "Transmogrified to:\nVeteran Adventurer's Chestpiece",
+          "item_modified_appearance_id": 310897
+        },
+        "durability": {
+          "value": 88,
+          "display_string": "Durability 88 / 140"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/272397?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 272397
+        },
+        "slot": {
+          "type": "WAIST",
+          "name": "Waist"
+        },
+        "quantity": 1,
+        "context": 14,
+        "quality": {
+          "type": "EPIC",
+          "name": "Epic"
+        },
+        "name": "Ranger's Belt",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272397?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 272397
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Mail",
+          "id": 3
+        },
+        "inventory_type": {
+          "type": "WAIST",
+          "name": "Waist"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 217,
+          "display": {
+            "display_string": "217 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 14,
+            "display": {
+              "display_string": "+14 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 24,
+            "display": {
+              "display_string": "+24 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 50000,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "5",
+            "silver": "0",
+            "copper": "0"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Hunter",
+                "id": 3
+              }
+            ],
+            "display_string": "Classes: Hunter"
+          }
         },
         "transmog": {
           "item": {
@@ -1239,8 +1302,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 40"
+          "value": 32,
+          "display_string": "Durability 32 / 50"
         }
       },
       {
@@ -1396,11 +1459,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226904?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226886?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Chest",
-                "id": 226904
-              }
+                "name": "Beastmaster's Tunic",
+                "id": 226886
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1415,11 +1479,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226901?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226887?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Helm",
-                "id": 226901
-              }
+                "name": "Beastmaster's Cap",
+                "id": 226887
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1444,12 +1509,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Belt",
-                "id": 226888
-              },
-              "is_equipped": true
+                "name": "Beastmaster's Waist",
+                "id": 226898
+              }
             },
             {
               "item": {
@@ -1489,7 +1553,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Beastmaster Armor (6/8)"
+          "display_string": "Beastmaster Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -1503,8 +1567,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 90"
+          "value": 54,
+          "display_string": "Durability 54 / 90"
         }
       },
       {
@@ -1672,11 +1736,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226904?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226886?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Chest",
-                "id": 226904
-              }
+                "name": "Beastmaster's Tunic",
+                "id": 226886
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1691,11 +1756,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226901?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226887?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Helm",
-                "id": 226901
-              }
+                "name": "Beastmaster's Cap",
+                "id": 226887
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1720,12 +1786,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Belt",
-                "id": 226888
-              },
-              "is_equipped": true
+                "name": "Beastmaster's Waist",
+                "id": 226898
+              }
             },
             {
               "item": {
@@ -1765,7 +1830,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Beastmaster Armor (6/8)"
+          "display_string": "Beastmaster Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -1779,8 +1844,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 70"
+          "value": 41,
+          "display_string": "Durability 41 / 70"
         }
       },
       {
@@ -1953,11 +2018,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226904?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226886?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Chest",
-                "id": 226904
-              }
+                "name": "Beastmaster's Tunic",
+                "id": 226886
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1972,11 +2038,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226901?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226887?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Helm",
-                "id": 226901
-              }
+                "name": "Beastmaster's Cap",
+                "id": 226887
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2001,12 +2068,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Belt",
-                "id": 226888
-              },
-              "is_equipped": true
+                "name": "Beastmaster's Waist",
+                "id": 226898
+              }
             },
             {
               "item": {
@@ -2046,7 +2112,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Beastmaster Armor (6/8)"
+          "display_string": "Beastmaster Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -2060,8 +2126,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 40"
+          "value": 25,
+          "display_string": "Durability 25 / 40"
         }
       },
       {
@@ -2229,11 +2295,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226904?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226886?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Chest",
-                "id": 226904
-              }
+                "name": "Beastmaster's Tunic",
+                "id": 226886
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2248,11 +2315,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226901?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226887?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Helm",
-                "id": 226901
-              }
+                "name": "Beastmaster's Cap",
+                "id": 226887
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2277,12 +2345,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Beastmaster's Belt",
-                "id": 226888
-              },
-              "is_equipped": true
+                "name": "Beastmaster's Waist",
+                "id": 226898
+              }
             },
             {
               "item": {
@@ -2322,7 +2389,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Beastmaster Armor (6/8)"
+          "display_string": "Beastmaster Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -2336,8 +2403,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 50"
+          "value": 34,
+          "display_string": "Durability 34 / 50"
         }
       },
       {
@@ -2573,26 +2640,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/280074?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 280074
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Seal of the Dawn",
+        "name": "Scalding Flamehoof",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280074?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 280074
         },
         "item_class": {
           "key": {
@@ -2616,19 +2683,117 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 4,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+4 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1309551?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Seal of the Dawn",
-              "id": 23930
+              "name": "Scalding Flamehoof",
+              "id": 1309551
             },
-            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Use: Increases Fire damage taken by 14% and movement speed by 14% for 20 sec. (5 Min Cooldown)"
           }
         ],
+        "sell_price": {
+          "value": 21120,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "11",
+            "copper": "20"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 57,
+            "display_string": "Requires Level 57"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2835,26 +3000,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280029?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/279910?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280029
+          "id": 279910
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Cinderedge Crescent",
+        "name": "Beastslayer's Trident",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280029?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/279910?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280029
+          "id": 279910
         },
         "item_class": {
           "key": {
@@ -2865,14 +3030,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Axe",
-          "id": 0
+          "name": "Polearm",
+          "id": 6
         },
         "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
+          "type": "TWOHWEAPON",
+          "name": "Two-Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -2880,169 +3045,21 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 69,
-            "max_value": 129,
-            "display_string": "69 - 129 Damage",
+            "min_value": 140,
+            "max_value": 210,
+            "display_string": "140 - 210 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2400,
-            "display_string": "Speed 2.40"
+            "value": 3300,
+            "display_string": "Speed 3.30"
           },
           "dps": {
-            "value": 41.25,
-            "display_string": "(41.3 damage per second)"
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 14,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+14 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 58636,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "5",
-            "silver": "86",
-            "copper": "36"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
-          }
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Eater of the Dead",
-            "id": 10805
-          },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
-        },
-        "durability": {
-          "value": 77,
-          "display_string": "Durability 77 / 90"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18737?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 18737
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Bone Slicing Hatchet",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18737?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 18737
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Axe",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 48,
-            "max_value": 90,
-            "display_string": "48 - 90 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
-            }
-          },
-          "attack_speed": {
-            "value": 1700,
-            "display_string": "Speed 1.70"
-          },
-          "dps": {
-            "value": 40.588234,
-            "display_string": "(40.6 damage per second)"
+            "value": 53.0303,
+            "display_string": "(53.0 damage per second)"
           }
         },
         "stats": [
@@ -3051,9 +3068,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 13,
+            "value": 26,
             "display": {
-              "display_string": "+13 Agility",
+              "display_string": "+26 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -3064,29 +3081,30 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 5,
-            "display": {
-              "display_string": "+5 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "BONUS_STAT_ATTACK_POWER_VS_UNDEAD,",
-              "name": "Attack Power Vs Undead"
-            },
-            "value": 9,
+            "value": 16,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Attack Power Vs Undead",
+              "display_string": "+16 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_ATTACK_POWER_VS_BEAST,",
+              "name": "Attack Power Vs Beasts"
+            },
+            "value": 33,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+33 Attack Power Vs Beasts",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3097,34 +3115,28 @@
           }
         ],
         "sell_price": {
-          "value": 54840,
+          "value": 68297,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "5",
-            "silver": "48",
-            "copper": "40"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 57,
-            "display_string": "Requires Level 57"
+            "gold": "6",
+            "silver": "82",
+            "copper": "97"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/280059?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Eater of the Dead",
-            "id": 10805
+            "name": "Tuskblade Halberd",
+            "id": 280059
           },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
+          "display_string": "Transmogrified to:\nTuskblade Halberd",
+          "item_modified_appearance_id": 311399
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 90"
+          "value": 70,
+          "display_string": "Durability 70 / 100"
         }
       },
       {
@@ -3279,17 +3291,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/280059?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Eater of the Dead",
-            "id": 10805
+            "name": "Tuskblade Halberd",
+            "id": 280059
           },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
+          "display_string": "Transmogrified to:\nTuskblade Halberd",
+          "item_modified_appearance_id": 311399
         },
         "durability": {
-          "value": 67,
-          "display_string": "Durability 67 / 75"
+          "value": 37,
+          "display_string": "Durability 37 / 75"
         }
       },
       {
@@ -3364,113 +3376,6 @@
       {
         "item_set": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Beaststalker Armor",
-          "id": 186
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Belt",
-              "id": 16680
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Boots",
-              "id": 16675
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Bindings",
-              "id": 16681
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Cap",
-              "id": 16677
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Tunic",
-              "id": 16674
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Pants",
-              "id": 16678
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Mantle",
-              "id": 16679
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Beaststalker's Gloves",
-              "id": 16676
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +8 All Resistances.",
-            "required_count": 2
-          },
-          {
-            "display_string": "(3) Set: +30 Attack Power.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-            "required_count": 6
-          }
-        ],
-        "display_string": "Beaststalker Armor (1/8)"
-      },
-      {
-        "item_set": {
-          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item-set/1669?namespace=static-1.60.1_70399-forever-us"
           },
           "name": "Beastmaster Armor",
@@ -3490,11 +3395,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226904?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226886?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Beastmaster's Chest",
-              "id": 226904
-            }
+              "name": "Beastmaster's Tunic",
+              "id": 226886
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3509,11 +3415,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226901?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226887?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Beastmaster's Helm",
-              "id": 226901
-            }
+              "name": "Beastmaster's Cap",
+              "id": 226887
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3538,12 +3445,11 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226888?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226898?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Beastmaster's Belt",
-              "id": 226888
-            },
-            "is_equipped": true
+              "name": "Beastmaster's Waist",
+              "id": 226898
+            }
           },
           {
             "item": {
@@ -3583,7 +3489,7 @@
             "is_active": true
           }
         ],
-        "display_string": "Beastmaster Armor (6/8)"
+        "display_string": "Beastmaster Armor (7/8)"
       }
     ]
   }

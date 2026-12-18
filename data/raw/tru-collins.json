@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 55,
-    "experience": 16157,
+    "experience": 122365,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797537346000,
+    "last_login_timestamp": 1797563491000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -254,8 +254,8 @@
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1016,26 +1016,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20641?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11822?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20641
+          "id": 11822
         },
         "slot": {
           "type": "FEET",
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Southsea Mojo Boots",
+        "name": "Omnicast Boots",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20641?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11822?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20641
+          "id": 11822
         },
         "item_class": {
           "key": {
@@ -1060,9 +1060,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 41,
+          "value": 58,
           "display": {
-            "display_string": "41 Armor",
+            "display_string": "58 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1077,9 +1077,25 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 11,
+            "value": 12,
             "display": {
-              "display_string": "+11 Intellect",
+              "display_string": "+12 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1093,10 +1109,10 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 8,
+            "value": 20,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spell Power",
+              "display_string": "+20 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1107,17 +1123,23 @@
           }
         ],
         "sell_price": {
-          "value": 4829,
+          "value": 14211,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "48",
-            "copper": "29"
+            "gold": "1",
+            "silver": "42",
+            "copper": "11"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 54,
+            "display_string": "Requires Level 54"
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1861,26 +1883,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274641?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19990?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274641
+          "id": 19990
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Theka's Last Breath",
+        "name": "Blessed Prayer Beads",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274641?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19990?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274641
+          "id": 19990
         },
         "item_class": {
           "key": {
@@ -1904,17 +1926,50 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
-            "value": 6,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Mana Regeneration per 5 sec",
+              "display_string": "+4 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 11,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+11 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Shadow Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1928,29 +1983,38 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1294617?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/24354?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Theka's Last Breath",
-              "id": 1294617
+              "name": "Prayer Beads Blessing",
+              "id": 24354
             },
-            "description": "Use: Transform all enemies within 10 yds into scarabs, slowing movement speed by 45% for 10 sec. Qiraji and Silithid targets are stunned for 5 sec. (7 Min Cooldown)"
+            "description": "Use: Heal your target for 583 to 713. Usable while Silenced. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 8862,
+          "value": 12722,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "88",
-            "copper": "62"
+            "gold": "1",
+            "silver": "27",
+            "copper": "22"
           }
         },
         "requirements": {
-          "level": {
-            "value": 42,
-            "display_string": "Requires Level 42"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Priest",
+                "id": 5
+              }
+            ],
+            "display_string": "Classes: Priest"
           }
         },
+        "description": "A friend in need is a friend without beads.",
         "is_subclass_hidden": true
       },
       {
@@ -2100,26 +2164,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/17743?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11923?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17743
+          "id": 11923
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Resurgence Rod",
+        "name": "The Hammer of Grace",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/17743?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11923?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17743
+          "id": 11923
         },
         "item_class": {
           "key": {
@@ -2130,14 +2194,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/10?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Staff",
-          "id": 10
+          "name": "Mace",
+          "id": 4
         },
         "inventory_type": {
-          "type": "TWOHWEAPON",
-          "name": "Two-Hand"
+          "type": "WEAPONMAINHAND",
+          "name": "Main Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -2145,33 +2209,127 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 103,
-            "max_value": 156,
-            "display_string": "103 - 156 Damage",
+            "min_value": 47,
+            "max_value": 88,
+            "display_string": "47 - 88 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3800,
-            "display_string": "Speed 3.80"
+            "value": 2700,
+            "display_string": "Speed 2.70"
           },
           "dps": {
-            "value": 34.078945,
-            "display_string": "(34.1 damage per second)"
+            "value": 25,
+            "display_string": "(25 damage per second)"
           }
+        },
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1300890?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Grace of the Seven",
+              "id": 1300890
+            },
+            "description": "Equip: Dying heals all party members within 40 yds for 1,082 to 1,270."
+          }
+        ],
+        "sell_price": {
+          "value": 42563,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "4",
+            "silver": "25",
+            "copper": "63"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 52,
+            "display_string": "Requires Level 52"
+          }
+        },
+        "durability": {
+          "value": 90,
+          "display_string": "Durability 90 / 90"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/11262?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11262
+        },
+        "slot": {
+          "type": "OFF_HAND",
+          "name": "Off Hand"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Orb of Lorica",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11262?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11262
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "HOLDABLE",
+          "name": "Held In Off-hand"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "stats": [
           {
             "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 11,
+            "value": 10,
+            "display": {
+              "display_string": "+10 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Mana Regeneration per 5 sec",
+              "display_string": "+6 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2182,13 +2340,13 @@
           },
           {
             "type": {
-              "type": "HEALTH_REGEN",
-              "name": "Health Per 5 Sec."
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
             },
-            "value": 11,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Health Per 5 Sec.",
+              "display_string": "+18 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2199,18 +2357,15 @@
           }
         ],
         "sell_price": {
-          "value": 42142,
+          "value": 7201,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "4",
-            "silver": "21",
-            "copper": "42"
+            "gold": "0",
+            "silver": "72",
+            "copper": "1"
           }
         },
-        "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
-        }
+        "is_subclass_hidden": true
       },
       {
         "item": {
