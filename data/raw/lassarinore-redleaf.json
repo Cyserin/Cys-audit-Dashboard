@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 33,
-    "experience": 12511,
+    "experience": 26399,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797546105000,
+    "last_login_timestamp": 1797577118000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/specializations?namespace=profile-forever-us"
     },
@@ -120,6 +120,99 @@
       "slug": "lassarinore-redleaf"
     },
     "equipped_items": [
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/281290?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 281290
+        },
+        "slot": {
+          "type": "NECK",
+          "name": "Neck"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Replica Crescent Necklace",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/281290?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 281290
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "NECK",
+          "name": "Neck"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 3,
+            "display": {
+              "display_string": "+3 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 3,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+3 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 1273,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "12",
+            "copper": "73"
+          }
+        },
+        "description": "A cheap imitation of a sentimental necklace. With the original returned, this gift has been given meaning of its own.",
+        "is_subclass_hidden": true
+      },
       {
         "item": {
           "key": {
@@ -189,8 +282,8 @@
           }
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 44,
+          "display_string": "Durability 44 / 45"
         }
       },
       {
@@ -379,8 +472,8 @@
           }
         },
         "durability": {
-          "value": 76,
-          "display_string": "Durability 76 / 85"
+          "value": 82,
+          "display_string": "Durability 82 / 85"
         }
       },
       {
@@ -490,8 +583,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -613,8 +706,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 65"
+          "value": 63,
+          "display_string": "Durability 63 / 65"
         }
       },
       {
@@ -770,9 +863,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3202?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/3802?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3202
+          "id": 3802
         },
         "slot": {
           "type": "WRIST",
@@ -780,15 +873,15 @@
         },
         "quantity": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "POOR",
+          "name": "Poor"
         },
-        "name": "Forest Leather Bracers",
+        "name": "Hardened Leather Bracers",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3202?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/3802?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3202
+          "id": 3802
         },
         "item_class": {
           "key": {
@@ -808,14 +901,10 @@
           "type": "WRIST",
           "name": "Wrist"
         },
-        "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
-        },
         "armor": {
-          "value": 37,
+          "value": 39,
           "display": {
-            "display_string": "37 Armor",
+            "display_string": "39 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -824,42 +913,24 @@
             }
           }
         },
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 5,
-            "display": {
-              "display_string": "+5 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
         "sell_price": {
-          "value": 584,
+          "value": 627,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "5",
-            "copper": "84"
+            "silver": "6",
+            "copper": "27"
           }
         },
         "requirements": {
           "level": {
-            "value": 19,
-            "display_string": "Requires Level 19"
+            "value": 29,
+            "display_string": "Requires Level 29"
           }
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 25"
+          "value": 28,
+          "display_string": "Durability 28 / 30"
         }
       },
       {
@@ -1006,8 +1077,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1201,9 +1272,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/4447?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/4719?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4447
+          "id": 4719
         },
         "slot": {
           "type": "BACK",
@@ -1214,12 +1285,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Cloak of Night",
+        "name": "Nightsky Cloak",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/4447?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/4719?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4447
+          "id": 4719
         },
         "item_class": {
           "key": {
@@ -1244,9 +1315,9 @@
           "name": "Binds when equipped"
         },
         "armor": {
-          "value": 21,
+          "value": 22,
           "display": {
-            "display_string": "21 Armor",
+            "display_string": "22 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1258,12 +1329,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 6,
+            "value": 2,
             "display": {
-              "display_string": "+6 Agility",
+              "display_string": "+2 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1271,103 +1342,16 @@
                 "a": 1
               }
             }
-          }
-        ],
-        "sell_price": {
-          "value": 901,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "9",
-            "copper": "1"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 23,
-            "display_string": "Requires Level 23"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3184?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3184
-        },
-        "slot": {
-          "type": "MAIN_HAND",
-          "name": "Main Hand"
-        },
-        "quantity": 1,
-        "context": 0,
-        "bonus_list": [
-          12733
-        ],
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Hook Dagger of Power",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3184?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 3184
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Dagger",
-          "id": 15
-        },
-        "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
-        },
-        "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 10,
-            "max_value": 20,
-            "display_string": "10 - 20 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
-            }
-          },
-          "attack_speed": {
-            "value": 1500,
-            "display_string": "Speed 1.50"
-          },
-          "dps": {
-            "value": 9.999999,
-            "display_string": "(10.0 damage per second)"
-          }
-        },
-        "stats": [
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
             "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Attack Power",
+              "display_string": "+6 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1378,23 +1362,101 @@
           }
         ],
         "sell_price": {
-          "value": 1394,
+          "value": 1676,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "13",
-            "copper": "94"
+            "silver": "16",
+            "copper": "76"
           }
         },
         "requirements": {
           "level": {
-            "value": 15,
-            "display_string": "Requires Level 15"
+            "value": 27,
+            "display_string": "Requires Level 27"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/923?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 923
+        },
+        "slot": {
+          "type": "MAIN_HAND",
+          "name": "Main Hand"
+        },
+        "quantity": 1,
+        "context": 14,
+        "quality": {
+          "type": "COMMON",
+          "name": "Common"
+        },
+        "name": "Longsword",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/923?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 923
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Weapon",
+          "id": 2
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Sword",
+          "id": 7
+        },
+        "inventory_type": {
+          "type": "WEAPONMAINHAND",
+          "name": "Main Hand"
+        },
+        "weapon": {
+          "damage": {
+            "min_value": 19,
+            "max_value": 37,
+            "display_string": "19 - 37 Damage",
+            "damage_class": {
+              "type": "PHYSICAL",
+              "name": "Physical"
+            }
+          },
+          "attack_speed": {
+            "value": 2300,
+            "display_string": "Speed 2.30"
+          },
+          "dps": {
+            "value": 12.173912,
+            "display_string": "(12.2 damage per second)"
+          }
+        },
+        "sell_price": {
+          "value": 1748,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "17",
+            "copper": "48"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 21,
+            "display_string": "Requires Level 21"
           }
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 40"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -1474,8 +1536,8 @@
           }
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1576,8 +1638,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 65"
+          "value": 63,
+          "display_string": "Durability 63 / 65"
         }
       },
       {

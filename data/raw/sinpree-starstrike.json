@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797570053000,
+    "last_login_timestamp": 1797571331000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -255,8 +255,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 85"
+          "value": 55,
+          "display_string": "Durability 55 / 85"
         }
       },
       {
@@ -469,8 +469,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 38,
+          "display_string": "Durability 38 / 60"
         }
       },
       {
@@ -644,8 +644,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 65,
+          "display_string": "Durability 65 / 100"
         }
       },
       {
@@ -751,8 +751,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 24,
+          "display_string": "Durability 24 / 35"
         }
       },
       {
@@ -919,8 +919,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 50,
+          "display_string": "Durability 50 / 75"
         }
       },
       {
@@ -1042,8 +1042,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 30,
+          "display_string": "Durability 30 / 45"
         }
       },
       {
@@ -1174,8 +1174,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 23,
+          "display_string": "Durability 23 / 35"
         }
       },
       {
@@ -1342,8 +1342,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 24,
+          "display_string": "Durability 24 / 35"
         }
       },
       {
@@ -1531,9 +1531,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19991?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19991
+          "id": 11122
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1542,15 +1542,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Devilsaur Eye",
+        "name": "Carrot on a Stick",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19991?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19991
+          "id": 11122
         },
         "item_class": {
           "key": {
@@ -1574,59 +1574,26 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 16,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+16 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24352?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devilsaur Glare",
-              "id": 24352
+              "name": "Mount Speed",
+              "id": 13587
             },
-            "description": "Use: Your next melee or ranged attack within 10 sec will Root the target for 2.5 sec. The duration of this effect is doubled if the target was moving. Only works against Beasts. (5 Min Cooldown)"
+            "description": "Equip: Increases mount speed by 3%."
           }
         ],
         "sell_price": {
-          "value": 12722,
+          "value": 9347,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
-          }
-        },
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Hunter",
-                "id": 3
-              }
-            ],
-            "display_string": "Classes: Hunter"
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true
@@ -1951,8 +1918,8 @@
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 85"
+          "value": 56,
+          "display_string": "Durability 56 / 85"
         }
       },
       {
@@ -2069,8 +2036,8 @@
           }
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 50,
+          "display_string": "Durability 50 / 75"
         }
       },
       {
@@ -2133,9 +2100,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/2512?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/3030?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 2512
+          "id": 3030
         },
         "slot": {
           "type": "AMMO",
@@ -2145,12 +2112,12 @@
           "type": "COMMON",
           "name": "Common"
         },
-        "name": "Rough Arrow",
+        "name": "Razor Arrow",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/2512?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/3030?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 2512
+          "id": 3030
         },
         "item_class": {
           "key": {
@@ -2172,13 +2139,19 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 1,
-            "max_value": 2,
-            "display_string": "Adds 1.5 damage per second",
+            "min_value": 7,
+            "max_value": 8,
+            "display_string": "Adds 7.5 damage per second",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 25,
+            "display_string": "Requires Level 25"
           }
         }
       }
