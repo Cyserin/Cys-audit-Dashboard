@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797563284000,
+    "last_login_timestamp": 1797621189000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -2542,26 +2542,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12548?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/279512?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12548
+          "id": 279512
         },
         "slot": {
           "type": "FINGER_1",
           "name": "Ring 1"
         },
         "quantity": 1,
-        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Magni's Will",
+        "name": "Ring of Feral Hunger",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12548?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/279512?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12548
+          "id": 279512
         },
         "item_class": {
           "key": {
@@ -2585,15 +2584,32 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
         "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 7,
+            "value": 13,
             "display": {
-              "display_string": "+7 Strength",
+              "display_string": "+13 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2607,9 +2623,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 8,
+            "value": 12,
             "display": {
-              "display_string": "+8 Stamina",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2620,13 +2636,13 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 14,
+            "value": 13,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+13 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2637,12 +2653,18 @@
           }
         ],
         "sell_price": {
-          "value": 19896,
+          "value": 32974,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "98",
-            "copper": "96"
+            "gold": "3",
+            "silver": "29",
+            "copper": "74"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -3112,21 +3134,6 @@
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
-            }
-          },
-          {
-            "display_string": "Wizard Oil",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/20750?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wizard Oil",
-              "id": 20750
-            },
-            "enchantment_id": 2627,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
             }
           }
         ],

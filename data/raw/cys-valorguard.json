@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797598155000,
+    "last_login_timestamp": 1797617347000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -1550,9 +1550,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 11122
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1561,15 +1561,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Blackhand's Breadth",
+        "name": "Carrot on a Stick",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 11122
         },
         "item_class": {
           "key": {
@@ -1598,31 +1598,21 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Increased Critical 1 - Melee and Ranged",
-              "id": 1318954
+              "name": "Mount Speed",
+              "id": 13587
             },
-            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
-          },
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Blackhand's Breadth",
-              "id": 1318944
-            },
-            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+            "description": "Equip: Increases mount speed by 3%."
           }
         ],
         "sell_price": {
-          "value": 23033,
+          "value": 9347,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true

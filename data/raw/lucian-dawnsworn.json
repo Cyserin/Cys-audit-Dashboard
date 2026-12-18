@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797580811000,
+    "last_login_timestamp": 1797616096000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -417,8 +417,8 @@
           "item_modified_appearance_id": 159468
         },
         "durability": {
-          "value": 98,
-          "display_string": "Durability 98 / 100"
+          "value": 86,
+          "display_string": "Durability 86 / 100"
         }
       },
       {
@@ -837,8 +837,8 @@
           "second_item_modified_appearance_id": 308363
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 80"
+          "value": 69,
+          "display_string": "Durability 69 / 80"
         }
       },
       {
@@ -1076,8 +1076,8 @@
           "item_modified_appearance_id": 162313
         },
         "durability": {
-          "value": 122,
-          "display_string": "Durability 122 / 135"
+          "value": 99,
+          "display_string": "Durability 99 / 135"
         }
       },
       {
@@ -1382,8 +1382,8 @@
           "item_modified_appearance_id": 223461
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 45"
+          "value": 35,
+          "display_string": "Durability 35 / 45"
         }
       },
       {
@@ -1557,8 +1557,8 @@
           "item_modified_appearance_id": 304932
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 65"
+          "value": 50,
+          "display_string": "Durability 50 / 65"
         }
       },
       {
@@ -1702,8 +1702,8 @@
           "item_modified_appearance_id": 161906
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 55"
+          "value": 42,
+          "display_string": "Durability 42 / 55"
         }
       },
       {
@@ -1876,8 +1876,8 @@
           "item_modified_appearance_id": 104604
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 40"
+          "value": 32,
+          "display_string": "Durability 32 / 40"
         }
       },
       {
@@ -2151,8 +2151,8 @@
           "item_modified_appearance_id": 308489
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 45"
+          "value": 38,
+          "display_string": "Durability 38 / 45"
         }
       },
       {
@@ -2856,6 +2856,21 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Lesser Mana Oil",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/20747?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Lesser Mana Oil",
+              "id": 20747
+            },
+            "enchantment_id": 2625,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
           }
         ],
         "slot": {
@@ -2978,8 +2993,8 @@
           "item_modified_appearance_id": 160907
         },
         "durability": {
-          "value": 89,
-          "display_string": "Durability 89 / 90"
+          "value": 78,
+          "display_string": "Durability 78 / 90"
         }
       },
       {
@@ -3146,26 +3161,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/272436?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22400?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272436
+          "id": 22400
         },
         "slot": {
           "type": "RANGED",
           "name": "Ranged"
         },
         "quantity": 1,
-        "context": 14,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Libram of Economy",
+        "name": "Libram of Truth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/272436?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22400?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272436
+          "id": 22400
         },
         "item_class": {
           "key": {
@@ -3193,27 +3208,27 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1291089?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/27850?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Holy Light Mana Cost Reduction",
-              "id": 1291089
+              "name": "Purify and Cleanse Cost Reduced",
+              "id": 27850
             },
-            "description": "Equip: Reduces the Mana cost of your Holy Light ability by 5%."
+            "description": "Equip: Reduces the Mana cost of Purify and Cleanse by 10%."
           }
         ],
         "sell_price": {
-          "value": 13067,
+          "value": 12769,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "30",
-            "copper": "67"
+            "silver": "27",
+            "copper": "69"
           }
         },
         "requirements": {
           "level": {
-            "value": 60,
-            "display_string": "Requires Level 60"
+            "value": 52,
+            "display_string": "Requires Level 52"
           }
         }
       },

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T14:58:51.779Z",
+  "updated": "2026-12-18T20:29:56.726Z",
   "region": "us",
-  "raidAvg": 59.7,
+  "raidAvg": 59.6,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -11,7 +11,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797568731000,
+      "lastLogin": 1797616219000,
       "avgIlvl": 62.4,
       "lowest": {
         "slot": "HANDS",
@@ -179,8 +179,8 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797598155000,
-      "avgIlvl": 56.4,
+      "lastLogin": 1797617347000,
+      "avgIlvl": 55.6,
       "lowest": {
         "slot": "TRINKET_2",
         "ilvl": 1,
@@ -294,10 +294,10 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Blackhand's Breadth",
-          "id": 13965,
-          "quality": "RARE",
-          "ilvl": 63,
+          "name": "Carrot on a Stick",
+          "id": 11122,
+          "quality": "UNCOMMON",
+          "ilvl": 50,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -549,15 +549,17 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797563284000,
-      "avgIlvl": 62.6,
+      "lastLogin": 1797621189000,
+      "avgIlvl": 62.8,
       "lowest": {
         "slot": "HANDS",
         "ilvl": 55,
         "name": "Soulforge Gauntlets"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [],
+      "unknownIlvlSlots": [
+        "FINGER_1"
+      ],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
@@ -647,10 +649,10 @@
           "inventoryType": "HAND"
         },
         "FINGER_1": {
-          "name": "Magni's Will",
-          "id": 12548,
-          "quality": "RARE",
-          "ilvl": 60,
+          "name": "Ring of Feral Hunger",
+          "id": 279512,
+          "quality": "EPIC",
+          "ilvl": null,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
@@ -712,8 +714,8 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797580811000,
-      "avgIlvl": 60.9,
+      "lastLogin": 1797616096000,
+      "avgIlvl": 60.4,
       "lowest": {
         "slot": "FEET",
         "ilvl": 50,
@@ -865,10 +867,10 @@
           "inventoryType": "HOLDABLE"
         },
         "RANGED": {
-          "name": "Libram of Economy",
-          "id": 272436,
+          "name": "Libram of Truth",
+          "id": 22400,
           "quality": "RARE",
-          "ilvl": 65,
+          "ilvl": 57,
           "enchanted": false,
           "inventoryType": "RELIC"
         },
@@ -3498,8 +3500,8 @@
       "class": "Priest",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797577786000,
-      "avgIlvl": 47.6,
+      "lastLogin": 1797625032000,
+      "avgIlvl": 48.5,
       "lowest": {
         "slot": "FINGER_2",
         "ilvl": 32,
@@ -3511,24 +3513,25 @@
         "HEAD",
         "SHOULDER",
         "BACK",
-        "LEGS",
+        "CHEST",
+        "HANDS",
         "FEET",
         "MAIN_HAND"
       ],
       "slots": {
         "HEAD": {
-          "name": "Bad Hat",
-          "id": 260212,
+          "name": "Eye of Theradras",
+          "id": 17715,
           "quality": "RARE",
-          "ilvl": 56,
+          "ilvl": 54,
           "enchanted": false,
           "inventoryType": "HEAD"
         },
         "NECK": {
-          "name": "Dragon's Eye",
-          "id": 10829,
+          "name": "Talvash's Enhancing Necklace",
+          "id": 7673,
           "quality": "RARE",
-          "ilvl": 56,
+          "ilvl": 47,
           "enchanted": false,
           "inventoryType": "NECK"
         },
@@ -3549,11 +3552,11 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Grimlok's Tribal Vestments",
-          "id": 9415,
+          "name": "Vestments of the Atal'ai Prophet",
+          "id": 10806,
           "quality": "RARE",
-          "ilvl": 47,
-          "enchanted": true,
+          "ilvl": 55,
+          "enchanted": false,
           "inventoryType": "CHEST"
         },
         "WAIST": {
@@ -3565,11 +3568,11 @@
           "inventoryType": "WAIST"
         },
         "LEGS": {
-          "name": "Bolder'ok Loincloth",
-          "id": 275023,
+          "name": "Shadecaster's Leggings",
+          "id": 274999,
           "quality": "RARE",
-          "ilvl": 44,
-          "enchanted": false,
+          "ilvl": 45,
+          "enchanted": true,
           "inventoryType": "LEGS"
         },
         "FEET": {
@@ -3589,17 +3592,17 @@
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Stormcloth Gloves",
-          "id": 10011,
+          "name": "Red Mageweave Gloves",
+          "id": 10018,
           "quality": "UNCOMMON",
-          "ilvl": 44,
-          "enchanted": true,
+          "ilvl": 45,
+          "enchanted": false,
           "inventoryType": "HAND"
         },
         "FINGER_1": {
-          "name": "Archaedic Stone of the Physician",
-          "id": 11118,
-          "quality": "RARE",
+          "name": "Woodseed Hoop",
+          "id": 17768,
+          "quality": "UNCOMMON",
           "ilvl": 47,
           "enchanted": false,
           "inventoryType": "FINGER"
@@ -3613,6 +3616,14 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
+          "name": "Chained Essence of Eranikus",
+          "id": 10455,
+          "quality": "UNCOMMON",
+          "ilvl": 60,
+          "enchanted": false,
+          "inventoryType": "TRINKET"
+        },
+        "TRINKET_2": {
           "name": "Cleansed Vilebranch Icon",
           "id": 270276,
           "quality": "UNCOMMON",
@@ -3620,43 +3631,35 @@
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
-        "TRINKET_2": {
-          "name": "Carrot on a Stick",
-          "id": 11122,
-          "quality": "UNCOMMON",
-          "ilvl": 50,
-          "enchanted": false,
-          "inventoryType": "TRINKET"
-        },
         "BACK": {
-          "name": "Featherskin Cape",
-          "id": 10843,
+          "name": "Nightfall Drape",
+          "id": 12465,
           "quality": "RARE",
-          "ilvl": 54,
+          "ilvl": 53,
           "enchanted": false,
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
-          "name": "The Hammer of Grace",
-          "id": 11923,
+          "name": "Galgann's Firehammer",
+          "id": 9419,
           "quality": "RARE",
-          "ilvl": 57,
+          "ilvl": 46,
           "enchanted": false,
           "inventoryType": "WEAPONMAINHAND"
         },
         "OFF_HAND": {
-          "name": "Orb of Lorica",
-          "id": 11262,
-          "quality": "RARE",
-          "ilvl": 44,
+          "name": "Gryphon Rider's Crop",
+          "id": 270112,
+          "quality": "UNCOMMON",
+          "ilvl": 53,
           "enchanted": false,
           "inventoryType": "HOLDABLE"
         },
         "RANGED": {
-          "name": "White Obsidian Wand",
-          "id": 274425,
+          "name": "Woestave",
+          "id": 20082,
           "quality": "RARE",
-          "ilvl": 44,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "RANGEDRIGHT"
         },
@@ -4341,7 +4344,7 @@
       "class": "Warlock",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797522312000,
+      "lastLogin": 1797609796000,
       "avgIlvl": 18.7,
       "lowest": {
         "slot": "HANDS",
@@ -4478,7 +4481,7 @@
       "class": "Warlock",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797481872000,
+      "lastLogin": 1797621511000,
       "avgIlvl": 43.8,
       "lowest": {
         "slot": "FEET",
