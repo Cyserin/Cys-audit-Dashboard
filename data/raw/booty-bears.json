@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797639336000,
+    "last_login_timestamp": 1797658971000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/specializations?namespace=profile-forever-us"
     },
@@ -842,8 +842,8 @@
           "second_item_modified_appearance_id": 161200
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 60"
+          "value": 42,
+          "display_string": "Durability 42 / 60"
         }
       },
       {
@@ -1091,8 +1091,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 100"
+          "value": 77,
+          "display_string": "Durability 77 / 100"
         }
       },
       {
@@ -2630,27 +2630,10 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13360?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18502?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13360
+          "id": 18502
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Insight",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273627?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Enchant Weapon - Insight",
-              "id": 273627
-            },
-            "enchantment_id": 8216,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2661,12 +2644,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Gift of the Elven Magi",
+        "name": "Monstrous Glaive",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13360?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18502?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13360
+          "id": 18502
         },
         "item_class": {
           "key": {
@@ -2677,14 +2660,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Dagger",
-          "id": 15
+          "name": "Polearm",
+          "id": 6
         },
         "inventory_type": {
-          "type": "WEAPONMAINHAND",
-          "name": "Main Hand"
+          "type": "TWOHWEAPON",
+          "name": "Two-Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -2692,48 +2675,32 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 29,
-            "max_value": 54,
-            "display_string": "29 - 54 Damage",
+            "min_value": 123,
+            "max_value": 185,
+            "display_string": "123 - 185 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1500,
-            "display_string": "Speed 1.50"
+            "value": 2900,
+            "display_string": "Speed 2.90"
           },
           "dps": {
-            "value": 27.666664,
-            "display_string": "(27.7 damage per second)"
+            "value": 53.103447,
+            "display_string": "(53.1 damage per second)"
           }
         },
         "stats": [
-          {
-            "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
           {
             "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 6,
+            "value": 23,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+23 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2744,13 +2711,47 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "PARRY_RATING",
+              "name": "Parry"
             },
-            "value": 7,
+            "value": 15,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Spirit",
+              "display_string": "+15 Parry",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 24,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+24 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_ATTACK_POWER_VS_HUMANOID,",
+              "name": "Attack Power Vs Humanoids"
+            },
+            "value": 36,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+36 Attack Power Vs Humanoids",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2761,148 +2762,35 @@
           }
         ],
         "sell_price": {
-          "value": 57582,
+          "value": 68550,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "5",
-            "silver": "75",
-            "copper": "82"
+            "gold": "6",
+            "silver": "85",
+            "copper": "50"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/257346?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/1831?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Quickblade's Dagger",
-            "id": 257346
+            "name": "Oaken War Staff",
+            "id": 1831
           },
-          "display_string": "Transmogrified to:\nQuickblade's Dagger",
-          "item_modified_appearance_id": 301177
+          "display_string": "Transmogrified to:\nOaken War Staff",
+          "item_modified_appearance_id": 156485
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 65"
+          "value": 61,
+          "display_string": "Durability 61 / 100"
         }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/15985?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 15985
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
-        },
-        "quantity": 1,
-        "context": 0,
-        "bonus_list": [
-          12735
-        ],
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Arachnidian Branch of Healing",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/15985?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 15985
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "HOLDABLE",
-          "name": "Held In Off-hand"
-        },
-        "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
-            },
-            "value": 10,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+10 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 31,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+31 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 9887,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "98",
-            "copper": "87"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 52,
-            "display_string": "Requires Level 52"
-          }
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/17737?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Cloud Stone",
-            "id": 17737
-          },
-          "display_string": "Transmogrified to:\nCloud Stone",
-          "item_modified_appearance_id": 163389
-        },
-        "is_subclass_hidden": true
       },
       {
         "item": {
