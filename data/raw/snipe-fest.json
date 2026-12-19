@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797662144000,
+    "last_login_timestamp": 1797708930000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -502,8 +502,8 @@
           }
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -662,8 +662,8 @@
           }
         },
         "durability": {
-          "value": 95,
-          "display_string": "Durability 95 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -970,8 +970,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1205,8 +1205,8 @@
           "display_string": "Beaststalker Armor (1/8)"
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1465,8 +1465,8 @@
           "display_string": "Beastmaster Armor (1/8)"
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1633,8 +1633,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2286,26 +2286,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6256?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/6367?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6256
+          "id": 6367
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 14,
         "quality": {
           "type": "COMMON",
           "name": "Common"
         },
-        "name": "Fishing Pole",
+        "name": "Big Iron Fishing Pole",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6256?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/6367?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6256
+          "id": 6367
         },
         "item_class": {
           "key": {
@@ -2327,9 +2326,9 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 2,
-            "max_value": 4,
-            "display_string": "2 - 4 Damage",
+            "min_value": 45,
+            "max_value": 69,
+            "display_string": "45 - 69 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
@@ -2340,22 +2339,58 @@
             "display_string": "Speed 3.00"
           },
           "dps": {
-            "value": 0.99999994,
-            "display_string": "(1.0 damage per second)"
+            "value": 18.999998,
+            "display_string": "(19.0 damage per second)"
           }
         },
+        "stats": [
+          {
+            "type": {
+              "type": "BONUS_STAT_FISHING_SKILL,",
+              "name": "Fishing Skill"
+            },
+            "value": 20,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+20 Fishing Skill",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "sell_price": {
-          "value": 4,
+          "value": 3378,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "0",
-            "copper": "4"
+            "silver": "33",
+            "copper": "78"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 25,
+            "display_string": "Requires Level 25"
+          },
+          "skill": {
+            "profession": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/profession/356?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Fishing",
+              "id": 356
+            },
+            "level": 100,
+            "display_string": "Requires Fishing (100)"
           }
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 16"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -2484,8 +2519,8 @@
           }
         },
         "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {

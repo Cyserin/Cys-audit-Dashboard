@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797650101000,
+    "last_login_timestamp": 1797703187000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -279,8 +279,8 @@
           "item_modified_appearance_id": 304962
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 60"
+          "value": 51,
+          "display_string": "Durability 51 / 60"
         }
       },
       {
@@ -580,11 +580,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226973?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Chest",
-                "id": 227000
-              }
+                "name": "Soulforge Breastplate",
+                "id": 226973
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -673,7 +674,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Soulforge Armor (6/8)"
+          "display_string": "Soulforge Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -695,8 +696,8 @@
           "second_item_modified_appearance_id": 223452
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 77,
+          "display_string": "Durability 77 / 80"
         }
       },
       {
@@ -765,9 +766,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280073?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226973?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280073
+          "id": 226973
         },
         "enchantments": [
           {
@@ -791,17 +792,17 @@
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Burnished Pridescales",
+        "name": "Soulforge Breastplate",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280073?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226973?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280073
+          "id": 226973
         },
         "item_class": {
           "key": {
@@ -826,9 +827,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 637,
+          "value": 684,
           "display": {
-            "display_string": "637 Armor",
+            "display_string": "684 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -838,6 +839,22 @@
           }
         },
         "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 17,
+            "display": {
+              "display_string": "+17 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "STRENGTH",
@@ -859,9 +876,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 16,
+            "value": 17,
             "display": {
-              "display_string": "+16 Stamina",
+              "display_string": "+17 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -872,13 +889,13 @@
           },
           {
             "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 10,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Hit",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -889,13 +906,13 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 19,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+19 Spirit",
+              "display_string": "+18 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -906,19 +923,145 @@
           }
         ],
         "sell_price": {
-          "value": 35068,
+          "value": 47623,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "3",
-            "silver": "50",
-            "copper": "68"
+            "gold": "4",
+            "silver": "76",
+            "copper": "23"
           }
         },
         "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1673?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Soulforge Armor",
+            "id": 1673
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226974?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Warboots",
+                "id": 226974
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226973?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Breastplate",
+                "id": 226973
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226975?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Gauntlets",
+                "id": 226975
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226997?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Helm",
+                "id": 226997
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226972?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Legplates",
+                "id": 226972
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226969?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Spaulders",
+                "id": 226969
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226971?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Belt",
+                "id": 226971
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226970?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Soulforge Bracers",
+                "id": 226970
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
+            }
+          ],
+          "display_string": "Soulforge Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -932,8 +1075,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 127,
-          "display_string": "Durability 127 / 135"
+          "value": 160,
+          "display_string": "Durability 160 / 165"
         }
       },
       {
@@ -1123,11 +1266,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226973?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Chest",
-                "id": 227000
-              }
+                "name": "Soulforge Breastplate",
+                "id": 226973
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1216,7 +1360,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Soulforge Armor (6/8)"
+          "display_string": "Soulforge Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -1230,8 +1374,8 @@
           "item_modified_appearance_id": 223454
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 39,
+          "display_string": "Durability 39 / 45"
         }
       },
       {
@@ -1421,11 +1565,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226973?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Chest",
-                "id": 227000
-              }
+                "name": "Soulforge Breastplate",
+                "id": 226973
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1514,7 +1659,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Soulforge Armor (6/8)"
+          "display_string": "Soulforge Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -1736,11 +1881,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226973?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Chest",
-                "id": 227000
-              }
+                "name": "Soulforge Breastplate",
+                "id": 226973
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1829,7 +1975,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Soulforge Armor (6/8)"
+          "display_string": "Soulforge Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -1843,8 +1989,8 @@
           "item_modified_appearance_id": 223457
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 75"
+          "value": 72,
+          "display_string": "Durability 72 / 75"
         }
       },
       {
@@ -2034,11 +2180,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226973?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Chest",
-                "id": 227000
-              }
+                "name": "Soulforge Breastplate",
+                "id": 226973
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2127,7 +2274,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Soulforge Armor (6/8)"
+          "display_string": "Soulforge Armor (7/8)"
         },
         "durability": {
           "value": 43,
@@ -2338,11 +2485,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226973?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Soulforge Chest",
-                "id": 227000
-              }
+                "name": "Soulforge Breastplate",
+                "id": 226973
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2431,7 +2579,7 @@
               "is_active": true
             }
           ],
-          "display_string": "Soulforge Armor (6/8)"
+          "display_string": "Soulforge Armor (7/8)"
         },
         "transmog": {
           "item": {
@@ -2445,8 +2593,8 @@
           "item_modified_appearance_id": 223458
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 55"
+          "value": 53,
+          "display_string": "Durability 53 / 55"
         }
       },
       {
@@ -2585,26 +2733,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13098?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272406?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13098
+          "id": 272406
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Painweaver Band",
+        "name": "Channeler's Ring",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13098?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272406?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13098
+          "id": 272406
         },
         "item_class": {
           "key": {
@@ -2628,15 +2776,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 9,
+            "value": 14,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+14 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2647,13 +2796,13 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 14,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+10 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2664,13 +2813,13 @@
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 12,
+            "value": 9,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Attack Power",
+              "display_string": "+9 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2681,18 +2830,18 @@
           }
         ],
         "sell_price": {
-          "value": 23033,
+          "value": 23961,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "30",
-            "copper": "33"
+            "silver": "39",
+            "copper": "61"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -3317,11 +3466,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/227000?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226973?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Soulforge Chest",
-              "id": 227000
-            }
+              "name": "Soulforge Breastplate",
+              "id": 226973
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3410,7 +3560,7 @@
             "is_active": true
           }
         ],
-        "display_string": "Soulforge Armor (6/8)"
+        "display_string": "Soulforge Armor (7/8)"
       }
     ]
   }

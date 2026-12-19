@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797640820000,
+    "last_login_timestamp": 1797701306000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -482,8 +482,8 @@
           }
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -713,8 +713,8 @@
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -969,16 +969,16 @@
           "display_string": "Shadowcraft Armor (3/8)"
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12963?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/14638?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12963
+          "id": 14638
         },
         "enchantments": [
           {
@@ -1007,12 +1007,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blademaster Leggings",
+        "name": "Cadaverous Leggings",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12963?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/14638?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12963
+          "id": 14638
         },
         "item_class": {
           "key": {
@@ -1037,9 +1037,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 154,
+          "value": 150,
           "display": {
-            "display_string": "154 Armor",
+            "display_string": "150 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1051,47 +1051,29 @@
         "stats": [
           {
             "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 18,
+            "display": {
+              "display_string": "+18 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "DODGE_RATING",
               "name": "Dodge"
             },
-            "value": 24,
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+24 Dodge",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
-            },
-            "value": 10,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+10 Hit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 14,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+6 Dodge",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1105,10 +1087,10 @@
               "type": "ATTACK_POWER",
               "name": "Attack Power"
             },
-            "value": 24,
+            "value": 52,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+24 Attack Power",
+              "display_string": "+52 Attack Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1119,23 +1101,99 @@
           }
         ],
         "sell_price": {
-          "value": 28791,
+          "value": 26114,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "87",
-            "copper": "91"
+            "silver": "61",
+            "copper": "14"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/121?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Cadaverous Garb",
+            "id": 121
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/14637?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Cadaverous Armor",
+                "id": 14637
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/14636?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Cadaverous Belt",
+                "id": 14636
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/14640?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Cadaverous Gloves",
+                "id": 14640
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/14638?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Cadaverous Leggings",
+                "id": 14638
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/14641?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Cadaverous Walkers",
+                "id": 14641
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(3) Set: +10 Attack Power.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(3) Set: Reduces the duration of all movement impairing effects on you by 10%.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: +5 All Resistances.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Improves your chance to hit by 2.0%.",
+              "required_count": 5
+            }
+          ],
+          "display_string": "Cadaverous Garb (1/5)"
+        },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1264,8 +1322,8 @@
           }
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1275,6 +1333,23 @@
           },
           "id": 16710
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +7",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273616?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Bracer - Greater Agility",
+              "id": 273616
+            },
+            "enchantment_id": 1887,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
@@ -1487,8 +1562,8 @@
           "display_string": "Shadowcraft Armor (3/8)"
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1760,8 +1835,8 @@
           "display_string": "Shadowcraft Armor (3/8)"
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2273,21 +2348,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Instant Poison VI (200 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison VI",
-              "id": 8928
-            },
-            "enchantment_id": 625,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 200
           }
         ],
         "slot": {
@@ -2418,8 +2478,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2444,21 +2504,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Deadly Poison IV (203 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Deadly Poison IV",
-              "id": 8985
-            },
-            "enchantment_id": 627,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 203
           }
         ],
         "slot": {
@@ -2587,8 +2632,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2701,8 +2746,8 @@
           }
         },
         "durability": {
-          "value": 183,
-          "display_string": "Durability 183 / 200"
+          "value": 200,
+          "display_string": "Durability 200 / 200"
         }
       }
     ],
@@ -2817,6 +2862,82 @@
           }
         ],
         "display_string": "Shadowcraft Armor (3/8)"
+      },
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/121?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Cadaverous Garb",
+          "id": 121
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/14637?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Cadaverous Armor",
+              "id": 14637
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/14636?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Cadaverous Belt",
+              "id": 14636
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/14640?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Cadaverous Gloves",
+              "id": 14640
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/14638?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Cadaverous Leggings",
+              "id": 14638
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/14641?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Cadaverous Walkers",
+              "id": 14641
+            }
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(3) Set: +10 Attack Power.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(3) Set: Reduces the duration of all movement impairing effects on you by 10%.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: +5 All Resistances.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: Improves your chance to hit by 2.0%.",
+            "required_count": 5
+          }
+        ],
+        "display_string": "Cadaverous Garb (1/5)"
       }
     ]
   }
