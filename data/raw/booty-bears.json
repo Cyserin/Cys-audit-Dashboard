@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797573469000,
+    "last_login_timestamp": 1797639336000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/specializations?namespace=profile-forever-us"
     },
@@ -408,13 +408,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/134110?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/13404?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Helm",
-            "id": 134110
+            "name": "Mask of the Unforgiven",
+            "id": 13404
           },
-          "display_string": "Transmogrified to:\nHidden Helm",
-          "item_modified_appearance_id": 77344
+          "display_string": "Transmogrified to:\nMask of the Unforgiven",
+          "item_modified_appearance_id": 160983
         },
         "durability": {
           "value": 57,
@@ -825,21 +825,21 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/134112?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/13961?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Shoulder",
-            "id": 134112
+            "name": "Halycon's Muzzle",
+            "id": 13961
           },
-          "display_string": "Transmogrified to:\nHidden Shoulder\nHidden Shoulder",
-          "item_modified_appearance_id": 77343,
+          "display_string": "Transmogrified to:\nHalycon's Muzzle\nHalycon's Muzzle",
+          "item_modified_appearance_id": 161200,
           "second_item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/134112?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/13961?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Shoulder",
-            "id": 134112
+            "name": "Halycon's Muzzle",
+            "id": 13961
           },
-          "second_item_modified_appearance_id": 77343
+          "second_item_modified_appearance_id": 161200
         },
         "durability": {
           "value": 43,
@@ -1272,9 +1272,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13206?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16694?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13206
+          "id": 16694
         },
         "slot": {
           "type": "LEGS",
@@ -1286,12 +1286,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Wolfshear Leggings",
+        "name": "Devout Skirt",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13206?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16694?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13206
+          "id": 16694
         },
         "item_class": {
           "key": {
@@ -1330,12 +1330,28 @@
         "stats": [
           {
             "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 15,
+            "display": {
+              "display_string": "+15 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 10,
+            "value": 12,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1349,10 +1365,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 9,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spell Damage",
+              "display_string": "+8 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1366,26 +1382,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 26,
+            "value": 24,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+26 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Nature Resistance",
+              "display_string": "+24 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1399,10 +1399,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 25,
+            "value": 23,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+25 Spirit",
+              "display_string": "+23 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1427,9 +1427,127 @@
             "display_string": "Requires Level 56"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/182?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Vestments of the Devout",
+            "id": 182
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16696?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Belt",
+                "id": 16696
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16691?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Sandals",
+                "id": 16691
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16697?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Bracers",
+                "id": 16697
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16693?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Crown",
+                "id": 16693
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16692?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Gloves",
+                "id": 16692
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16695?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Mantle",
+                "id": 16695
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16694?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Skirt",
+                "id": 16694
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16690?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Robe",
+                "id": 16690
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: +8 All Resistances.",
+              "required_count": 2
+            },
+            {
+              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Vestments of the Devout (1/8)"
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/13206?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Wolfshear Leggings",
+            "id": 13206
+          },
+          "display_string": "Transmogrified to:\nWolfshear Leggings",
+          "item_modified_appearance_id": 160894
+        },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2789,26 +2907,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/263411?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272429?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 263411
+          "id": 272429
         },
         "slot": {
           "type": "RANGED",
           "name": "Ranged"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Idol of Shifting Tides",
+        "name": "Idol of Synthesis",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/263411?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272429?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 263411
+          "id": 272429
         },
         "item_class": {
           "key": {
@@ -2836,35 +2954,27 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1270470?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1291075?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Clever Shapeshifter",
-              "id": 1270470
+              "name": "Swiftmend Cooldown Reduction",
+              "id": 1291075
             },
-            "description": "Equip: Reduces the mana cost of shapeshifting spells by 40."
+            "description": "Equip: Each of your heal over time effects on the target reduces the remaining cooldown on Swiftmend by 1 sec when you cast it."
           }
         ],
         "sell_price": {
-          "value": 234,
+          "value": 19161,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "2",
-            "copper": "34"
+            "gold": "1",
+            "silver": "91",
+            "copper": "61"
           }
         },
         "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Druid",
-                "id": 11
-              }
-            ],
-            "display_string": "Classes: Druid"
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         }
       },
@@ -2922,13 +3032,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/142504?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/5976?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Tabard",
-            "id": 142504
+            "name": "Guild Tabard",
+            "id": 5976
           },
-          "display_string": "Transmogrified to:\nHidden Tabard",
-          "item_modified_appearance_id": 83203
+          "display_string": "Transmogrified to:\nGuild Tabard",
+          "item_modified_appearance_id": 158293
         },
         "is_subclass_hidden": true
       }
@@ -3129,6 +3239,113 @@
           }
         ],
         "display_string": "Wildheart Raiment (1/8)"
+      },
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/182?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Vestments of the Devout",
+          "id": 182
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16696?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devout Belt",
+              "id": 16696
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16691?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devout Sandals",
+              "id": 16691
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16697?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devout Bracers",
+              "id": 16697
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16693?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devout Crown",
+              "id": 16693
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16692?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devout Gloves",
+              "id": 16692
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16695?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devout Mantle",
+              "id": 16695
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16694?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devout Skirt",
+              "id": 16694
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16690?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Devout Robe",
+              "id": 16690
+            }
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: +8 All Resistances.",
+            "required_count": 2
+          },
+          {
+            "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
+            "required_count": 5
+          },
+          {
+            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+            "required_count": 6
+          }
+        ],
+        "display_string": "Vestments of the Devout (1/8)"
       }
     ]
   }
