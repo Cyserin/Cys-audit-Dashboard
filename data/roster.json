@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T19:48:50.838Z",
+  "updated": "2026-12-19T22:59:14.747Z",
   "region": "us",
-  "raidAvg": 59.4,
+  "raidAvg": 59,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -179,25 +179,28 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797649855000,
-      "avgIlvl": 61.8,
+      "lastLogin": 1797718276000,
+      "avgIlvl": 56,
       "lowest": {
-        "slot": "HANDS",
-        "ilvl": 55,
-        "name": "Handguards of Heroism"
+        "slot": "TRINKET_2",
+        "ilvl": 1,
+        "name": "Argent Dawn Commission"
       },
       "emptySlots": [],
       "unknownIlvlSlots": [],
       "missingEnchants": [
         "HEAD",
-        "SHOULDER"
+        "SHOULDER",
+        "CHEST",
+        "WRIST",
+        "FEET"
       ],
       "slots": {
         "HEAD": {
-          "name": "Helm of the Executioner",
-          "id": 22411,
+          "name": "Fury Visor",
+          "id": 20521,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "HEAD"
         },
@@ -210,10 +213,10 @@
           "inventoryType": "NECK"
         },
         "SHOULDER": {
-          "name": "Spaulders of Valor",
-          "id": 16733,
+          "name": "Razorsteel Shoulders",
+          "id": 20517,
           "quality": "RARE",
-          "ilvl": 60,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "SHOULDER"
         },
@@ -226,18 +229,18 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Ornate Adamantium Breastplate",
-          "id": 15413,
-          "quality": "RARE",
-          "ilvl": 63,
-          "enchanted": true,
+          "name": "Mighty Tunic of the Tiger",
+          "id": 10151,
+          "quality": "UNCOMMON",
+          "ilvl": 64,
+          "enchanted": false,
           "inventoryType": "CHEST"
         },
         "WAIST": {
-          "name": "Waistguard of Heroism",
-          "id": 226866,
-          "quality": "RARE",
-          "ilvl": 65,
+          "name": "Adventurer's Belt of the Tiger",
+          "id": 10259,
+          "quality": "UNCOMMON",
+          "ilvl": 62,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
@@ -250,24 +253,24 @@
           "inventoryType": "LEGS"
         },
         "FEET": {
-          "name": "Boots of Valor",
-          "id": 16734,
+          "name": "Lavawalker Greaves",
+          "id": 13527,
           "quality": "RARE",
-          "ilvl": 59,
-          "enchanted": true,
+          "ilvl": 62,
+          "enchanted": false,
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Wristguards of Heroism",
-          "id": 226865,
+          "name": "Battleborn Armbraces",
+          "id": 12936,
           "quality": "RARE",
-          "ilvl": 65,
-          "enchanted": true,
+          "ilvl": 63,
+          "enchanted": false,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Handguards of Heroism",
-          "id": 226870,
+          "name": "Gauntlets of Heroism",
+          "id": 226861,
           "quality": "EPIC",
           "ilvl": 55,
           "enchanted": true,
@@ -290,26 +293,26 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Royal Seal of Eldre'Thalas",
-          "id": 18466,
+          "name": "Blackhand's Breadth",
+          "id": 13965,
           "quality": "RARE",
-          "ilvl": 62,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Adaptive Combat Assistant",
-          "id": 272437,
-          "quality": "RARE",
-          "ilvl": 65,
+          "name": "Argent Dawn Commission",
+          "id": 12846,
+          "quality": "COMMON",
+          "ilvl": 1,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "BACK": {
-          "name": "Pale Moon Cloak",
-          "id": 18734,
+          "name": "Cape of the Black Baron",
+          "id": 13340,
           "quality": "RARE",
-          "ilvl": 62,
+          "ilvl": 63,
           "enchanted": true,
           "inventoryType": "CLOAK"
         },
@@ -322,20 +325,20 @@
           "inventoryType": "WEAPONMAINHAND"
         },
         "OFF_HAND": {
-          "name": "Draconian Deflector",
-          "id": 12602,
+          "name": "Dal'Rend's Tribal Guardian",
+          "id": 12939,
           "quality": "RARE",
           "ilvl": 63,
           "enchanted": true,
-          "inventoryType": "SHIELD"
+          "inventoryType": "WEAPONOFFHAND"
         },
         "RANGED": {
-          "name": "Carapace Spine Crossbow",
-          "id": 18738,
+          "name": "Skypierce Javelin",
+          "id": 287070,
           "quality": "RARE",
-          "ilvl": 61,
+          "ilvl": 45,
           "enchanted": false,
-          "inventoryType": "RANGEDRIGHT"
+          "inventoryType": "THROWN"
         },
         "TABARD": {
           "name": "Guild Tabard",
@@ -1062,7 +1065,7 @@
       "class": "Rogue",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797656843000,
+      "lastLogin": 1797718435000,
       "avgIlvl": 61.8,
       "lowest": {
         "slot": "HANDS",
@@ -1596,7 +1599,7 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797702518000,
+      "lastLogin": 1797717590000,
       "avgIlvl": 61.7,
       "lowest": {
         "slot": "FINGER_2",
@@ -3482,8 +3485,8 @@
       "class": "Priest",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797697004000,
-      "avgIlvl": 47.3,
+      "lastLogin": 1797710920000,
+      "avgIlvl": 48.5,
       "lowest": {
         "slot": "FINGER_2",
         "ilvl": 32,
@@ -3598,10 +3601,10 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Heart of the Primeval",
-          "id": 274615,
-          "quality": "RARE",
-          "ilvl": 40,
+          "name": "Chained Essence of Eranikus",
+          "id": 10455,
+          "quality": "UNCOMMON",
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -3663,7 +3666,7 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797560011000,
+      "lastLogin": 1797717999000,
       "avgIlvl": 46.9,
       "lowest": {
         "slot": "RANGED",
@@ -3680,8 +3683,7 @@
         "WRIST",
         "HANDS",
         "LEGS",
-        "FEET",
-        "MAIN_HAND"
+        "FEET"
       ],
       "slots": {
         "HEAD": {
@@ -3809,7 +3811,7 @@
           "id": 13003,
           "quality": "RARE",
           "ilvl": 56,
-          "enchanted": false,
+          "enchanted": true,
           "inventoryType": "TWOHWEAPON"
         },
         "RANGED": {
