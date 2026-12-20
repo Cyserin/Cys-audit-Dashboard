@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797760411000,
+    "last_login_timestamp": 1797783402000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/specializations?namespace=profile-forever-us"
     },
@@ -120,29 +120,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/22225?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/280924?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22225
+          "id": 280924
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 1,
-        "bonus_list": [
-          12986
-        ],
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Dragonskin Cowl of Frost Resistance",
+        "name": "Crown of Conviction",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/22225?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280924?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22225
+          "id": 280924
         },
         "item_class": {
           "key": {
@@ -167,9 +164,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 69,
+          "value": 87,
           "display": {
-            "display_string": "69 Armor",
+            "display_string": "87 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -184,9 +181,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 15,
+            "value": 18,
             "display": {
-              "display_string": "+15 Intellect",
+              "display_string": "+18 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -200,9 +197,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 21,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+21 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -213,13 +210,13 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 18,
+            "value": 13,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Spell Power",
+              "display_string": "+13 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -230,12 +227,29 @@
           },
           {
             "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 15,
+            "value": 28,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+15 Frost Resistance",
+              "display_string": "+28 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Nature Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -246,23 +260,124 @@
           }
         ],
         "sell_price": {
-          "value": 14922,
+          "value": 31933,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "49",
-            "copper": "22"
+            "gold": "3",
+            "silver": "19",
+            "copper": "33"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 60,
+            "display_string": "Requires Level 60"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Priest",
+                "id": 5
+              }
+            ],
+            "display_string": "Classes: Priest"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/2105?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Raiments of Conviction",
+            "id": 2105
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280924?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Crown of Conviction",
+                "id": 280924
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280923?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mantle of Conviction",
+                "id": 280923
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280919?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Garb of Conviction",
+                "id": 280919
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280920?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Gloves of Conviction",
+                "id": 280920
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280922?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Pants of Conviction",
+                "id": 280922
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/280921?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Treads of Conviction",
+                "id": 280921
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: Improves your chance to hit by 1.0%.",
+              "required_count": 2
+            },
+            {
+              "display_string": "(3) Set: Increases the duration of your Shackle Undead spell by 10 sec.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: Increases damage done by your spells and effects by up to 21 when fighting Undead.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(4) Set: Increases damage and healing done by magical spells and effects by up to 14.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Reduces the cooldown of your Shadow Word: Death spell by 3 sec.",
+              "required_count": 5
+            }
+          ],
+          "display_string": "Raiments of Conviction (1/6)"
+        },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 56,
+          "display_string": "Durability 56 / 60"
         }
       },
       {
@@ -498,8 +613,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 47,
+          "display_string": "Durability 47 / 50"
         }
       },
       {
@@ -685,8 +800,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 76,
+          "display_string": "Durability 76 / 80"
         }
       },
       {
@@ -830,8 +945,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 28,
+          "display_string": "Durability 28 / 30"
         }
       },
       {
@@ -960,16 +1075,16 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 63,
+          "display_string": "Durability 63 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10211?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22247?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10211
+          "id": 22247
         },
         "slot": {
           "type": "FEET",
@@ -977,19 +1092,16 @@
         },
         "quantity": 1,
         "context": 1,
-        "bonus_list": [
-          12735
-        ],
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Elegant Boots of Healing",
+        "name": "Faith Healer's Boots",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10211?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22247?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10211
+          "id": 22247
         },
         "item_class": {
           "key": {
@@ -1010,13 +1122,13 @@
           "name": "Feet"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 52,
+          "value": 61,
           "display": {
-            "display_string": "52 Armor",
+            "display_string": "61 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1028,13 +1140,45 @@
         "stats": [
           {
             "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 12,
+            "display": {
+              "display_string": "+12 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 14,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Spell Damage",
+              "display_string": "+8 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1048,10 +1192,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 42,
+            "value": 24,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+42 Spell Healing",
+              "display_string": "+24 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 12,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+12 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1062,23 +1223,23 @@
           }
         ],
         "sell_price": {
-          "value": 12276,
+          "value": 17274,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "22",
-            "copper": "76"
+            "silver": "72",
+            "copper": "74"
           }
         },
         "requirements": {
           "level": {
-            "value": 54,
-            "display_string": "Requires Level 54"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 38,
+          "display_string": "Durability 38 / 40"
         }
       },
       {
@@ -1193,8 +1354,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
@@ -1301,8 +1462,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
@@ -1629,9 +1790,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/276744?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22268?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276744
+          "id": 22268
         },
         "slot": {
           "type": "TRINKET_2",
@@ -1643,12 +1804,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Zarla's Snack Pouch",
+        "name": "Draconic Infused Emblem",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/276744?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22268?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276744
+          "id": 22268
         },
         "item_class": {
           "key": {
@@ -1676,29 +1837,12 @@
         "stats": [
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "FIRE_RESISTANCE",
+              "name": "Fire Resistance"
             },
-            "value": 11,
-            "is_equip_bonus": true,
+            "value": 15,
             "display": {
-              "display_string": "+11 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
-            },
-            "value": 13,
-            "display": {
-              "display_string": "+13 Nature Resistance",
+              "display_string": "+15 Fire Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1712,27 +1856,27 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1315190?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318931?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Zarla's Snack Pouch",
-              "id": 1315190
+              "name": "Draconic Infused Emblem",
+              "id": 1318931
             },
-            "description": "Use: Calls forth a Black Dragon Whelp to protect you in battle for a short period of time. (15 Min Cooldown)"
+            "description": "Equip: Chance on harmful spellcast to increase your spell damage and healing by up to 35 for 10 sec. This spell damage increase is doubled against Dragonkin."
           }
         ],
         "sell_price": {
-          "value": 14584,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "45",
-            "copper": "84"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
           }
         },
         "requirements": {
           "level": {
-            "value": 50,
-            "display_string": "Requires Level 50"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "is_subclass_hidden": true
@@ -2176,6 +2320,97 @@
           }
         },
         "is_subclass_hidden": true
+      }
+    ],
+    "equipped_item_sets": [
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/2105?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Raiments of Conviction",
+          "id": 2105
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280924?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Crown of Conviction",
+              "id": 280924
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280923?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mantle of Conviction",
+              "id": 280923
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280919?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Garb of Conviction",
+              "id": 280919
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280920?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Gloves of Conviction",
+              "id": 280920
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280922?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Pants of Conviction",
+              "id": 280922
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/280921?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Treads of Conviction",
+              "id": 280921
+            }
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: Improves your chance to hit by 1.0%.",
+            "required_count": 2
+          },
+          {
+            "display_string": "(3) Set: Increases the duration of your Shackle Undead spell by 10 sec.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: Increases damage done by your spells and effects by up to 21 when fighting Undead.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(4) Set: Increases damage and healing done by magical spells and effects by up to 14.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: Reduces the cooldown of your Shadow Word: Death spell by 3 sec.",
+            "required_count": 5
+          }
+        ],
+        "display_string": "Raiments of Conviction (1/6)"
       }
     ]
   }

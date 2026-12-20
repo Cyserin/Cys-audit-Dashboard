@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797733411000,
+    "last_login_timestamp": 1797796777000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/benny-arnold/specializations?namespace=profile-forever-us"
     },
@@ -269,8 +269,8 @@
           }
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 70"
+          "value": 45,
+          "display_string": "Durability 45 / 70"
         }
       },
       {
@@ -541,8 +541,8 @@
           }
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 85"
+          "value": 53,
+          "display_string": "Durability 53 / 85"
         }
       },
       {
@@ -756,8 +756,8 @@
           }
         },
         "durability": {
-          "value": 120,
-          "display_string": "Durability 120 / 140"
+          "value": 88,
+          "display_string": "Durability 88 / 140"
         }
       },
       {
@@ -1041,8 +1041,8 @@
           "display_string": "The Five Thunders (5/8)"
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 40"
+          "value": 28,
+          "display_string": "Durability 28 / 40"
         }
       },
       {
@@ -1309,8 +1309,8 @@
           "display_string": "The Five Thunders (5/8)"
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 90"
+          "value": 62,
+          "display_string": "Durability 62 / 90"
         }
       },
       {
@@ -1611,8 +1611,8 @@
           "display_string": "The Five Thunders (5/8)"
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 70"
+          "value": 44,
+          "display_string": "Durability 44 / 70"
         }
       },
       {
@@ -1896,8 +1896,8 @@
           "display_string": "The Five Thunders (5/8)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 40"
+          "value": 23,
+          "display_string": "Durability 23 / 40"
         }
       },
       {
@@ -2198,8 +2198,8 @@
           "display_string": "The Five Thunders (5/8)"
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 50"
+          "value": 32,
+          "display_string": "Durability 32 / 50"
         }
       },
       {
@@ -2321,26 +2321,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/17713?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272406?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17713
+          "id": 272406
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blackstone Ring",
+        "name": "Channeler's Ring",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/17713?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272406?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17713
+          "id": 272406
         },
         "item_class": {
           "key": {
@@ -2364,16 +2364,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 6,
+            "value": 14,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+14 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2401,13 +2401,13 @@
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 20,
+            "value": 9,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+20 Attack Power",
+              "display_string": "+9 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2418,18 +2418,18 @@
           }
         ],
         "sell_price": {
-          "value": 14295,
+          "value": 23961,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "42",
-            "copper": "95"
+            "gold": "2",
+            "silver": "39",
+            "copper": "61"
           }
         },
         "requirements": {
           "level": {
-            "value": 49,
-            "display_string": "Requires Level 49"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -2926,8 +2926,8 @@
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 100"
+          "value": 64,
+          "display_string": "Durability 64 / 100"
         }
       },
       {

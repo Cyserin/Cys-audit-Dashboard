@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797733416000,
+    "last_login_timestamp": 1797796312000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 52,
+          "display_string": "Durability 52 / 60"
         }
       },
       {
@@ -482,8 +482,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 46,
+          "display_string": "Durability 46 / 50"
         }
       },
       {
@@ -713,8 +713,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 88,
+          "display_string": "Durability 88 / 100"
         }
       },
       {
@@ -920,7 +920,8 @@
                 },
                 "name": "Shadowcraft Pants",
                 "id": 16709
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -954,8 +955,9 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
               "display_string": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -966,19 +968,19 @@
               "required_count": 6
             }
           ],
-          "display_string": "Shadowcraft Armor (3/8)"
+          "display_string": "Shadowcraft Armor (4/8)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 32,
+          "display_string": "Durability 32 / 35"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/14638?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16709?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 14638
+          "id": 16709
         },
         "enchantments": [
           {
@@ -1007,12 +1009,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Cadaverous Leggings",
+        "name": "Shadowcraft Pants",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/14638?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16709?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 14638
+          "id": 16709
         },
         "item_class": {
           "key": {
@@ -1051,12 +1053,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 18,
+            "value": 25,
             "display": {
-              "display_string": "+18 Stamina",
+              "display_string": "+25 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1067,30 +1069,29 @@
           },
           {
             "type": {
-              "type": "DODGE_RATING",
-              "name": "Dodge"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 6,
-            "is_equip_bonus": true,
+            "value": 14,
             "display": {
-              "display_string": "+6 Dodge",
+              "display_string": "+14 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 52,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+52 Attack Power",
+              "display_string": "+14 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1118,82 +1119,119 @@
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/121?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/184?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Cadaverous Garb",
-            "id": 121
+            "name": "Shadowcraft Armor",
+            "id": 184
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14637?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/16713?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Cadaverous Armor",
-                "id": 14637
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14636?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Cadaverous Belt",
-                "id": 14636
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14640?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Cadaverous Gloves",
-                "id": 14640
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14638?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Cadaverous Leggings",
-                "id": 14638
+                "name": "Shadowcraft Belt",
+                "id": 16713
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14641?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/16711?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Cadaverous Walkers",
-                "id": 14641
+                "name": "Shadowcraft Boots",
+                "id": 16711
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16710?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shadowcraft Bracers",
+                "id": 16710
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16721?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shadowcraft Tunic",
+                "id": 16721
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16708?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shadowcraft Spaulders",
+                "id": 16708
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16709?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shadowcraft Pants",
+                "id": 16709
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16712?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shadowcraft Gloves",
+                "id": 16712
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16707?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shadowcraft Cap",
+                "id": 16707
               }
             }
           ],
           "effects": [
             {
-              "display_string": "(3) Set: +10 Attack Power.",
-              "required_count": 3
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
             },
             {
-              "display_string": "(3) Set: Reduces the duration of all movement impairing effects on you by 10%.",
-              "required_count": 3
+              "display_string": "Set: +30 Attack Power.",
+              "required_count": 3,
+              "is_active": true
             },
             {
-              "display_string": "(4) Set: +5 All Resistances.",
-              "required_count": 4
+              "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: Improves your chance to hit by 2.0%.",
+              "display_string": "(5) Set: Chance on melee attack to restore 20 Energy.",
               "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 15 health per 5 sec.",
+              "required_count": 6
             }
           ],
-          "display_string": "Cadaverous Garb (1/5)"
+          "display_string": "Shadowcraft Armor (4/8)"
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 64,
+          "display_string": "Durability 64 / 75"
         }
       },
       {
@@ -1322,8 +1360,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 45,
+          "display_string": "Durability 45 / 50"
         }
       },
       {
@@ -1513,7 +1551,8 @@
                 },
                 "name": "Shadowcraft Pants",
                 "id": 16709
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1547,8 +1586,9 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
               "display_string": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -1559,11 +1599,11 @@
               "required_count": 6
             }
           ],
-          "display_string": "Shadowcraft Armor (3/8)"
+          "display_string": "Shadowcraft Armor (4/8)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 30,
+          "display_string": "Durability 30 / 35"
         }
       },
       {
@@ -1786,7 +1826,8 @@
                 },
                 "name": "Shadowcraft Pants",
                 "id": 16709
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1820,8 +1861,9 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4,
+              "is_active": true
             },
             {
               "display_string": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -1832,11 +1874,11 @@
               "required_count": 6
             }
           ],
-          "display_string": "Shadowcraft Armor (3/8)"
+          "display_string": "Shadowcraft Armor (4/8)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 31,
+          "display_string": "Durability 31 / 35"
         }
       },
       {
@@ -2073,9 +2115,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 11122
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2084,15 +2126,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Argent Dawn Commission",
+        "name": "Carrot on a Stick",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 11122
         },
         "item_class": {
           "key": {
@@ -2116,8 +2158,28 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "description": "Equipping this badge is an indication of service to the Argent Dawn.",
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mount Speed",
+              "id": 13587
+            },
+            "description": "Equip: Increases mount speed by 3%."
+          }
+        ],
+        "sell_price": {
+          "value": 9347,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2203,27 +2265,10 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/22269?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13340?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22269
+          "id": 13340
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Agility +3",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273528?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Enchant Cloak - Lesser Agility",
-              "id": 273528
-            },
-            "enchantment_id": 849,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "BACK",
           "name": "Back"
@@ -2234,12 +2279,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Shadow Prowler's Cloak",
+        "name": "Cape of the Black Baron",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/22269?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13340?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22269
+          "id": 13340
         },
         "item_class": {
           "key": {
@@ -2281,9 +2326,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 16,
+            "value": 15,
             "display": {
-              "display_string": "+16 Agility",
+              "display_string": "+15 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2294,16 +2339,17 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
             },
-            "value": 9,
+            "value": 20,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+20 Attack Power",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
@@ -2348,21 +2394,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Instant Poison VI (196 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison VI",
-              "id": 8928
-            },
-            "enchantment_id": 625,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 196
           }
         ],
         "slot": {
@@ -2493,8 +2524,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 58,
+          "display_string": "Durability 58 / 65"
         }
       },
       {
@@ -2519,21 +2550,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Deadly Poison IV (190 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Deadly Poison IV",
-              "id": 8985
-            },
-            "enchantment_id": 627,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 190
           }
         ],
         "slot": {
@@ -2662,8 +2678,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 55,
+          "display_string": "Durability 55 / 65"
         }
       },
       {
@@ -2776,8 +2792,8 @@
           }
         },
         "durability": {
-          "value": 200,
-          "display_string": "Durability 200 / 200"
+          "value": 183,
+          "display_string": "Durability 183 / 200"
         }
       }
     ],
@@ -2845,7 +2861,8 @@
               },
               "name": "Shadowcraft Pants",
               "id": 16709
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2879,8 +2896,9 @@
             "is_active": true
           },
           {
-            "display_string": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-            "required_count": 4
+            "display_string": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+            "required_count": 4,
+            "is_active": true
           },
           {
             "display_string": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -2891,83 +2909,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Shadowcraft Armor (3/8)"
-      },
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/121?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Cadaverous Garb",
-          "id": 121
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14637?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Armor",
-              "id": 14637
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14636?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Belt",
-              "id": 14636
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14640?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Gloves",
-              "id": 14640
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14638?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Leggings",
-              "id": 14638
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14641?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cadaverous Walkers",
-              "id": 14641
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(3) Set: +10 Attack Power.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(3) Set: Reduces the duration of all movement impairing effects on you by 10%.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: +5 All Resistances.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Improves your chance to hit by 2.0%.",
-            "required_count": 5
-          }
-        ],
-        "display_string": "Cadaverous Garb (1/5)"
+        "display_string": "Shadowcraft Armor (4/8)"
       }
     ]
   }
