@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 54,
-    "experience": 116408,
+    "level": 55,
+    "experience": 17731,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797717999000,
+    "last_login_timestamp": 1797732326000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/specializations?namespace=profile-forever-us"
     },
@@ -270,8 +270,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 61,
+          "display_string": "Durability 61 / 70"
         }
       },
       {
@@ -495,8 +495,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 52,
+          "display_string": "Durability 52 / 60"
         }
       },
       {
@@ -682,8 +682,8 @@
           }
         },
         "durability": {
-          "value": 120,
-          "display_string": "Durability 120 / 120"
+          "value": 104,
+          "display_string": "Durability 104 / 120"
         }
       },
       {
@@ -843,8 +843,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 35,
+          "display_string": "Durability 35 / 40"
         }
       },
       {
@@ -1004,8 +1004,8 @@
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 78,
+          "display_string": "Durability 78 / 90"
         }
       },
       {
@@ -1150,16 +1150,16 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 50,
+          "display_string": "Durability 50 / 60"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9409?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13135?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9409
+          "id": 13135
         },
         "slot": {
           "type": "WRIST",
@@ -1167,19 +1167,16 @@
         },
         "quantity": 1,
         "context": 1,
-        "bonus_list": [
-          13020
-        ],
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Ironaya's Bracers of Stamina",
+        "name": "Lordly Armguards",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9409?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13135?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9409
+          "id": 13135
         },
         "item_class": {
           "key": {
@@ -1200,13 +1197,13 @@
           "name": "Wrist"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 115,
+          "value": 153,
           "display": {
-            "display_string": "115 Armor",
+            "display_string": "153 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1218,12 +1215,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 11,
+            "value": 7,
             "display": {
-              "display_string": "+11 Stamina",
+              "display_string": "+7 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1234,13 +1231,61 @@
           },
           {
             "type": {
-              "type": "EXTRA_ARMOR",
-              "name": "Bonus Armor"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 50,
+            "value": 7,
+            "display": {
+              "display_string": "+7 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+50 Bonus Armor",
+              "display_string": "+8 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1251,18 +1296,18 @@
           }
         ],
         "sell_price": {
-          "value": 4630,
+          "value": 14001,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "46",
-            "copper": "30"
+            "gold": "1",
+            "silver": "40",
+            "copper": "1"
           }
         },
         "requirements": {
           "level": {
-            "value": 37,
-            "display_string": "Requires Level 37"
+            "value": 54,
+            "display_string": "Requires Level 54"
           }
         },
         "durability": {
@@ -1372,8 +1417,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 30,
+          "display_string": "Durability 30 / 35"
         }
       },
       {
@@ -1904,15 +1949,6 @@
           },
           "id": 13003
         },
-        "enchantments": [
-          {
-            "display_string": "Windfury 3",
-            "enchantment_id": 525,
-            "enchantment_slot": {
-              "id": 8
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2037,8 +2073,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 87,
+          "display_string": "Durability 87 / 100"
         }
       },
       {

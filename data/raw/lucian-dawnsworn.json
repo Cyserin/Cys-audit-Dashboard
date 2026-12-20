@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797704997000,
+    "last_login_timestamp": 1797740744000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -425,8 +425,8 @@
           "item_modified_appearance_id": 159468
         },
         "durability": {
-          "value": 89,
-          "display_string": "Durability 89 / 100"
+          "value": 82,
+          "display_string": "Durability 82 / 100"
         }
       },
       {
@@ -845,8 +845,8 @@
           "second_item_modified_appearance_id": 308363
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 80"
+          "value": 61,
+          "display_string": "Durability 61 / 80"
         }
       },
       {
@@ -1084,8 +1084,8 @@
           "item_modified_appearance_id": 162313
         },
         "durability": {
-          "value": 118,
-          "display_string": "Durability 118 / 135"
+          "value": 111,
+          "display_string": "Durability 111 / 135"
         }
       },
       {
@@ -1390,8 +1390,8 @@
           "item_modified_appearance_id": 223461
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 45"
+          "value": 38,
+          "display_string": "Durability 38 / 45"
         }
       },
       {
@@ -1565,8 +1565,8 @@
           "item_modified_appearance_id": 304932
         },
         "durability": {
-          "value": 51,
-          "display_string": "Durability 51 / 65"
+          "value": 45,
+          "display_string": "Durability 45 / 65"
         }
       },
       {
@@ -1710,8 +1710,8 @@
           "item_modified_appearance_id": 161906
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 55"
+          "value": 45,
+          "display_string": "Durability 45 / 55"
         }
       },
       {
@@ -1901,8 +1901,8 @@
           "item_modified_appearance_id": 104604
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 40"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -2176,33 +2176,33 @@
           "item_modified_appearance_id": 308489
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 45"
+          "value": 36,
+          "display_string": "Durability 36 / 45"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20505?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22334?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20505
+          "id": 22334
         },
         "slot": {
           "type": "FINGER_1",
           "name": "Ring 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Chivalrous Signet",
+        "name": "Band of Mending",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20505?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22334?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20505
+          "id": 22334
         },
         "item_class": {
           "key": {
@@ -2226,7 +2226,7 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
+        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
@@ -2236,22 +2236,6 @@
             "value": 7,
             "display": {
               "display_string": "+7 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2281,10 +2265,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 6,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Damage",
+              "display_string": "+10 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2298,10 +2282,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 18,
+            "value": 31,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Spell Healing",
+              "display_string": "+31 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2312,12 +2313,18 @@
           }
         ],
         "sell_price": {
-          "value": 12722,
+          "value": 21936,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
+            "gold": "2",
+            "silver": "19",
+            "copper": "36"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "is_subclass_hidden": true
@@ -2562,9 +2569,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18472?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270276
+          "id": 18472
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2573,15 +2580,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Cleansed Vilebranch Icon",
+        "name": "Royal Seal of Eldre'Thalas",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270276?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18472?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270276
+          "id": 18472
         },
         "item_class": {
           "key": {
@@ -2605,17 +2612,50 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
             "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Critical Strike",
+              "display_string": "+7 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 22,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+22 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 15,
+            "display": {
+              "display_string": "+15 Nature Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2629,23 +2669,29 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318004?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318477?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Stolen Power",
-              "id": 1318004
+              "name": "Royal Seal of Eldre'Thalas",
+              "id": 1318477
             },
-            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+            "description": "Equip: Restores 9 Mana per 5 sec in Haunted areas.\r\n\r\n"
           }
         ],
-        "sell_price": {
-          "value": 9576,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "95",
-            "copper": "76"
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Paladin",
+                "id": 2
+              }
+            ],
+            "display_string": "Classes: Paladin"
           }
         },
+        "description": "Blessed by the Shen'dralar Ancients.",
         "is_subclass_hidden": true
       },
       {
@@ -2964,8 +3010,8 @@
           "item_modified_appearance_id": 160907
         },
         "durability": {
-          "value": 88,
-          "display_string": "Durability 88 / 90"
+          "value": 80,
+          "display_string": "Durability 80 / 90"
         }
       },
       {

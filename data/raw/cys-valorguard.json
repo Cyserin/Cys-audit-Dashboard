@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797718276000,
+    "last_login_timestamp": 1797734140000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -254,8 +254,8 @@
           }
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 80"
+          "value": 70,
+          "display_string": "Durability 70 / 80"
         }
       },
       {
@@ -515,8 +515,8 @@
           }
         },
         "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 80"
+          "value": 73,
+          "display_string": "Durability 73 / 80"
         }
       },
       {
@@ -682,8 +682,8 @@
           }
         },
         "durability": {
-          "value": 83,
-          "display_string": "Durability 83 / 85"
+          "value": 72,
+          "display_string": "Durability 72 / 85"
         }
       },
       {
@@ -797,8 +797,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 30"
+          "value": 28,
+          "display_string": "Durability 28 / 30"
         }
       },
       {
@@ -943,8 +943,8 @@
           }
         },
         "durability": {
-          "value": 93,
-          "display_string": "Durability 93 / 100"
+          "value": 79,
+          "display_string": "Durability 79 / 100"
         }
       },
       {
@@ -1072,8 +1072,8 @@
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 57,
+          "display_string": "Durability 57 / 65"
         }
       },
       {
@@ -1464,8 +1464,8 @@
           "display_string": "Battlegear of Heroism (1/8)"
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 49,
+          "display_string": "Durability 49 / 55"
         }
       },
       {
@@ -1780,9 +1780,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270275?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 270275
         },
         "slot": {
           "type": "TRINKET_2",
@@ -1791,15 +1791,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Argent Dawn Commission",
+        "name": "Cleansed Vilebranch Medallion",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270275?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 270275
         },
         "item_class": {
           "key": {
@@ -1823,8 +1823,47 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "description": "Equipping this badge is an indication of service to the Argent Dawn.",
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318001?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Authority",
+              "id": 1318001
+            },
+            "description": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
+          }
+        ],
+        "sell_price": {
+          "value": 9540,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "95",
+            "copper": "40"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2126,8 +2165,8 @@
           "display_string": "Dal'Rend's Arms (2/2)"
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 90"
+          "value": 71,
+          "display_string": "Durability 71 / 90"
         }
       },
       {
@@ -2303,8 +2342,8 @@
           "display_string": "Dal'Rend's Arms (2/2)"
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 90"
+          "value": 75,
+          "display_string": "Durability 75 / 90"
         }
       },
       {
@@ -2422,8 +2461,8 @@
           }
         },
         "durability": {
-          "value": 240,
-          "display_string": "Durability 240 / 240"
+          "value": 222,
+          "display_string": "Durability 222 / 240"
         }
       },
       {

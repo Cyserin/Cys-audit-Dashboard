@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797707146000,
+    "last_login_timestamp": 1797736933000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -410,8 +410,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 84,
-          "display_string": "Durability 84 / 85"
+          "value": 50,
+          "display_string": "Durability 50 / 85"
         }
       },
       {
@@ -792,8 +792,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 70"
+          "value": 48,
+          "display_string": "Durability 48 / 70"
         }
       },
       {
@@ -1143,8 +1143,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 134,
-          "display_string": "Durability 134 / 140"
+          "value": 79,
+          "display_string": "Durability 79 / 140"
         }
       },
       {
@@ -1294,8 +1294,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 31,
+          "display_string": "Durability 31 / 50"
         }
       },
       {
@@ -1559,8 +1559,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 87,
-          "display_string": "Durability 87 / 90"
+          "value": 53,
+          "display_string": "Durability 53 / 90"
         }
       },
       {
@@ -1836,8 +1836,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 70"
+          "value": 36,
+          "display_string": "Durability 36 / 70"
         }
       },
       {
@@ -2118,8 +2118,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 28,
+          "display_string": "Durability 28 / 40"
         }
       },
       {
@@ -2395,8 +2395,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 33,
+          "display_string": "Durability 33 / 50"
         }
       },
       {
@@ -2791,9 +2791,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 13209
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2805,12 +2805,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blackhand's Breadth",
+        "name": "Seal of the Dawn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 13209
         },
         "item_class": {
           "key": {
@@ -2834,38 +2834,19 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Increased Critical 1 - Melee and Ranged",
-              "id": 1318954
+              "name": "Seal of the Dawn",
+              "id": 23930
             },
-            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
-          },
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Blackhand's Breadth",
-              "id": 1318944
-            },
-            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
-        "sell_price": {
-          "value": 23033,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
-          }
-        },
         "is_subclass_hidden": true
       },
       {
@@ -2992,9 +2973,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12225?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/279910?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12225
+          "id": 279910
         },
         "slot": {
           "type": "MAIN_HAND",
@@ -3003,15 +2984,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Blump Family Fishing Pole",
+        "name": "Beastslayer's Trident",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12225?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/279910?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12225
+          "id": 279910
         },
         "item_class": {
           "key": {
@@ -3022,10 +3003,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/20?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Fishing Pole",
-          "id": 20
+          "name": "Polearm",
+          "id": 6
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -3037,33 +3018,66 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 13,
-            "max_value": 21,
-            "display_string": "13 - 21 Damage",
+            "min_value": 140,
+            "max_value": 210,
+            "display_string": "140 - 210 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3000,
-            "display_string": "Speed 3.00"
+            "value": 3300,
+            "display_string": "Speed 3.30"
           },
           "dps": {
-            "value": 5.666666,
-            "display_string": "(5.7 damage per second)"
+            "value": 53.0303,
+            "display_string": "(53.0 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "BONUS_STAT_FISHING_SKILL,",
-              "name": "Fishing Skill"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 3,
+            "value": 26,
+            "display": {
+              "display_string": "+26 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 16,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Fishing Skill",
+              "display_string": "+16 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_ATTACK_POWER_VS_BEAST,",
+              "name": "Attack Power Vs Beasts"
+            },
+            "value": 33,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+33 Attack Power Vs Beasts",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3074,30 +3088,28 @@
           }
         ],
         "sell_price": {
-          "value": 187,
+          "value": 68297,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "1",
-            "copper": "87"
+            "gold": "6",
+            "silver": "82",
+            "copper": "97"
           }
         },
-        "requirements": {
-          "skill": {
-            "profession": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/profession/356?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Fishing",
-              "id": 356
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/280059?namespace=static-1.60.1_70399-forever-us"
             },
-            "level": 1,
-            "display_string": "Requires Fishing (1)"
-          }
+            "name": "Tuskblade Halberd",
+            "id": 280059
+          },
+          "display_string": "Transmogrified to:\nTuskblade Halberd",
+          "item_modified_appearance_id": 311399
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 80,
+          "display_string": "Durability 80 / 100"
         }
       },
       {
@@ -3249,9 +3261,20 @@
             "display_string": "Requires Level 58"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/280059?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Tuskblade Halberd",
+            "id": 280059
+          },
+          "display_string": "Transmogrified to:\nTuskblade Halberd",
+          "item_modified_appearance_id": 311399
+        },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 57,
+          "display_string": "Durability 57 / 75"
         }
       },
       {
