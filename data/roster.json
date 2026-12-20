@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T04:53:35.672Z",
+  "updated": "2026-12-20T14:28:57.055Z",
   "region": "us",
-  "raidAvg": 59.6,
+  "raidAvg": 59.8,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -11,7 +11,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797703187000,
+      "lastLogin": 1797747769000,
       "avgIlvl": 62.4,
       "lowest": {
         "slot": "HANDS",
@@ -179,7 +179,7 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797734140000,
+      "lastLogin": 1797750764000,
       "avgIlvl": 58.9,
       "lowest": {
         "slot": "RANGED",
@@ -541,7 +541,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797696335000,
+      "lastLogin": 1797772516000,
       "avgIlvl": 62.7,
       "lowest": {
         "slot": "HANDS",
@@ -706,19 +706,20 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797740744000,
+      "lastLogin": 1797747533000,
       "avgIlvl": 61,
       "lowest": {
-        "slot": "FEET",
-        "ilvl": 50,
-        "name": "Revenant Boots of Healing"
+        "slot": "TRINKET_2",
+        "ilvl": 51,
+        "name": "Cleansed Vilebranch Icon"
       },
       "emptySlots": [],
       "unknownIlvlSlots": [
         "HEAD"
       ],
       "missingEnchants": [
-        "SHOULDER"
+        "SHOULDER",
+        "FEET"
       ],
       "slots": {
         "HEAD": {
@@ -778,11 +779,11 @@
           "inventoryType": "LEGS"
         },
         "FEET": {
-          "name": "Revenant Boots of Healing",
-          "id": 10131,
-          "quality": "UNCOMMON",
-          "ilvl": 50,
-          "enchanted": true,
+          "name": "Verdant Footpads",
+          "id": 13954,
+          "quality": "RARE",
+          "ilvl": 61,
+          "enchanted": false,
           "inventoryType": "FEET"
         },
         "WRIST": {
@@ -826,10 +827,10 @@
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Royal Seal of Eldre'Thalas",
-          "id": 18472,
-          "quality": "RARE",
-          "ilvl": 62,
+          "name": "Cleansed Vilebranch Icon",
+          "id": 270276,
+          "quality": "UNCOMMON",
+          "ilvl": 51,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -1763,7 +1764,7 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797736308000,
+      "lastLogin": 1797766766000,
       "avgIlvl": 60.1,
       "lowest": {
         "slot": "HEAD",
@@ -1909,12 +1910,12 @@
           "inventoryType": "WEAPON"
         },
         "OFF_HAND": {
-          "name": "Draconian Deflector",
-          "id": 12602,
+          "name": "Argent Avenger",
+          "id": 13246,
           "quality": "RARE",
-          "ilvl": 63,
-          "enchanted": false,
-          "inventoryType": "SHIELD"
+          "ilvl": 62,
+          "enchanted": true,
+          "inventoryType": "WEAPON"
         },
         "RANGED": {
           "name": "Blackcrow",
@@ -1950,19 +1951,18 @@
       "class": "Druid",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797733107000,
-      "avgIlvl": 61.5,
+      "lastLogin": 1797747641000,
+      "avgIlvl": 61.4,
       "lowest": {
         "slot": "SHOULDER",
         "ilvl": 54,
-        "name": "Living Shoulders"
+        "name": "Ironfeather Shoulders"
       },
       "emptySlots": [],
       "unknownIlvlSlots": [],
       "missingEnchants": [
         "HEAD",
-        "SHOULDER",
-        "FEET"
+        "SHOULDER"
       ],
       "slots": {
         "HEAD": {
@@ -1974,16 +1974,16 @@
           "inventoryType": "HEAD"
         },
         "NECK": {
-          "name": "Animated Chain Necklace",
-          "id": 18723,
+          "name": "Nacreous Shell Necklace",
+          "id": 22403,
           "quality": "RARE",
-          "ilvl": 62,
+          "ilvl": 61,
           "enchanted": true,
           "inventoryType": "NECK"
         },
         "SHOULDER": {
-          "name": "Living Shoulders",
-          "id": 15061,
+          "name": "Ironfeather Shoulders",
+          "id": 15067,
           "quality": "RARE",
           "ilvl": 54,
           "enchanted": false,
@@ -1998,18 +1998,18 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Robes of the Exalted",
-          "id": 13346,
+          "name": "Ironfeather Breastplate",
+          "id": 15066,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 58,
           "enchanted": true,
-          "inventoryType": "ROBE"
+          "inventoryType": "CHEST"
         },
         "WAIST": {
-          "name": "Whipvine Cord",
-          "id": 18327,
-          "quality": "RARE",
-          "ilvl": 59,
+          "name": "Belt of the Archmage",
+          "id": 18405,
+          "quality": "EPIC",
+          "ilvl": 62,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
@@ -2022,58 +2022,58 @@
           "inventoryType": "LEGS"
         },
         "FEET": {
-          "name": "Faith Healer's Boots",
-          "id": 22247,
+          "name": "Dragonrider Boots",
+          "id": 18102,
           "quality": "RARE",
           "ilvl": 63,
-          "enchanted": false,
+          "enchanted": true,
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Feralheart Bindings",
-          "id": 226782,
+          "name": "Feralheart Wraps",
+          "id": 226775,
           "quality": "RARE",
           "ilvl": 65,
           "enchanted": true,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Hands of the Exalted Herald",
-          "id": 12554,
+          "name": "Hands of Power",
+          "id": 13253,
           "quality": "RARE",
-          "ilvl": 59,
+          "ilvl": 60,
           "enchanted": true,
           "inventoryType": "HAND"
         },
         "FINGER_1": {
-          "name": "Blessed Band of Light",
-          "id": 272407,
+          "name": "Songstone of Ironforge",
+          "id": 12543,
           "quality": "RARE",
-          "ilvl": 65,
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
         "FINGER_2": {
-          "name": "Band of Mending",
-          "id": 22334,
+          "name": "Don Mauricio's Band of Domination",
+          "id": 22433,
           "quality": "RARE",
-          "ilvl": 62,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Royal Seal of Eldre'Thalas",
-          "id": 18470,
+          "name": "Eye of the Beast",
+          "id": 13968,
           "quality": "RARE",
-          "ilvl": 62,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Rune of the Dawn",
-          "id": 19812,
+          "name": "Draconic Infused Emblem",
+          "id": 22268,
           "quality": "RARE",
-          "ilvl": 61,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -2086,24 +2086,24 @@
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
-          "name": "Gift of the Elven Magi",
-          "id": 13360,
-          "quality": "RARE",
-          "ilvl": 63,
+          "name": "Hand of Edward the Odd",
+          "id": 2243,
+          "quality": "EPIC",
+          "ilvl": 62,
           "enchanted": true,
-          "inventoryType": "WEAPONMAINHAND"
+          "inventoryType": "WEAPON"
         },
         "OFF_HAND": {
-          "name": "Penelope's Rose",
-          "id": 15805,
+          "name": "Tome of the Lost",
+          "id": 22253,
           "quality": "RARE",
-          "ilvl": 61,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "HOLDABLE"
         },
         "RANGED": {
-          "name": "Idol of Synthesis",
-          "id": 272429,
+          "name": "Swarming Idol",
+          "id": 272430,
           "quality": "RARE",
           "ilvl": 65,
           "enchanted": false,
@@ -2636,15 +2636,17 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797708930000,
-      "avgIlvl": 54.4,
+      "lastLogin": 1797748933000,
+      "avgIlvl": 57.7,
       "lowest": {
-        "slot": "MAIN_HAND",
-        "ilvl": 30,
-        "name": "Big Iron Fishing Pole"
+        "slot": "CHEST",
+        "ilvl": 45,
+        "name": "Dawnrider's Chestpiece"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [],
+      "unknownIlvlSlots": [
+        "MAIN_HAND"
+      ],
       "missingEnchants": [
         "HEAD",
         "SHOULDER",
@@ -2778,10 +2780,10 @@
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
-          "name": "Big Iron Fishing Pole",
-          "id": 6367,
-          "quality": "COMMON",
-          "ilvl": 30,
+          "name": "Beastslayer's Trident",
+          "id": 279910,
+          "quality": "RARE",
+          "ilvl": null,
           "enchanted": false,
           "inventoryType": "TWOHWEAPON"
         },
@@ -2997,11 +2999,11 @@
       "name": "Shamalynne Rainwielder",
       "group": "bench",
       "role": "heal",
-      "level": 46,
+      "level": 47,
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797729869000,
+      "lastLogin": 1797743779000,
       "avgIlvl": 35.6,
       "lowest": {
         "slot": "RANGED",
@@ -3313,8 +3315,8 @@
       "class": "Priest",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797667523000,
-      "avgIlvl": 57.5,
+      "lastLogin": 1797760411000,
+      "avgIlvl": 58,
       "lowest": {
         "slot": "HANDS",
         "ilvl": 44,
@@ -3351,10 +3353,10 @@
           "inventoryType": "NECK"
         },
         "SHOULDER": {
-          "name": "Mantle of Lost Hope",
-          "id": 22234,
+          "name": "Burial Shawl",
+          "id": 18681,
           "quality": "RARE",
-          "ilvl": 53,
+          "ilvl": 61,
           "enchanted": false,
           "inventoryType": "SHOULDER"
         },
@@ -3488,7 +3490,7 @@
       "class": "Priest",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797710920000,
+      "lastLogin": 1797745986000,
       "avgIlvl": 48.5,
       "lowest": {
         "slot": "FINGER_2",

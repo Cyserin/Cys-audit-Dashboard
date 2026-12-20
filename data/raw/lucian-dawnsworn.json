@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797740744000,
+    "last_login_timestamp": 1797747533000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -425,8 +425,8 @@
           "item_modified_appearance_id": 159468
         },
         "durability": {
-          "value": 82,
-          "display_string": "Durability 82 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -845,8 +845,8 @@
           "second_item_modified_appearance_id": 308363
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -1084,8 +1084,8 @@
           "item_modified_appearance_id": 162313
         },
         "durability": {
-          "value": 111,
-          "display_string": "Durability 111 / 135"
+          "value": 135,
+          "display_string": "Durability 135 / 135"
         }
       },
       {
@@ -1390,8 +1390,8 @@
           "item_modified_appearance_id": 223461
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1556,62 +1556,42 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/270090?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/4046?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Beggar's Leggings",
-            "id": 270090
+            "name": "Mistscape Pants",
+            "id": 4046
           },
-          "display_string": "Transmogrified to:\nBeggar's Leggings",
-          "item_modified_appearance_id": 304932
+          "display_string": "Transmogrified to:\nMistscape Pants",
+          "item_modified_appearance_id": 157623
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10131?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13954?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10131
+          "id": 13954
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Spell Power +4 and Armor +24",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/252452?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Mystic Heavy Armor Kit",
-              "id": 252452
-            },
-            "enchantment_id": 8485,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 11,
-        "bonus_list": [
-          12735
-        ],
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Revenant Boots of Healing",
+        "name": "Verdant Footpads",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10131?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13954?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10131
+          "id": 13954
         },
         "item_class": {
           "key": {
@@ -1622,23 +1602,23 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Plate",
-          "id": 4
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "FEET",
           "name": "Feet"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 330,
+          "value": 120,
           "display": {
-            "display_string": "330 Armor",
+            "display_string": "120 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1670,10 +1650,44 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 35,
+            "value": 38,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+35 Spell Healing",
+              "display_string": "+38 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 5,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+5 Mana Regeneration per 5 sec",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_SPELL_DAMAGE_VS_UNDEAD,",
+              "name": "Spell Damage Vs Undead"
+            },
+            "value": 21,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+21 Spell Damage Vs Undead",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1684,34 +1698,34 @@
           }
         ],
         "sell_price": {
-          "value": 7085,
+          "value": 20620,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "70",
-            "copper": "85"
+            "gold": "2",
+            "silver": "6",
+            "copper": "20"
           }
         },
         "requirements": {
           "level": {
-            "value": 45,
-            "display_string": "Requires Level 45"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/14932?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/16711?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Heroic Greaves",
-            "id": 14932
+            "name": "Shadowcraft Boots",
+            "id": 16711
           },
-          "display_string": "Transmogrified to:\nHeroic Greaves",
-          "item_modified_appearance_id": 161906
+          "display_string": "Transmogrified to:\nShadowcraft Boots",
+          "item_modified_appearance_id": 163026
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 55"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1901,8 +1915,8 @@
           "item_modified_appearance_id": 104604
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -2176,8 +2190,8 @@
           "item_modified_appearance_id": 308489
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -2569,9 +2583,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18472?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18472
+          "id": 270276
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2580,15 +2594,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Royal Seal of Eldre'Thalas",
+        "name": "Cleansed Vilebranch Icon",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18472?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18472
+          "id": 270276
         },
         "item_class": {
           "key": {
@@ -2612,50 +2626,17 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
+        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
             "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 22,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+22 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
-            },
-            "value": 15,
-            "display": {
-              "display_string": "+15 Nature Resistance",
+              "display_string": "+7 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2669,29 +2650,23 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318477?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318004?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Royal Seal of Eldre'Thalas",
-              "id": 1318477
+              "name": "Stolen Power",
+              "id": 1318004
             },
-            "description": "Equip: Restores 9 Mana per 5 sec in Haunted areas.\r\n\r\n"
+            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
           }
         ],
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Paladin",
-                "id": 2
-              }
-            ],
-            "display_string": "Classes: Paladin"
+        "sell_price": {
+          "value": 9576,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "95",
+            "copper": "76"
           }
         },
-        "description": "Blessed by the Shen'dralar Ancients.",
         "is_subclass_hidden": true
       },
       {
@@ -3010,8 +2985,8 @@
           "item_modified_appearance_id": 160907
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {

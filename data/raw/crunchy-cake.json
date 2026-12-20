@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797667523000,
+    "last_login_timestamp": 1797760411000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/specializations?namespace=profile-forever-us"
     },
@@ -261,8 +261,8 @@
           }
         },
         "durability": {
-          "value": 21,
-          "display_string": "Durability 21 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -376,9 +376,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/22234?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18681?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22234
+          "id": 18681
         },
         "slot": {
           "type": "SHOULDER",
@@ -390,12 +390,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Mantle of Lost Hope",
+        "name": "Burial Shawl",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/22234?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18681?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22234
+          "id": 18681
         },
         "item_class": {
           "key": {
@@ -420,9 +420,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 57,
+          "value": 65,
           "display": {
-            "display_string": "57 Armor",
+            "display_string": "65 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -437,9 +437,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 11,
+            "value": 16,
             "display": {
-              "display_string": "+11 Intellect",
+              "display_string": "+16 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -453,9 +453,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 5,
+            "value": 4,
             "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+4 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -466,47 +466,13 @@
           },
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 9,
+            "value": 20,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 26,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+26 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
-            },
-            "value": 4,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+4 Mana Regeneration per 5 sec",
+              "display_string": "+20 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -517,23 +483,23 @@
           }
         ],
         "sell_price": {
-          "value": 10114,
+          "value": 15668,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "1",
-            "copper": "14"
+            "silver": "56",
+            "copper": "68"
           }
         },
         "requirements": {
           "level": {
-            "value": 48,
-            "display_string": "Requires Level 48"
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "durability": {
-          "value": 0,
-          "display_string": "Durability 0 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -719,8 +685,8 @@
           }
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -864,8 +830,8 @@
           }
         },
         "durability": {
-          "value": 12,
-          "display_string": "Durability 12 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -994,8 +960,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1111,8 +1077,8 @@
           }
         },
         "durability": {
-          "value": 0,
-          "display_string": "Durability 0 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1227,8 +1193,8 @@
           }
         },
         "durability": {
-          "value": 14,
-          "display_string": "Durability 14 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1335,8 +1301,8 @@
           }
         },
         "durability": {
-          "value": 15,
-          "display_string": "Durability 15 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -2030,8 +1996,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2150,8 +2116,8 @@
           }
         },
         "durability": {
-          "value": 19,
-          "display_string": "Durability 19 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
