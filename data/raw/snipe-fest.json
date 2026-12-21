@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797792286000,
+    "last_login_timestamp": 1797826285000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -276,8 +276,8 @@
           }
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -502,8 +502,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 70"
+          "value": 69,
+          "display_string": "Durability 69 / 70"
         }
       },
       {
@@ -662,8 +662,8 @@
           }
         },
         "durability": {
-          "value": 94,
-          "display_string": "Durability 94 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -970,8 +970,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 75"
+          "value": 74,
+          "display_string": "Durability 74 / 75"
         }
       },
       {
@@ -1205,8 +1205,8 @@
           "display_string": "Beaststalker Armor (1/8)"
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1465,8 +1465,8 @@
           "display_string": "Beastmaster Armor (1/8)"
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1640,26 +1640,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/276734?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19325?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276734
+          "id": 19325
         },
         "slot": {
           "type": "FINGER_1",
           "name": "Ring 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Wrex's Pinky Ring",
+        "name": "Don Julio's Band",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/276734?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19325?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276734
+          "id": 19325
         },
         "item_class": {
           "key": {
@@ -1683,32 +1683,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "limit_category": "Unique-Equipped: Band of Don (1)",
         "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 11,
-            "display": {
-              "display_string": "+11 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
           {
             "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 9,
+            "value": 10,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1719,13 +1703,47 @@
           },
           {
             "type": {
-              "type": "HEALTH_REGEN",
-              "name": "Health Per 5 Sec."
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 9,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Health Per 5 Sec.",
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Attack Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1736,18 +1754,18 @@
           }
         ],
         "sell_price": {
-          "value": 12713,
+          "value": 188888,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "13"
+            "gold": "18",
+            "silver": "88",
+            "copper": "88"
           }
         },
         "requirements": {
           "level": {
-            "value": 47,
-            "display_string": "Requires Level 47"
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
         },
         "is_subclass_hidden": true
@@ -2410,8 +2428,8 @@
           }
         },
         "durability": {
-          "value": 99,
-          "display_string": "Durability 99 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2540,8 +2558,8 @@
           }
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {

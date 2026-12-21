@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 33,
-    "experience": 31467,
+    "experience": 49537,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797665195000,
+    "last_login_timestamp": 1797823190000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/specializations?namespace=profile-forever-us"
     },
@@ -216,25 +216,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/1801?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270044?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 1801
+          "id": 270044
         },
         "slot": {
           "type": "SHOULDER",
           "name": "Shoulders"
         },
         "quantity": 1,
+        "context": 11,
         "quality": {
-          "type": "POOR",
-          "name": "Poor"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Rawhide Shoulderpads",
+        "name": "Darkshire Shoulderguards",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/1801?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270044?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 1801
+          "id": 270044
         },
         "item_class": {
           "key": {
@@ -254,10 +255,14 @@
           "type": "SHOULDER",
           "name": "Shoulder"
         },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
         "armor": {
-          "value": 58,
+          "value": 76,
           "display": {
-            "display_string": "58 Armor",
+            "display_string": "76 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -266,24 +271,53 @@
             }
           }
         },
+        "stats": [
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "sell_price": {
-          "value": 418,
+          "value": 1484,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "4",
-            "copper": "18"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 20,
-            "display_string": "Requires Level 20"
+            "silver": "14",
+            "copper": "84"
           }
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -472,8 +506,8 @@
           }
         },
         "durability": {
-          "value": 81,
-          "display_string": "Durability 81 / 85"
+          "value": 69,
+          "display_string": "Durability 69 / 85"
         }
       },
       {
@@ -583,8 +617,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 21,
+          "display_string": "Durability 21 / 25"
         }
       },
       {
@@ -706,8 +740,8 @@
           }
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 65"
+          "value": 52,
+          "display_string": "Durability 52 / 65"
         }
       },
       {
@@ -856,8 +890,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 40"
+          "value": 31,
+          "display_string": "Durability 31 / 40"
         }
       },
       {
@@ -929,8 +963,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 30"
+          "value": 23,
+          "display_string": "Durability 23 / 30"
         }
       },
       {
@@ -1077,8 +1111,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 26,
+          "display_string": "Durability 26 / 30"
         }
       },
       {
@@ -1455,8 +1489,8 @@
           }
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 61,
+          "display_string": "Durability 61 / 70"
         }
       },
       {
@@ -1536,8 +1570,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 49,
+          "display_string": "Durability 49 / 55"
         }
       },
       {
@@ -1638,8 +1672,8 @@
           }
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 65"
+          "value": 53,
+          "display_string": "Durability 53 / 65"
         }
       },
       {
