@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 57,
-    "experience": 37714,
+    "level": 58,
+    "experience": 24829,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797816468000,
+    "last_login_timestamp": 1797867969000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 40,
+          "display_string": "Durability 40 / 50"
         }
       },
       {
@@ -497,8 +497,8 @@
           }
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 45"
+          "value": 37,
+          "display_string": "Durability 37 / 45"
         }
       },
       {
@@ -685,8 +685,8 @@
           }
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 80"
+          "value": 68,
+          "display_string": "Durability 68 / 80"
         }
       },
       {
@@ -832,8 +832,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 27,
+          "display_string": "Durability 27 / 30"
         }
       },
       {
@@ -978,8 +978,8 @@
           }
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 65"
+          "value": 57,
+          "display_string": "Durability 57 / 65"
         }
       },
       {
@@ -1107,8 +1107,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 40"
+          "value": 35,
+          "display_string": "Durability 35 / 40"
         }
       },
       {
@@ -1248,8 +1248,8 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 25"
+          "value": 22,
+          "display_string": "Durability 22 / 25"
         }
       },
       {
@@ -1339,8 +1339,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 23,
+          "display_string": "Durability 23 / 25"
         }
       },
       {
@@ -1571,83 +1571,13 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10455?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 10455
-        },
-        "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Chained Essence of Eranikus",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10455?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 10455
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique",
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/12766?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cloud of Chained Essence",
-              "id": 12766
-            },
-            "description": "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 16580,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "65",
-            "copper": "80"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 270276
         },
         "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
         },
         "quantity": 1,
         "context": 11,
@@ -1723,6 +1653,100 @@
             "gold": "0",
             "silver": "95",
             "copper": "76"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 274615
+        },
+        "slot": {
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Heart of the Primeval",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274615?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 274615
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "FROST_RESISTANCE",
+              "name": "Frost Resistance"
+            },
+            "value": 18,
+            "display": {
+              "display_string": "+18 Frost Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1295233?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Heart of the Primeval",
+              "id": 1295233
+            },
+            "description": "Use: Increases damage and healing done by magical spells and effects by up to 19 for 30 sec. (6 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 5444,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "54",
+            "copper": "44"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 35,
+            "display_string": "Requires Level 35"
           }
         },
         "is_subclass_hidden": true
@@ -1930,8 +1954,8 @@
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 81,
+          "display_string": "Durability 81 / 90"
         }
       },
       {
@@ -2137,8 +2161,8 @@
         },
         "description": "Woe to those who oppose.",
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 59,
+          "display_string": "Durability 59 / 65"
         }
       },
       {

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797826708000,
+    "last_login_timestamp": 1797841898000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/cys-valorguard/specializations?namespace=profile-forever-us"
     },
@@ -2282,9 +2282,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18466?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 18466
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2293,15 +2293,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Carrot on a Stick",
+        "name": "Royal Seal of Eldre'Thalas",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18466?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 18466
         },
         "item_class": {
           "key": {
@@ -2325,28 +2325,57 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
-        "spells": [
+        "unique_equipped": "Unique",
+        "stats": [
           {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Mount Speed",
-              "id": 13587
+            "type": {
+              "type": "BLOCK_VALUE",
+              "name": "Block Value"
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "value": 30,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+30 Block Value",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 15,
+            "display": {
+              "display_string": "+15 Nature Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
-        "sell_price": {
-          "value": 9347,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "93",
-            "copper": "47"
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Warrior",
+                "id": 1
+              }
+            ],
+            "display_string": "Classes: Warrior"
           }
         },
+        "description": "Blessed by the Shen'dralar Ancients.",
         "is_subclass_hidden": true
       },
       {
