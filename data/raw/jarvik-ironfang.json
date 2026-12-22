@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797824484000,
+    "last_login_timestamp": 1797896442000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -2402,128 +2402,13 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13098?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13098
-        },
-        "slot": {
-          "type": "FINGER_1",
-          "name": "Ring 1"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Painweaver Band",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13098?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13098
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 9,
-            "display": {
-              "display_string": "+9 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 14,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+14 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 12,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+12 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 23033,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/272408?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 272408
         },
         "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
+          "type": "FINGER_1",
+          "name": "Ring 1"
         },
         "quantity": 1,
         "context": 14,
@@ -2632,26 +2517,141 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13098?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 13098
+        },
+        "slot": {
+          "type": "FINGER_2",
+          "name": "Ring 2"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Painweaver Band",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13098?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 13098
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 9,
+            "display": {
+              "display_string": "+9 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 12,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+12 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/280074?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 280074
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Seal of the Dawn",
+        "name": "Scalding Flamehoof",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280074?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 280074
         },
         "item_class": {
           "key": {
@@ -2675,19 +2675,117 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 4,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+4 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1309551?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Seal of the Dawn",
-              "id": 23930
+              "name": "Scalding Flamehoof",
+              "id": 1309551
             },
-            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Use: Increases Fire damage taken by 14% and movement speed by 14% for 20 sec. (5 Min Cooldown)"
           }
         ],
+        "sell_price": {
+          "value": 21120,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "11",
+            "copper": "20"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 57,
+            "display_string": "Requires Level 57"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2894,9 +2992,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279910?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12225?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279910
+          "id": 12225
         },
         "slot": {
           "type": "MAIN_HAND",
@@ -2905,15 +3003,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "COMMON",
+          "name": "Common"
         },
-        "name": "Beastslayer's Trident",
+        "name": "Blump Family Fishing Pole",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279910?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12225?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279910
+          "id": 12225
         },
         "item_class": {
           "key": {
@@ -2924,10 +3022,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/20?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Polearm",
-          "id": 6
+          "name": "Fishing Pole",
+          "id": 20
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -2939,66 +3037,33 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 140,
-            "max_value": 210,
-            "display_string": "140 - 210 Damage",
+            "min_value": 13,
+            "max_value": 21,
+            "display_string": "13 - 21 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3300,
-            "display_string": "Speed 3.30"
+            "value": 3000,
+            "display_string": "Speed 3.00"
           },
           "dps": {
-            "value": 53.0303,
-            "display_string": "(53.0 damage per second)"
+            "value": 5.666666,
+            "display_string": "(5.7 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "BONUS_STAT_FISHING_SKILL,",
+              "name": "Fishing Skill"
             },
-            "value": 26,
-            "display": {
-              "display_string": "+26 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
-            },
-            "value": 16,
+            "value": 3,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+16 Hit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "BONUS_STAT_ATTACK_POWER_VS_BEAST,",
-              "name": "Attack Power Vs Beasts"
-            },
-            "value": 33,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+33 Attack Power Vs Beasts",
+              "display_string": "+3 Fishing Skill",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3009,28 +3074,30 @@
           }
         ],
         "sell_price": {
-          "value": 68297,
+          "value": 187,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "6",
-            "silver": "82",
-            "copper": "97"
+            "gold": "0",
+            "silver": "1",
+            "copper": "87"
           }
         },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/280059?namespace=static-1.60.1_70399-forever-us"
+        "requirements": {
+          "skill": {
+            "profession": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/profession/356?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Fishing",
+              "id": 356
             },
-            "name": "Tuskblade Halberd",
-            "id": 280059
-          },
-          "display_string": "Transmogrified to:\nTuskblade Halberd",
-          "item_modified_appearance_id": 311399
+            "level": 1,
+            "display_string": "Requires Fishing (1)"
+          }
         },
         "durability": {
-          "value": 99,
-          "display_string": "Durability 99 / 100"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -3181,17 +3248,6 @@
             "value": 58,
             "display_string": "Requires Level 58"
           }
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/280059?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Tuskblade Halberd",
-            "id": 280059
-          },
-          "display_string": "Transmogrified to:\nTuskblade Halberd",
-          "item_modified_appearance_id": 311399
         },
         "durability": {
           "value": 62,

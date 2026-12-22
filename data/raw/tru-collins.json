@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 58,
-    "experience": 24829,
+    "experience": 175867,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797867969000,
+    "last_login_timestamp": 1797903864000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -497,8 +497,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -685,8 +685,8 @@
           }
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 80"
+          "value": 79,
+          "display_string": "Durability 79 / 80"
         }
       },
       {
@@ -832,8 +832,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -978,8 +978,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1107,8 +1107,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 40"
+          "value": 39,
+          "display_string": "Durability 39 / 40"
         }
       },
       {
@@ -1248,8 +1248,8 @@
           }
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 25"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -1339,8 +1339,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -1571,13 +1571,108 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/11832?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11832
+        },
+        "slot": {
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Burst of Knowledge",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11832?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11832
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 8,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+8 Mana Regeneration per 5 sec",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/15646?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Burst of Knowledge",
+              "id": 15646
+            },
+            "description": "Use: Reduces the Mana cost of all spells by 150 for 10 sec. (6 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 18047,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "80",
+            "copper": "47"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 53,
+            "display_string": "Requires Level 53"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 270276
         },
         "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
         },
         "quantity": 1,
         "context": 11,
@@ -1653,100 +1748,6 @@
             "gold": "0",
             "silver": "95",
             "copper": "76"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 274615
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Heart of the Primeval",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274615?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 274615
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
-            },
-            "value": 18,
-            "display": {
-              "display_string": "+18 Frost Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1295233?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Heart of the Primeval",
-              "id": 1295233
-            },
-            "description": "Use: Increases damage and healing done by magical spells and effects by up to 19 for 30 sec. (6 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 5444,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "54",
-            "copper": "44"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 35,
-            "display_string": "Requires Level 35"
           }
         },
         "is_subclass_hidden": true
@@ -1954,8 +1955,8 @@
           }
         },
         "durability": {
-          "value": 81,
-          "display_string": "Durability 81 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -2161,8 +2162,8 @@
         },
         "description": "Woe to those who oppose.",
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
