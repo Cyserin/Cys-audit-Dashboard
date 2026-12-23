@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798006403000,
+    "last_login_timestamp": 1798050309000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -254,8 +254,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 50"
+          "value": 42,
+          "display_string": "Durability 42 / 50"
         }
       },
       {
@@ -737,8 +737,8 @@
           }
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 80"
+          "value": 64,
+          "display_string": "Durability 64 / 80"
         }
       },
       {
@@ -884,8 +884,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 25,
+          "display_string": "Durability 25 / 30"
         }
       },
       {
@@ -1138,8 +1138,8 @@
           }
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 40"
+          "value": 35,
+          "display_string": "Durability 35 / 40"
         }
       },
       {
@@ -1279,8 +1279,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 22,
+          "display_string": "Durability 22 / 25"
         }
       },
       {
@@ -1502,8 +1502,8 @@
           "display_string": "Stormcloth Regalia (1/6)"
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 21,
+          "display_string": "Durability 21 / 25"
         }
       },
       {
@@ -1745,26 +1745,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11832?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19990?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11832
+          "id": 19990
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Burst of Knowledge",
+        "name": "Blessed Prayer Beads",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11832?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19990?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11832
+          "id": 19990
         },
         "item_class": {
           "key": {
@@ -1788,112 +1788,17 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
-            },
-            "value": 8,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+8 Mana Regeneration per 5 sec",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/15646?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Burst of Knowledge",
-              "id": 15646
-            },
-            "description": "Use: Reduces the Mana cost of all spells by 150 for 10 sec. (6 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 18047,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "80",
-            "copper": "47"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 53,
-            "display_string": "Requires Level 53"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11819?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11819
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Second Wind",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11819?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11819
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 5,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Spell Damage",
+              "display_string": "+4 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1907,10 +1812,26 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 15,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+15 Spell Healing",
+              "display_string": "+11 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SHADOW_RESISTANCE",
+              "name": "Shadow Resistance"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Shadow Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1924,27 +1845,106 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/15604?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/24354?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Second Wind",
-              "id": 15604
+              "name": "Prayer Beads Blessing",
+              "id": 24354
             },
-            "description": "Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown)"
+            "description": "Use: Heal your target for 583 to 713. Usable while Silenced. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 18949,
+          "value": 12722,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "89",
-            "copper": "49"
+            "silver": "27",
+            "copper": "22"
           }
         },
         "requirements": {
-          "level": {
-            "value": 54,
-            "display_string": "Requires Level 54"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Priest",
+                "id": 5
+              }
+            ],
+            "display_string": "Classes: Priest"
+          }
+        },
+        "description": "A friend in need is a friend without beads.",
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11122
+        },
+        "slot": {
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Carrot on a Stick",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11122
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mount Speed",
+              "id": 13587
+            },
+            "description": "Equip: Increases mount speed by 3%."
+          }
+        ],
+        "sell_price": {
+          "value": 9347,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true

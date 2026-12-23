@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sunflower-radius/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797999995000,
+    "last_login_timestamp": 1798045495000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sunflower-radius/specializations?namespace=profile-forever-us"
     },
@@ -270,8 +270,8 @@
           "item_modified_appearance_id": 163457
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 70"
+          "value": 69,
+          "display_string": "Durability 69 / 70"
         }
       },
       {
@@ -600,8 +600,8 @@
           "second_item_modified_appearance_id": 159897
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 60"
+          "value": 59,
+          "display_string": "Durability 59 / 60"
         }
       },
       {
@@ -828,8 +828,8 @@
           "item_modified_appearance_id": 158998
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 80"
+          "value": 78,
+          "display_string": "Durability 78 / 80"
         }
       },
       {
@@ -986,8 +986,8 @@
           "item_modified_appearance_id": 160045
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1132,8 +1132,8 @@
           }
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 90"
+          "value": 89,
+          "display_string": "Durability 89 / 90"
         }
       },
       {
@@ -1312,8 +1312,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1611,8 +1611,8 @@
           "display_string": "Feralheart Raiment (1/8)"
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
@@ -1786,8 +1786,8 @@
           "item_modified_appearance_id": 159320
         },
         "durability": {
-          "value": 21,
-          "display_string": "Durability 21 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -2203,26 +2203,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19812?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272439?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19812
+          "id": 272439
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Rune of the Dawn",
+        "name": "Serenity Field",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19812?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272439?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19812
+          "id": 272439
         },
         "item_class": {
           "key": {
@@ -2246,19 +2246,70 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "limit_category": "Unique-Equipped: Undermine Trinkets (1)",
+        "stats": [
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 21,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+21 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24198?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1291103?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Rune of the Dawn",
-              "id": 24198
+              "name": "Serenity",
+              "id": 1291103
             },
-            "description": "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Use: Increases Spirit by 72 for 15 sec. (6 Min Cooldown)"
           }
         ],
+        "sell_price": {
+          "value": 16250,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "62",
+            "copper": "50"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2591,8 +2642,8 @@
           "item_modified_appearance_id": 160391
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
