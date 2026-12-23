@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 59,
-    "experience": 33481,
+    "level": 60,
+    "experience": 0,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797919957000,
+    "last_login_timestamp": 1797975279000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -1438,26 +1438,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/273031?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/275738?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273031
+          "id": 275738
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Runemender's Seal",
+        "name": "Jereman's Bauble",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/273031?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/275738?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273031
+          "id": 275738
         },
         "item_class": {
           "key": {
@@ -1481,16 +1481,15 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 6,
+            "value": 11,
             "display": {
-              "display_string": "+6 Intellect",
+              "display_string": "+11 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1501,30 +1500,13 @@
           },
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 3,
+            "value": 15,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 9,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+9 Spell Healing",
+              "display_string": "+15 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1538,10 +1520,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 6,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spirit",
+              "display_string": "+7 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1552,18 +1534,12 @@
           }
         ],
         "sell_price": {
-          "value": 2664,
+          "value": 20952,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "26",
-            "copper": "64"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 27,
-            "display_string": "Requires Level 27"
+            "gold": "2",
+            "silver": "9",
+            "copper": "52"
           }
         },
         "is_subclass_hidden": true
@@ -1571,9 +1547,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10455?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17774?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10455
+          "id": 17774
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1585,12 +1561,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Chained Essence of Eranikus",
+        "name": "Mark of the Chosen",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10455?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17774?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10455
+          "id": 17774
         },
         "item_class": {
           "key": {
@@ -1614,26 +1590,26 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/12766?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/21969?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Cloud of Chained Essence",
-              "id": 12766
+              "name": "Mark of the Chosen",
+              "id": 21969
             },
-            "description": "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)"
+            "description": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
           }
         ],
         "sell_price": {
-          "value": 16580,
+          "value": 8164,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "65",
-            "copper": "80"
+            "gold": "0",
+            "silver": "81",
+            "copper": "64"
           }
         },
         "is_subclass_hidden": true

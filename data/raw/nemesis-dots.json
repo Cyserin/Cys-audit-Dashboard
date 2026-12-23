@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 53,
-    "experience": 7940,
+    "experience": 148189,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797914415000,
+    "last_login_timestamp": 1797976179000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -447,8 +447,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 44,
+          "display_string": "Durability 44 / 45"
         }
       },
       {
@@ -507,26 +507,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9434?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/20530?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9434
+          "id": 20530
         },
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Elemental Raiment",
+        "name": "Robes of Servitude",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9434?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/20530?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9434
+          "id": 20530
         },
         "item_class": {
           "key": {
@@ -543,17 +543,17 @@
           "id": 1
         },
         "inventory_type": {
-          "type": "CHEST",
+          "type": "ROBE",
           "name": "Chest"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 59,
+          "value": 75,
           "display": {
-            "display_string": "59 Armor",
+            "display_string": "75 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -565,24 +565,45 @@
         "stats": [
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 21,
+            "value": 10,
+            "display": {
+              "display_string": "+10 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 15,
+            "display": {
+              "display_string": "+15 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_FIRE_DAMAGE_DONE",
+              "name": "Fire Damage"
+            },
+            "value": 23,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+21 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "display": {
-              "display_string": "+5 to All Resistances",
+              "display_string": "+23 Fire Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -593,81 +614,13 @@
           },
           {
             "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
+              "type": "BONUS_STAT_SHADOW_DAMAGE_DONE",
+              "name": "Shadow Damage"
             },
-            "value": 5,
-            "is_hidden": true,
+            "value": 23,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Fire Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
-            },
-            "value": 5,
-            "is_hidden": true,
-            "display": {
-              "display_string": "+5 Frost Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SHADOW_RESISTANCE",
-              "name": "Shadow Resistance"
-            },
-            "value": 5,
-            "is_hidden": true,
-            "display": {
-              "display_string": "+5 Shadow Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
-            },
-            "value": 5,
-            "is_hidden": true,
-            "display": {
-              "display_string": "+5 Nature Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ARCANE_RESISTANCE",
-              "name": "Arcane Resistance"
-            },
-            "value": 5,
-            "is_hidden": true,
-            "display": {
-              "display_string": "+5 Arcane Resistance",
+              "display_string": "+23 Shadow Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -678,23 +631,17 @@
           }
         ],
         "sell_price": {
-          "value": 5648,
+          "value": 12722,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "56",
-            "copper": "48"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 36,
-            "display_string": "Requires Level 36"
+            "gold": "1",
+            "silver": "27",
+            "copper": "22"
           }
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 80"
+          "value": 76,
+          "display_string": "Durability 76 / 80"
         }
       },
       {
@@ -939,8 +886,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1509,26 +1456,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274615
+          "id": 11122
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Heart of the Primeval",
+        "name": "Carrot on a Stick",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274615?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274615
+          "id": 11122
         },
         "item_class": {
           "key": {
@@ -1553,49 +1500,25 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
-            },
-            "value": 18,
-            "display": {
-              "display_string": "+18 Frost Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1295233?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Heart of the Primeval",
-              "id": 1295233
+              "name": "Mount Speed",
+              "id": 13587
             },
-            "description": "Use: Increases damage and healing done by magical spells and effects by up to 19 for 30 sec. (6 Min Cooldown)"
+            "description": "Equip: Increases mount speed by 3%."
           }
         ],
         "sell_price": {
-          "value": 5444,
+          "value": 9347,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "54",
-            "copper": "44"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 35,
-            "display_string": "Requires Level 35"
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true
@@ -1603,26 +1526,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3456?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/20534?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3456
+          "id": 20534
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Dog Whistle",
+        "name": "Abyss Shard",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3456?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/20534?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3456
+          "id": 20534
         },
         "item_class": {
           "key": {
@@ -1646,16 +1569,33 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
         "stats": [
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 12,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+12 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "SHADOW_RESISTANCE",
               "name": "Shadow Resistance"
             },
-            "value": 5,
+            "value": 10,
             "display": {
-              "display_string": "+5 Shadow Resistance",
+              "display_string": "+10 Shadow Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1669,29 +1609,38 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/9515?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/25112?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Summon Tracking Hound",
-              "id": 9515
+              "name": "Summon Voidwalker",
+              "id": 25112
             },
-            "description": "Use: Summons a tracking hound that will protect you for 3 min. (10 Min Cooldown)"
+            "description": "Use: Casts your Summon Voidwalker spell with no mana or Soul Shard requirements. (15 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 2156,
+          "value": 12722,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "21",
-            "copper": "56"
+            "gold": "1",
+            "silver": "27",
+            "copper": "22"
           }
         },
         "requirements": {
-          "level": {
-            "value": 25,
-            "display_string": "Requires Level 25"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Warlock",
+                "id": 9
+              }
+            ],
+            "display_string": "Classes: Warlock"
           }
         },
+        "description": "Dark rituals are trapped in dark gems.",
         "is_subclass_hidden": true
       },
       {
