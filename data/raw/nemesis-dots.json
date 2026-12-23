@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 53,
-    "experience": 148189,
+    "level": 54,
+    "experience": 25571,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797976179000,
+    "last_login_timestamp": 1797991972000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -447,8 +447,8 @@
           }
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -640,8 +640,8 @@
           }
         },
         "durability": {
-          "value": 76,
-          "display_string": "Durability 76 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -1264,13 +1264,105 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/12102?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 12102
+        },
+        "slot": {
+          "type": "FINGER_1",
+          "name": "Ring 1"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Ring of the Aristocrat",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12102?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 12102
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 9042,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "90",
+            "copper": "42"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/273030?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 273030
         },
         "slot": {
-          "type": "FINGER_1",
-          "name": "Ring 1"
+          "type": "FINGER_2",
+          "name": "Ring 2"
         },
         "quantity": 1,
         "context": 1,
@@ -1364,118 +1456,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270081?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270081
-        },
-        "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Purified Ring",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270081?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 270081
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 12,
-            "display": {
-              "display_string": "+12 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
-            },
-            "value": 5,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+5 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 7376,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "73",
-            "copper": "76"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11122
+          "id": 274615
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Carrot on a Stick",
+        "name": "Heart of the Primeval",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274615?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 274615
         },
         "item_class": {
           "key": {
@@ -1500,25 +1500,49 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "FROST_RESISTANCE",
+              "name": "Frost Resistance"
+            },
+            "value": 18,
+            "display": {
+              "display_string": "+18 Frost Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1295233?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mount Speed",
-              "id": 13587
+              "name": "Heart of the Primeval",
+              "id": 1295233
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "description": "Use: Increases damage and healing done by magical spells and effects by up to 19 for 30 sec. (6 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 5444,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "silver": "54",
+            "copper": "44"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 35,
+            "display_string": "Requires Level 35"
           }
         },
         "is_subclass_hidden": true

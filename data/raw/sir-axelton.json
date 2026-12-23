@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sir-axelton/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797985032000,
+    "last_login_timestamp": 1798023987000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sir-axelton/specializations?namespace=profile-forever-us"
     },
@@ -1046,9 +1046,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13527?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12470?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13527
+          "id": 12470
         },
         "slot": {
           "type": "FEET",
@@ -1060,12 +1060,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Lavawalker Greaves",
+        "name": "Sandstalker Ankleguards",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13527?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12470?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13527
+          "id": 12470
         },
         "item_class": {
           "key": {
@@ -1076,10 +1076,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Plate",
-          "id": 4
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "FEET",
@@ -1090,9 +1090,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 445,
+          "value": 95,
           "display": {
-            "display_string": "445 Armor",
+            "display_string": "95 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1104,12 +1104,12 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 12,
+            "value": 17,
             "display": {
-              "display_string": "+12 Strength",
+              "display_string": "+17 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1120,29 +1120,29 @@
           },
           {
             "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 5,
-            "is_equip_bonus": true,
+            "value": 6,
             "display": {
-              "display_string": "+5 Hit",
+              "display_string": "+6 Strength",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 20,
+            "value": 3,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+20 Fire Resistance",
+              "display_string": "+3 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1153,34 +1153,23 @@
           }
         ],
         "sell_price": {
-          "value": 28736,
+          "value": 8527,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "87",
-            "copper": "36"
+            "gold": "0",
+            "silver": "85",
+            "copper": "27"
           }
         },
         "requirements": {
           "level": {
-            "value": 57,
-            "display_string": "Requires Level 57"
+            "value": 42,
+            "display_string": "Requires Level 42"
           }
         },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/22270?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Entrenching Boots",
-            "id": 22270
-          },
-          "display_string": "Transmogrified to:\nEntrenching Boots",
-          "item_modified_appearance_id": 164876
-        },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {

@@ -43,7 +43,7 @@
     },
     "level": 60,
     "experience": 0,
-    "achievement_points": 0,
+    "achievement_points": 1,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/achievements?namespace=profile-forever-us"
     },
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797909757000,
+    "last_login_timestamp": 1798001563000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -1773,26 +1773,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9533?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272408?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9533
+          "id": 272408
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Masons Fraternity Ring",
+        "name": "Cutthroat's Signet",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9533?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272408?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9533
+          "id": 272408
         },
         "item_class": {
           "key": {
@@ -1816,6 +1816,7 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
@@ -1838,9 +1839,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 5,
+            "value": 8,
             "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1848,15 +1849,38 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 10483,
+          "value": 25457,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "4",
-            "copper": "83"
+            "gold": "2",
+            "silver": "54",
+            "copper": "57"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -2618,9 +2642,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19316?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18042?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19316
+          "id": 18042
         },
         "slot": {
           "type": "AMMO",
@@ -2630,12 +2654,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Ice Threaded Arrow",
+        "name": "Thorium Headed Arrow",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19316?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18042?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19316
+          "id": 18042
         },
         "item_class": {
           "key": {
@@ -2655,15 +2679,11 @@
           "type": "AMMO",
           "name": "Ammo"
         },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
         "weapon": {
           "damage": {
-            "min_value": 16,
-            "max_value": 17,
-            "display_string": "Adds 16.5 damage per second",
+            "min_value": 17,
+            "max_value": 18,
+            "display_string": "Adds 17.5 damage per second",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
@@ -2671,18 +2691,18 @@
           }
         },
         "sell_price": {
-          "value": 7,
+          "value": 10,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
             "silver": "0",
-            "copper": "7"
+            "copper": "10"
           }
         },
         "requirements": {
           "level": {
-            "value": 51,
-            "display_string": "Requires Level 51"
+            "value": 52,
+            "display_string": "Requires Level 52"
           }
         }
       }
