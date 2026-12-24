@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 54,
-    "experience": 25571,
+    "level": 55,
+    "experience": 44928,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797991972000,
+    "last_login_timestamp": 1798140119000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -226,8 +226,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 31,
+          "display_string": "Durability 31 / 50"
         }
       },
       {
@@ -447,8 +447,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 29,
+          "display_string": "Durability 29 / 45"
         }
       },
       {
@@ -507,26 +507,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20530?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11924?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20530
+          "id": 11924
         },
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Robes of Servitude",
+        "name": "Robes of the Royal Crown",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20530?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11924?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20530
+          "id": 11924
         },
         "item_class": {
           "key": {
@@ -551,9 +551,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 75,
+          "value": 85,
           "display": {
-            "display_string": "75 Armor",
+            "display_string": "85 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -568,9 +568,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 10,
+            "value": 12,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+12 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -584,9 +584,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 15,
+            "value": 19,
             "display": {
-              "display_string": "+15 Stamina",
+              "display_string": "+19 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -597,13 +597,13 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_FIRE_DAMAGE_DONE",
-              "name": "Fire Damage"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 23,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+23 Fire Damage",
+              "display_string": "+18 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -614,13 +614,30 @@
           },
           {
             "type": {
-              "type": "BONUS_STAT_SHADOW_DAMAGE_DONE",
-              "name": "Shadow Damage"
+              "type": "SPELL_PENETRATION",
+              "name": "Spell Piercing"
             },
-            "value": 23,
+            "value": 2,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+23 Shadow Damage",
+              "display_string": "+2 Spell Piercing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -631,32 +648,38 @@
           }
         ],
         "sell_price": {
-          "value": 12722,
+          "value": 19896,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "27",
-            "copper": "22"
+            "silver": "98",
+            "copper": "96"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 65,
+          "display_string": "Durability 65 / 80"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10103?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/14309?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10103
+          "id": 14309
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 0,
         "bonus_list": [
           12747
         ],
@@ -664,12 +687,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Councillor's Sash of the Channeler",
+        "name": "Celestial Belt of the Channeler",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10103?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/14309?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10103
+          "id": 14309
         },
         "item_class": {
           "key": {
@@ -694,9 +717,9 @@
           "name": "Binds when equipped"
         },
         "armor": {
-          "value": 39,
+          "value": 41,
           "display": {
-            "display_string": "39 Armor",
+            "display_string": "41 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -711,9 +734,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 13,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+13 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -727,10 +750,10 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 6,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Power",
+              "display_string": "+7 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -758,31 +781,31 @@
           }
         ],
         "sell_price": {
-          "value": 5687,
+          "value": 6866,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "56",
-            "copper": "87"
+            "silver": "68",
+            "copper": "66"
           }
         },
         "requirements": {
           "level": {
-            "value": 49,
-            "display_string": "Requires Level 49"
+            "value": 51,
+            "display_string": "Requires Level 51"
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 19,
+          "display_string": "Durability 19 / 25"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/4046?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11841?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4046
+          "id": 11841
         },
         "slot": {
           "type": "LEGS",
@@ -791,15 +814,15 @@
         "quantity": 1,
         "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Mistscape Pants",
+        "name": "Senior Designer's Pantaloons",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/4046?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11841?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4046
+          "id": 11841
         },
         "item_class": {
           "key": {
@@ -820,13 +843,13 @@
           "name": "Legs"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 52,
+          "value": 69,
           "display": {
-            "display_string": "52 Armor",
+            "display_string": "69 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -838,12 +861,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 12,
+            "value": 7,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+7 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -854,13 +877,63 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
             "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spirit",
+              "display_string": "+12 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 37,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+37 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 18,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+18 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -871,23 +944,23 @@
           }
         ],
         "sell_price": {
-          "value": 6783,
+          "value": 15152,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "67",
-            "copper": "83"
+            "gold": "1",
+            "silver": "51",
+            "copper": "52"
           }
         },
         "requirements": {
           "level": {
-            "value": 40,
-            "display_string": "Requires Level 40"
+            "value": 50,
+            "display_string": "Requires Level 50"
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 47,
+          "display_string": "Durability 47 / 65"
         }
       },
       {
@@ -1016,8 +1089,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 28,
+          "display_string": "Durability 28 / 40"
         }
       },
       {
@@ -1149,16 +1222,16 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 16,
+          "display_string": "Durability 16 / 25"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16738?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/21318?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16738
+          "id": 21318
         },
         "slot": {
           "type": "HANDS",
@@ -1170,12 +1243,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Witherseed Gloves",
+        "name": "Earth Warder's Gloves",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16738?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/21318?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16738
+          "id": 21318
         },
         "item_class": {
           "key": {
@@ -1200,9 +1273,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 39,
+          "value": 47,
           "display": {
-            "display_string": "39 Armor",
+            "display_string": "47 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1217,27 +1290,10 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 8,
+            "value": 22,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 13,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+13 Spirit",
+              "display_string": "+22 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1248,17 +1304,17 @@
           }
         ],
         "sell_price": {
-          "value": 3893,
+          "value": 7444,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "38",
-            "copper": "93"
+            "silver": "74",
+            "copper": "44"
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 23,
+          "display_string": "Durability 23 / 25"
         }
       },
       {
@@ -1791,9 +1847,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274998?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11922?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274998
+          "id": 11922
         },
         "enchantments": [
           {
@@ -1821,12 +1877,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Shadowlight Athame",
+        "name": "Blood-Etched Blade",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274998?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11922?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274998
+          "id": 11922
         },
         "item_class": {
           "key": {
@@ -1852,32 +1908,32 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 25,
-            "max_value": 48,
-            "display_string": "25 - 48 Damage",
+            "min_value": 26,
+            "max_value": 49,
+            "display_string": "26 - 49 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1800,
-            "display_string": "Speed 1.80"
+            "value": 1500,
+            "display_string": "Speed 1.50"
           },
           "dps": {
-            "value": 20.277777,
-            "display_string": "(20.3 damage per second)"
+            "value": 24.999998,
+            "display_string": "(25.0 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 5,
+            "value": 12,
             "display": {
-              "display_string": "+5 Intellect",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1888,39 +1944,40 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "HEALTH_REGEN",
+              "name": "Health Per 5 Sec."
             },
-            "value": 9,
+            "value": 8,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+8 Health Per 5 Sec.",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 18848,
+          "value": 42563,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "88",
-            "copper": "48"
+            "gold": "4",
+            "silver": "25",
+            "copper": "63"
           }
         },
         "requirements": {
           "level": {
-            "value": 40,
-            "display_string": "Requires Level 40"
+            "value": 52,
+            "display_string": "Requires Level 52"
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 53,
+          "display_string": "Durability 53 / 65"
         }
       },
       {
@@ -2053,9 +2110,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274425?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22254?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274425
+          "id": 22254
         },
         "slot": {
           "type": "RANGED",
@@ -2067,12 +2124,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "White Obsidian Wand",
+        "name": "Wand of Eternal Light",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274425?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22254?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274425
+          "id": 22254
         },
         "item_class": {
           "key": {
@@ -2098,33 +2155,83 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 49,
-            "max_value": 92,
-            "display_string": "49 - 92 Arcane Damage",
+            "min_value": 58,
+            "max_value": 109,
+            "display_string": "58 - 109 Holy Damage",
             "damage_class": {
-              "type": "ARCANE",
-              "name": "Arcane"
+              "type": "HOLY",
+              "name": "Holy"
             }
           },
           "attack_speed": {
-            "value": 1700,
-            "display_string": "Speed 1.70"
+            "value": 1500,
+            "display_string": "Speed 1.50"
           },
           "dps": {
-            "value": 41.47059,
-            "display_string": "(41.5 damage per second)"
+            "value": 55.666664,
+            "display_string": "(55.7 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
             "value": 6,
+            "display": {
+              "display_string": "+6 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 3,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Power",
+              "display_string": "+3 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 9,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+9 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 2,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+2 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2134,36 +2241,24 @@
             }
           }
         ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1294055?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "White Obsidian",
-              "id": 1294055
-            },
-            "description": "Equip: Chance on hit to reduce the mana cost of your next spell cast within 10 sec by 24."
-          }
-        ],
         "sell_price": {
-          "value": 6844,
+          "value": 31922,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "68",
-            "copper": "44"
+            "gold": "3",
+            "silver": "19",
+            "copper": "22"
           }
         },
         "requirements": {
           "level": {
-            "value": 39,
-            "display_string": "Requires Level 39"
+            "value": 52,
+            "display_string": "Requires Level 52"
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 52,
+          "display_string": "Durability 52 / 65"
         }
       }
     ]

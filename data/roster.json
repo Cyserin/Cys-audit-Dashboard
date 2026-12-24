@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:40:24.393Z",
+  "updated": "2026-12-24T21:16:12.510Z",
   "region": "us",
   "raidAvg": 60,
   "characters": [
@@ -11,7 +11,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798083103000,
+      "lastLogin": 1798145341000,
       "avgIlvl": 62.2,
       "lowest": {
         "slot": "TRINKET_2",
@@ -187,7 +187,7 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798054500000,
+      "lastLogin": 1798142392000,
       "avgIlvl": 58.9,
       "lowest": {
         "slot": "RANGED",
@@ -902,15 +902,17 @@
       "class": "Rogue",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798099144000,
-      "avgIlvl": 61.8,
+      "lastLogin": 1798143066000,
+      "avgIlvl": 61.6,
       "lowest": {
         "slot": "HANDS",
         "ilvl": 58,
         "name": "Devilsaur Gauntlets"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [],
+      "unknownIlvlSlots": [
+        "BACK"
+      ],
       "missingEnchants": [
         "HEAD"
       ],
@@ -1028,10 +1030,10 @@
           "inventoryType": "TRINKET"
         },
         "BACK": {
-          "name": "Howler's Furs",
-          "id": 272414,
-          "quality": "RARE",
-          "ilvl": 65,
+          "name": "Omenfur Pelt",
+          "id": 278962,
+          "quality": "EPIC",
+          "ilvl": null,
           "enchanted": true,
           "inventoryType": "CLOAK"
         },
@@ -1436,7 +1438,7 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798083553000,
+      "lastLogin": 1798134331000,
       "avgIlvl": 62.8,
       "lowest": {
         "slot": "HANDS",
@@ -2467,7 +2469,7 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798086594000,
+      "lastLogin": 1798139661000,
       "avgIlvl": 60.8,
       "lowest": {
         "slot": "TRINKET_1",
@@ -2650,8 +2652,8 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798086504000,
-      "avgIlvl": 55.5,
+      "lastLogin": 1798146448000,
+      "avgIlvl": 56.5,
       "lowest": {
         "slot": "SHOULDER",
         "ilvl": 41,
@@ -2752,10 +2754,10 @@
           "inventoryType": "HAND"
         },
         "FINGER_1": {
-          "name": "Masons Fraternity Ring",
-          "id": 9533,
+          "name": "Painweaver Band",
+          "id": 13098,
           "quality": "RARE",
-          "ilvl": 47,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
@@ -3502,12 +3504,12 @@
       "class": "Priest",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798079949000,
-      "avgIlvl": 48.6,
+      "lastLogin": 1798143826000,
+      "avgIlvl": 52.6,
       "lowest": {
-        "slot": "TRINKET_2",
-        "ilvl": 1,
-        "name": "Argent Dawn Commission"
+        "slot": "SHOULDER",
+        "ilvl": 38,
+        "name": "Mantle of Doan"
       },
       "emptySlots": [],
       "unknownIlvlSlots": [],
@@ -3515,25 +3517,26 @@
         "HEAD",
         "SHOULDER",
         "BACK",
+        "CHEST",
+        "WRIST",
         "HANDS",
-        "LEGS",
         "FEET",
         "MAIN_HAND"
       ],
       "slots": {
         "HEAD": {
-          "name": "Bad Hat",
-          "id": 260212,
+          "name": "Crimson Felt Hat",
+          "id": 18727,
           "quality": "RARE",
-          "ilvl": 56,
+          "ilvl": 59,
           "enchanted": false,
           "inventoryType": "HEAD"
         },
         "NECK": {
-          "name": "Dragon's Eye",
-          "id": 10829,
+          "name": "Talvash's Enhancing Necklace",
+          "id": 7673,
           "quality": "RARE",
-          "ilvl": 56,
+          "ilvl": 47,
           "enchanted": false,
           "inventoryType": "NECK"
         },
@@ -3545,20 +3548,12 @@
           "enchanted": false,
           "inventoryType": "SHOULDER"
         },
-        "SHIRT": {
-          "name": "Captain Sander's Shirt",
-          "id": 3342,
-          "quality": "COMMON",
-          "ilvl": 15,
-          "enchanted": false,
-          "inventoryType": "BODY"
-        },
         "CHEST": {
-          "name": "Grimlok's Tribal Vestments",
-          "id": 9415,
+          "name": "Vestments of the Atal'ai Prophet",
+          "id": 10806,
           "quality": "RARE",
-          "ilvl": 47,
-          "enchanted": true,
+          "ilvl": 55,
+          "enchanted": false,
           "inventoryType": "CHEST"
         },
         "WAIST": {
@@ -3570,11 +3565,11 @@
           "inventoryType": "WAIST"
         },
         "LEGS": {
-          "name": "Bolder'ok Loincloth",
-          "id": 275023,
+          "name": "Shadecaster's Leggings",
+          "id": 274999,
           "quality": "RARE",
-          "ilvl": 44,
-          "enchanted": false,
+          "ilvl": 45,
+          "enchanted": true,
           "inventoryType": "LEGS"
         },
         "FEET": {
@@ -3586,18 +3581,18 @@
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Bloodband Bracers",
-          "id": 11469,
-          "quality": "UNCOMMON",
-          "ilvl": 47,
-          "enchanted": true,
+          "name": "Devout Bracers",
+          "id": 16697,
+          "quality": "RARE",
+          "ilvl": 57,
+          "enchanted": false,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Devout Gloves",
-          "id": 16692,
-          "quality": "RARE",
-          "ilvl": 59,
+          "name": "Earth Warder's Gloves",
+          "id": 21318,
+          "quality": "UNCOMMON",
+          "ilvl": 58,
           "enchanted": false,
           "inventoryType": "HAND"
         },
@@ -3618,60 +3613,52 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Burst of Knowledge",
-          "id": 11832,
-          "quality": "RARE",
-          "ilvl": 58,
+          "name": "Chained Essence of Eranikus",
+          "id": 10455,
+          "quality": "UNCOMMON",
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Argent Dawn Commission",
-          "id": 12846,
-          "quality": "COMMON",
-          "ilvl": 1,
+          "name": "Cleansed Vilebranch Icon",
+          "id": 270276,
+          "quality": "UNCOMMON",
+          "ilvl": 51,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "BACK": {
-          "name": "Featherskin Cape",
-          "id": 10843,
+          "name": "Nightfall Drape",
+          "id": 12465,
           "quality": "RARE",
-          "ilvl": 54,
+          "ilvl": 53,
           "enchanted": false,
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
-          "name": "The Hammer of Grace",
-          "id": 11923,
+          "name": "Galgann's Firehammer",
+          "id": 9419,
           "quality": "RARE",
-          "ilvl": 57,
+          "ilvl": 46,
           "enchanted": false,
           "inventoryType": "WEAPONMAINHAND"
         },
         "OFF_HAND": {
-          "name": "Orb of Lorica",
-          "id": 11262,
-          "quality": "RARE",
-          "ilvl": 44,
+          "name": "Gryphon Rider's Crop",
+          "id": 270112,
+          "quality": "UNCOMMON",
+          "ilvl": 53,
           "enchanted": false,
           "inventoryType": "HOLDABLE"
         },
         "RANGED": {
-          "name": "White Obsidian Wand",
-          "id": 274425,
+          "name": "Woestave",
+          "id": 20082,
           "quality": "RARE",
-          "ilvl": 44,
+          "ilvl": 52,
           "enchanted": false,
           "inventoryType": "RANGEDRIGHT"
-        },
-        "TABARD": {
-          "name": "Farholde Keep Tabard",
-          "id": 275042,
-          "quality": "COMMON",
-          "ilvl": 20,
-          "enchanted": false,
-          "inventoryType": "TABARD"
         }
       }
     },
@@ -4341,12 +4328,12 @@
       "name": "Maran Knifesplice",
       "group": "bench",
       "role": "ranged",
-      "level": 31,
+      "level": 32,
       "class": "Warlock",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797779950000,
-      "avgIlvl": 18.7,
+      "lastLogin": 1798133556000,
+      "avgIlvl": 19.5,
       "lowest": {
         "slot": "HANDS",
         "ilvl": 18,
@@ -4433,10 +4420,10 @@
           "inventoryType": "HAND"
         },
         "FINGER_1": {
-          "name": "Ring of Iron Will",
-          "id": 1319,
+          "name": "Ladimore Heirloom Ring",
+          "id": 270051,
           "quality": "UNCOMMON",
-          "ilvl": 25,
+          "ilvl": 35,
           "enchanted": false,
           "inventoryType": "FINGER"
         },
@@ -4449,10 +4436,10 @@
           "inventoryType": "FINGER"
         },
         "BACK": {
-          "name": "Resilient Poncho",
-          "id": 3561,
+          "name": "Cloak of the Faith",
+          "id": 2902,
           "quality": "UNCOMMON",
-          "ilvl": 26,
+          "ilvl": 30,
           "enchanted": false,
           "inventoryType": "CLOAK"
         },
@@ -4478,12 +4465,12 @@
       "name": "Nemesis Dots",
       "group": "bench",
       "role": "ranged",
-      "level": 54,
+      "level": 55,
       "class": "Warlock",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797991972000,
-      "avgIlvl": 45.5,
+      "lastLogin": 1798140119000,
+      "avgIlvl": 48.8,
       "lowest": {
         "slot": "FEET",
         "ilvl": 31,
@@ -4535,26 +4522,26 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Robes of Servitude",
-          "id": 20530,
+          "name": "Robes of the Royal Crown",
+          "id": 11924,
           "quality": "RARE",
-          "ilvl": 52,
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "ROBE"
         },
         "WAIST": {
-          "name": "Councillor's Sash of the Channeler",
-          "id": 10103,
+          "name": "Celestial Belt of the Channeler",
+          "id": 14309,
           "quality": "UNCOMMON",
-          "ilvl": 54,
+          "ilvl": 56,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
         "LEGS": {
-          "name": "Mistscape Pants",
-          "id": 4046,
-          "quality": "UNCOMMON",
-          "ilvl": 45,
+          "name": "Senior Designer's Pantaloons",
+          "id": 11841,
+          "quality": "RARE",
+          "ilvl": 55,
           "enchanted": false,
           "inventoryType": "LEGS"
         },
@@ -4575,10 +4562,10 @@
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Witherseed Gloves",
-          "id": 16738,
+          "name": "Earth Warder's Gloves",
+          "id": 21318,
           "quality": "UNCOMMON",
-          "ilvl": 48,
+          "ilvl": 58,
           "enchanted": false,
           "inventoryType": "HAND"
         },
@@ -4623,10 +4610,10 @@
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
-          "name": "Shadowlight Athame",
-          "id": 274998,
+          "name": "Blood-Etched Blade",
+          "id": 11922,
           "quality": "RARE",
-          "ilvl": 45,
+          "ilvl": 57,
           "enchanted": true,
           "inventoryType": "WEAPONMAINHAND"
         },
@@ -4639,10 +4626,10 @@
           "inventoryType": "HOLDABLE"
         },
         "RANGED": {
-          "name": "White Obsidian Wand",
-          "id": 274425,
+          "name": "Wand of Eternal Light",
+          "id": 22254,
           "quality": "RARE",
-          "ilvl": 44,
+          "ilvl": 57,
           "enchanted": false,
           "inventoryType": "RANGEDRIGHT"
         }
