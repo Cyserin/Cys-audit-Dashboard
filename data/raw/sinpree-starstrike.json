@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798070169000,
+    "last_login_timestamp": 1798086504000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -255,8 +255,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 85"
+          "value": 85,
+          "display_string": "Durability 85 / 85"
         }
       },
       {
@@ -469,8 +469,8 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -644,8 +644,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -751,8 +751,8 @@
           }
         },
         "durability": {
-          "value": 17,
-          "display_string": "Durability 17 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -919,50 +919,33 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9630?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13210?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9630
+          "id": 13210
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Stamina +5 and Armor +40",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/15564?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Rugged Armor Kit",
-              "id": 15564
-            },
-            "enchantment_id": 8490,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Pratt's Handcrafted Boots",
+        "name": "Pads of the Dread Wolf",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9630?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13210?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9630
+          "id": 13210
         },
         "item_class": {
           "key": {
@@ -987,9 +970,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 84,
+          "value": 116,
           "display": {
-            "display_string": "84 Armor",
+            "display_string": "116 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1001,12 +984,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 11,
+            "value": 14,
             "display": {
-              "display_string": "+11 Agility",
+              "display_string": "+14 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1017,33 +1000,40 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
             },
-            "value": 6,
+            "value": 40,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+40 Attack Power",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 5780,
+          "value": 18703,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "57",
-            "copper": "80"
+            "gold": "1",
+            "silver": "87",
+            "copper": "3"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
         },
         "durability": {
-          "value": 21,
-          "display_string": "Durability 21 / 45"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1261,8 +1251,8 @@
           "display_string": "Beaststalker Armor (1/8)"
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1429,8 +1419,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 17,
-          "display_string": "Durability 17 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2174,8 +2164,8 @@
           }
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {

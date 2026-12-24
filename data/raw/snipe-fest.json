@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798001563000,
+    "last_login_timestamp": 1798086594000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -123,26 +123,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18325?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/252605?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18325
+          "id": 252605
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Felhide Cap",
+        "name": "Black Dragonscale Helm",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18325?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/252605?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18325
+          "id": 252605
         },
         "item_class": {
           "key": {
@@ -153,23 +152,23 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "HEAD",
           "name": "Head"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 134,
+          "value": 319,
           "display": {
-            "display_string": "134 Armor",
+            "display_string": "319 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -179,6 +178,22 @@
           }
         },
         "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 38,
+            "display": {
+              "display_string": "+38 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "AGILITY",
@@ -197,60 +212,13 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
             "value": 14,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "FIRE_RESISTANCE",
-              "name": "Fire Resistance"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Fire Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SHADOW_RESISTANCE",
-              "name": "Shadow Resistance"
-            },
-            "value": 9,
-            "display": {
-              "display_string": "+9 Shadow Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ARCANE_RESISTANCE",
-              "name": "Arcane Resistance"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Arcane Resistance",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -261,23 +229,23 @@
           }
         ],
         "sell_price": {
-          "value": 16964,
+          "value": 31936,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "69",
-            "copper": "64"
+            "gold": "3",
+            "silver": "19",
+            "copper": "36"
           }
         },
         "requirements": {
           "level": {
-            "value": 53,
-            "display_string": "Requires Level 53"
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 85,
+          "display_string": "Durability 85 / 85"
         }
       },
       {
@@ -562,26 +530,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9663?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/252483?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9663
+          "id": 252483
         },
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Dawnrider's Chestpiece",
+        "name": "Dawn Armor",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9663?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/252483?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9663
+          "id": 252483
         },
         "item_class": {
           "key": {
@@ -592,23 +559,23 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mail",
-          "id": 3
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "CHEST",
           "name": "Chest"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 248,
+          "value": 187,
           "display": {
-            "display_string": "248 Armor",
+            "display_string": "187 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -623,9 +590,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 16,
+            "value": 37,
             "display": {
-              "display_string": "+16 Agility",
+              "display_string": "+37 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -636,13 +603,30 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 5,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Spirit",
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -653,17 +637,23 @@
           }
         ],
         "sell_price": {
-          "value": 9969,
+          "value": 33256,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "99",
-            "copper": "69"
+            "gold": "3",
+            "silver": "32",
+            "copper": "56"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
