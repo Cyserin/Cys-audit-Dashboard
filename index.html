@@ -90,6 +90,7 @@ tbody tr:hover td{background:#1b1e24}
 .sign{list-style:none;margin:0;padding:0}
 .sign label{display:flex;gap:10px;align-items:center;padding:5px 0;cursor:pointer}
 .sign label>span:last-child{margin-left:auto;color:var(--mute);font-size:14px;white-space:nowrap}
+.sign input:disabled{opacity:.75}
 .sign input{width:17px;height:17px;accent-color:var(--gold);flex:none}
 .signgroup{margin-top:18px}
 .call{border-left:3px solid var(--gold);background:var(--panel);padding:12px 16px;margin:0 0 20px;max-width:90ch}
@@ -129,6 +130,8 @@ const SLOT_NAME={HEAD:"Head",NECK:"Neck",SHOULDER:"Shoulder",BACK:"Back",CHEST:"
 const CLASS_COLOR={Warrior:"#C69B6D",Paladin:"#F48CBA",Hunter:"#AAD372",Rogue:"#FFF468",Priest:"#FFFFFF",Shaman:"#4a9cf5",Mage:"#3FC7EB",Warlock:"#8788EE",Druid:"#FF7C0A"};
 const CLASS_BY_ID={1:"Warrior",2:"Paladin",3:"Hunter",4:"Rogue",5:"Priest",7:"Shaman",8:"Mage",9:"Warlock",11:"Druid"};
 const ROLE_ONE={tank:"Tank",heal:"Healer",melee:"Melee",ranged:"Ranged"};
+const roleName=r=>r==="flex"?"Flex":ROLE_ONE[r]||"No role";
+const BOT_ROLE={T:"tank",H:"heal",M:"melee",R:"ranged",F:"flex"};
 const ROLES=[["tank","Tanks"],["heal","Healers"],["melee","Melee"],["ranged","Ranged"]];
 const STANDINGS=[["core","Core"],["raider","Raider"],["bench","Bench"]];
 const PAGES=[["team","Team"],["planner","Raid planner"],["gear","Gear"],["roster","Roster"],["setup","Setup"]];
@@ -144,7 +147,7 @@ const S={
   green:store.get("green",60), yellow:store.get("yellow",55),
   team:store.get("team","1"), sortKey:"avg", sortDir:-1,
   data:null, guild:null, saved:null, overrides:{}, ilDraft:null, pkFilter:"", pkLevel:"55", pasteNote:"",
-  edits:store.get("edits",null)||{chars:{},teams:null}
+  edits:store.get("edits",null)||{chars:{},teams:null,bot:null}
 };
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const app=document.getElementById("app"), dlg=document.getElementById("dlg");
@@ -184,6 +187,7 @@ function normalize(r){
 function applyEdits(base,ed){
   const out=normalize(base);
   if(ed.teams) out.teams=ed.teams.map(t=>({...t}));
+  if(ed.bot!=null){ if(ed.bot) out.bot=ed.bot; else delete out.bot; }
   const m=new Map(out.characters.map(c=>[c.name,c]));
   for(const [n,v] of Object.entries(ed.chars)){ if(v) m.set(n,{name:n,...v}); else m.delete(n); }
   const o=c=>(c.team==null?1e4:out.teams.findIndex(t=>t.id===c.team)*100)+(c.core?0:c.group==="main"?10:20)+ROLES.findIndex(([r])=>r===c.role);
@@ -209,7 +213,7 @@ function editChar(name,patch){
   keepEdits();
 }
 function editTeams(list){ S.edits.teams=JSON.stringify(list)===JSON.stringify(S.saved.teams)?null:list; keepEdits(); }
-const changes=()=>Object.keys(S.edits.chars).length+(S.edits.teams?1:0);
+const changes=()=>Object.keys(S.edits.chars).length+(S.edits.teams?1:0)+(S.edits.bot!=null?1:0);
 /* roster entry + gear in one object */
 function people(){
   const gear=new Map((S.data.characters||[]).map(c=>[c.name,c])), gm=new Map((S.guild||[]).map(m=>[m.name,m]));
@@ -262,11 +266,11 @@ function saveBar(){
   const n=changes();
   if(S.status) return `<div class="savebar" role="status"><div><span>${esc(S.status)}</span>${S.busy?"":`<button data-a="hideStatus" data-f="hs">Close</button>`}</div></div>`;
   if(!n) return "";
-  return `<div class="savebar" role="status"><div><span>${plural(n,"roster change")} not saved</span><button data-a="undo" data-f="undo">Undo all</button>${token()?`<button class="main" data-a="saveRoster" data-f="sr">Save</button>`:`<a href="#setup">Set up saving</a>`}</div></div>`;
+  return `<div class="savebar" role="status"><div><span>${plural(n,"change")} not saved</span><button data-a="undo" data-f="undo">Undo all</button>${token()?`<button class="main" data-a="saveRoster" data-f="sr">Save</button>`:`<a href="#setup">Set up saving</a>`}</div></div>`;
 }
 const person=c=>`<button class="name" data-a="open" data-n="${esc(c.name)}" data-f="o-${esc(c.name)}" style="color:${color(c.class)}">${esc(c.name)}</button>`;
 function frame(c,extra){
-  return `<li class="frame" style="--cc:${color(c.class)}">${person(c)}<div class="sub"><span>${ROLE_ONE[c.role]}</span>${extra||""}</div></li>`;
+  return `<li class="frame" style="--cc:${color(c.class)}">${person(c)}<div class="sub"><span>${roleName(c.role)}</span>${extra||""}</div></li>`;
 }
 const openFrame=t=>`<li class="frame open">${t}</li>`;
 function issues(c){
@@ -309,10 +313,37 @@ function miniTable(l){
 /* ---------- raid planner ---------- */
 function plan(){
   const t=teamOf(S.team), all=store.get("plans",{}), p=all[t.id]||{};
-  return {size:p.size||t.size,tanks:p.tanks??t.tanks??2,healers:p.healers??t.healers??2,signed:p.signed||[],force:p.force||{}};
+  return {size:p.size||t.size,tanks:p.tanks??t.tanks??2,healers:p.healers??t.healers??2,signed:p.signed||[],force:p.force||{},event:p.event||"",roles:p.roles||{},guests:p.guests||[],maybe:p.maybe||[]};
 }
-function setPlan(patch){ const all=store.get("plans",{}); all[S.team]={...plan(),...patch}; S.plans=all; store.set("plans",all); }
-/* Core first, always. Then tanks and healers up to the numbers wanted, then damage.
+function setPlan(patch,id){ const all=store.get("plans",{}); id=id||S.team; all[id]={...(id===S.team?plan():all[id]||{}),...patch}; store.set("plans",all); }
+/* ---------- sign-ups from the Guild Hall Discord bot ---------- */
+const BOT_OK=/^https:\/\/[\w.-]+(\/[\w.\/-]*)?$/;
+async function loadRaids(){
+  const bot=roster().bot; if(!bot||!BOT_OK.test(bot)||S.raidsBusy) return;
+  S.raidsBusy=true;
+  try{ const d=await getJson(bot+"/raids"); S.raids=(d.events||[]).filter(e=>e&&e.key&&teamOf(e.team)); S.raidsErr=""; S.raidsAt=Date.now();
+    for(const e of S.raids) if((store.get("plans",{})[e.team]||{}).event===e.key) pullRaid(e);
+    const p=plan(); if(p.event&&!S.raids.some(e=>e.key===p.event&&e.team===S.team)) setPlan({event:"",guests:[],roles:{},maybe:[]});
+  }catch(e){ S.raidsErr="The sign-up bot didn't answer. Try again, or add names by hand."; }
+  S.raidsBusy=false;
+}
+function pullRaid(e){
+  const have=new Set(roster().characters.map(c=>c.name)), low=new Map([...have].map(n=>[n.toLowerCase(),n]));
+  const nm=n=>low.get(String(n).toLowerCase())||String(n), who=e.who||[], going=who.filter(w=>w.b==="going"), old=(store.get("plans",{})[e.team]||{});
+  setPlan({event:e.key,size:e.size,tanks:e.tanks,healers:e.healers,signed:going.map(w=>nm(w.n)),
+    roles:Object.fromEntries(going.filter(w=>BOT_ROLE[w.r]).map(w=>[nm(w.n),BOT_ROLE[w.r]])),
+    guests:going.filter(w=>!have.has(nm(w.n))).map(w=>({name:nm(w.n),class:w.c?w.c[0]+w.c.slice(1).toLowerCase():undefined})),
+    maybe:who.filter(w=>w.b==="tentative"||w.b==="standby").map(w=>nm(w.n)), force:old.event===e.key?old.force||{}:{}},e.team);
+}
+/* everybody who can be in the plan, with the role they signed up as */
+function planPeople(p){
+  const l=people(), have=new Set(l.map(c=>c.name));
+  return [...l,...p.guests.filter(g=>!have.has(g.name)).map(g=>({...g,role:null,team:null,group:"bench",core:false,noGear:true,guest:true}))]
+    .map(c=>p.event&&p.roles[c.name]?{...c,role:p.roles[c.name]}:c);
+}
+const raidName=e=>`${e.title}, ${new Date(e.at*1000).toLocaleString([],{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}`;
+/* The sign-up bot has the same rules (seat() in worker.js): change both.
+   Core first, always. Then tanks and healers up to the numbers wanted, then damage.
    Within each step: raiders of this team, its bench, reserves, other teams; earlier sign-ups first. */
 function lineup(p,teamId,list){
   const by=new Map(list.map(c=>[c.name,c]));
@@ -324,42 +355,48 @@ function lineup(p,teamId,list){
   const take=(f,max)=>{ let n=0; rest=rest.filter(x=>{ if(n<max&&free()>0&&f(x)){seated.push(x);n++;return false} return true}); return n; };
   take(x=>x.k===0,99); take(x=>p.force[x.c.name]==="in",99);
   const has=r=>seated.filter(x=>x.c.role===r).length;
-  const open=[]; 
-  for(const [r,want] of [["tank",p.tanks],["heal",p.healers]]){ const need=Math.max(0,want-has(r)); const got=take(x=>x.c.role===r,need); for(let i=got;i<need;i++) open.push(r); }
+  const open=[]; let spare=has("flex");
+  for(const [r,want] of [["tank",p.tanks],["heal",p.healers]]){ let need=Math.max(0,want-has(r));
+    for(let k=1;k<=4&&need>0;k++){ need-=take(x=>x.k===k&&x.c.role===r,need); need-=take(x=>x.k===k&&x.c.role==="flex",need); }
+    const cover=Math.min(spare,need); spare-=cover; need-=cover; for(let i=0;i<need;i++) open.push(r); }
   const keep=Math.min(open.length,free()); open.length=keep;
-  take(x=>x.c.role==="melee"||x.c.role==="ranged",Math.max(0,free()-keep));
+  take(x=>x.c.role!=="tank"&&x.c.role!=="heal",Math.max(0,free()-keep));
   for(const x of rest) wait.push({...x,why:x.k===0?"Core, but every seat is taken by core":x.c.role==="tank"&&has("tank")>=p.tanks?"Enough tanks":x.c.role==="heal"&&has("heal")>=p.healers?"Enough healers":free()>0?"Open seats are held for "+[...new Set(open)].map(r=>r==="tank"?"a tank":"a healer").join(" and "):"Raid is full"});
   while(open.length<free()) open.push("dps");
-  const o=x=>ROLES.findIndex(([r])=>r===x.c.role); seated.sort((a,b)=>o(a)-o(b)||a.k-b.k);
+  const o=x=>{const i=ROLES.findIndex(([r])=>r===x.c.role);return i<0?9:i}; seated.sort((a,b)=>o(a)-o(b)||a.k-b.k);
   return {seated,wait,open,missing:list.filter(c=>c.team===teamId&&c.core&&!p.signed.includes(c.name))};
 }
 function plannerPage(){
   if(S.team==="all") S.team=roster().teams[0].id;
-  const t=teamOf(S.team), all=people(), p=plan(), L=lineup(p,t.id,all), on=new Set(p.signed);
+  const t=teamOf(S.team), p=plan(), all=planPeople(p), L=lineup(p,t.id,all), on=new Set(p.signed);
+  const bot=roster().bot, evs=(S.raids||[]).filter(e=>e.team===t.id), ev=p.event;
+  if(bot&&!S.raidsAsked){ S.raidsAsked=true; loadRaids().then(()=>{if(page()==="planner")render()}); }
   const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>[a+i,a+i]);
-  const groups=[["Core",c=>c.team===t.id&&c.core],["Raiders",c=>c.team===t.id&&!c.core&&c.group==="main"],["Bench",c=>c.team===t.id&&c.group!=="main"],["Reserves without a team",c=>!c.team],["Other teams",c=>c.team&&c.team!==t.id]];
+  const groups=[["Core",c=>c.team===t.id&&c.core],["Raiders",c=>c.team===t.id&&!c.core&&c.group==="main"],["Bench",c=>c.team===t.id&&c.group!=="main"],["Reserves without a team",c=>!c.team&&!c.guest],["Not on the roster yet",c=>c.guest],["Other teams",c=>c.team&&c.team!==t.id]];
   const why=x=>x.k===0?'<span class="core">Core</span>':`<span>${["","Raider","Bench","Reserve",esc(teamOf(x.c.team)?.name||"")][x.k]}</span>`;
   const mv=(x,to,l)=>`<button data-a="force" data-n="${esc(x.c.name)}" data-v="${to}" data-f="fo-${esc(x.c.name)}" aria-label="${l} ${esc(x.c.name)}">${l}</button>`;
   const cnt=r=>L.seated.filter(x=>x.c.role===r).length;
   return `<div class="head"><div><h1>Raid planner</h1><p class="lead">Mark who signed up and the seats fill themselves: core first, then the tanks and healers you still need, then damage by standing and sign-up order.</p></div></div>
   <div class="bar" style="margin-bottom:28px">${teamSelect(false)}
+    ${bot?`<label class="f">Sign-ups from<select data-a="event" data-f="event">${opt("",ev,"Added by hand")}${evs.map(e=>opt(e.key,ev,raidName(e))).join("")}${ev&&!evs.some(e=>e.key===ev)?opt(ev,ev,"Loading"):""}</select></label>`:""}
     <label class="f">Raid size<select data-a="plan" data-k="size" data-f="p-size">${opts([10,15,20,25,40].map(v=>[v,v+" man"]),p.size)}</select></label>
     <label class="f">Tanks<select data-a="plan" data-k="tanks" data-f="p-tanks">${opts(range(1,6),p.tanks)}</select></label>
     <label class="f">Healers<select data-a="plan" data-k="healers" data-f="p-healers">${opts(range(1,12),p.healers)}</select></label></div>
-  <div class="plan"><section><div class="head" style="margin-bottom:8px;align-items:center"><h3 style="margin:0">Signed up: ${on.size}</h3>${on.size?'<button data-a="clearPlan" data-f="cp">Clear</button>':""}</div>
-    <details${S.pasteOpen?" open":""} data-d="paste"><summary>Paste the sign-up list</summary><p class="note">One name per line or separated by commas, in sign-up order. First names work when only one raider has it.</p>
-      <textarea id="paste" data-f="paste" aria-label="Sign-up list">${esc(S.paste||"")}</textarea><div class="bar" style="margin-top:8px"><button data-a="paste" data-f="pb">Add these names</button></div></details>
+  <div class="plan"><section><div class="head" style="margin-bottom:8px;align-items:center"><h3 style="margin:0">Signed up: ${on.size}</h3>${ev?'<button data-a="refreshRaids" data-f="rr">Refresh</button>':on.size?'<button data-a="clearPlan" data-f="cp">Clear</button>':""}</div>
+    ${S.raidsErr?`<p class="note r" role="status">${esc(S.raidsErr)}</p>`:""}
+    ${ev?`<p class="note">These come from Discord and the game${S.raidsAt?`, checked ${ago(S.raidsAt)}`:""}.${p.maybe.length?` Tentative or standby: ${p.maybe.map(esc).join(", ")}.`:""}</p>`:`${!bot?'<p class="note">Add the sign-up bot under <a href="#setup">Setup</a> and this list fills itself.</p>':""}<details${S.pasteOpen?" open":""} data-d="paste"><summary>Paste the sign-up list</summary><p class="note">One name per line or separated by commas, in sign-up order. First names work when only one raider has it.</p>
+      <textarea id="paste" data-f="paste" aria-label="Sign-up list">${esc(S.paste||"")}</textarea><div class="bar" style="margin-top:8px"><button data-a="paste" data-f="pb">Add these names</button></div></details>`}
     ${S.pasteNote?`<p class="note" role="status">${esc(S.pasteNote)}</p>`:""}
-    ${groups.map(([l,f])=>{const x=all.filter(f);return x.length?`<div class="signgroup"><h3>${l}</h3><ul class="sign">${x.map(c=>`<li><label><input type="checkbox" data-a="sign" data-n="${esc(c.name)}" data-f="s-${esc(c.name)}"${on.has(c.name)?" checked":""}><span style="color:${color(c.class)}">${esc(c.name)}</span><span>${ROLE_ONE[c.role]}</span></label></li>`).join("")}</ul></div>`:""}).join("")}
+    ${groups.map(([l,f])=>{const x=all.filter(c=>f(c)&&(!ev||on.has(c.name)));return x.length?`<div class="signgroup"><h3>${l}</h3><ul class="sign">${x.map(c=>`<li><label><input type="checkbox" data-a="sign" data-n="${esc(c.name)}" data-f="s-${esc(c.name)}"${on.has(c.name)?" checked":""}${ev?" disabled":""}><span style="color:${color(c.class)}">${esc(c.name)}</span><span>${roleName(c.role)}</span></label></li>`).join("")}</ul></div>`:""}).join("")}
   </section><section>
     <div class="head" style="align-items:center"><h2 style="margin:0">Lineup, ${L.seated.length} of ${p.size}</h2><button class="main" data-a="copyLineup" data-f="cl"${L.seated.length?"":" disabled"}>${S.copied?"Copied":"Copy for Discord"}</button></div>
     ${L.wait.some(x=>x.k===0&&p.force[x.c.name]!=="out")?`<div class="call bad">More core raiders signed up than there are seats. Raise the raid size or move someone by hand.</div>`:""}
     <ul class="frames">${L.seated.map(x=>frame(x.c,why(x))).join("")}${L.open.map(r=>openFrame(r==="tank"?"Needs a tank":r==="heal"?"Needs a healer":"Open seat")).join("")}</ul>
-    <p class="note">${cnt("tank")} tanks, ${cnt("heal")} healers, ${cnt("melee")} melee, ${cnt("ranged")} ranged. Average item level ${avgOf(L.seated.map(x=>x.c))??"?"}.</p>
+    <p class="note">${cnt("tank")} tanks, ${cnt("heal")} healers, ${cnt("melee")} melee, ${cnt("ranged")} ranged${cnt("flex")?`, ${cnt("flex")} flex`:""}. Average item level ${avgOf(L.seated.map(x=>x.c))??"?"}.</p>
     ${L.missing.length?`<div class="call"><b>Core not signed up yet:</b> ${L.missing.map(c=>esc(c.name)).join(", ")}</div>`:""}
-    ${L.wait.length?`<h2>Waitlist</h2><div class="scroll"><table><thead><tr><th>Character</th><th>Role</th><th class="num">Item level</th><th>Why</th><th></th></tr></thead><tbody>${L.wait.map(x=>`<tr><td class="nw">${person(x.c)}</td><td>${ROLE_ONE[x.c.role]}</td><td class="num ${tier(x.c.avgIlvl)}">${x.c.avgIlvl??"?"}</td><td>${x.why}</td><td>${p.force[x.c.name]==="out"?mv(x,"","Put back"):x.k===0?"":mv(x,"in","Give a seat")}</td></tr>`).join("")}</tbody></table></div>`:""}
+    ${L.wait.length?`<h2>Waitlist</h2><div class="scroll"><table><thead><tr><th>Character</th><th>Role</th><th class="num">Item level</th><th>Why</th><th></th></tr></thead><tbody>${L.wait.map(x=>`<tr><td class="nw">${person(x.c)}</td><td>${roleName(x.c.role)}</td><td class="num ${tier(x.c.avgIlvl)}">${x.c.avgIlvl??"?"}</td><td>${x.why}</td><td>${p.force[x.c.name]==="out"?mv(x,"","Put back"):x.k===0?"":mv(x,"in","Give a seat")}</td></tr>`).join("")}</tbody></table></div>`:""}
     ${L.seated.length?`<details style="margin-top:24px" data-d="hand"${S.handOpen?" open":""}><summary>Change a seat by hand</summary><ul class="people">${L.seated.map(x=>`<li class="l1"><span>${esc(x.c.name)}</span>${p.force[x.c.name]==="in"?mv(x,"","Back to automatic"):mv(x,"out","Move to waitlist")}</li>`).join("")}</ul></details>`:""}
-    <p class="note">The plan is kept in this browser only. Other officers see the teams, not your lineup.</p>
+    <p class="note">${ev?"The Discord post fills seats by the same rules. Seats you change by hand show only here, so post those with Copy for Discord.":"The plan is kept in this browser only. Other officers see the teams, not your lineup."}</p>
   </section></div>`;
 }
 const fold=s=>s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
@@ -375,8 +412,8 @@ function readNames(text){
   return {hit,outside,unknown};
 }
 function lineupText(){
-  const t=teamOf(S.team), p=plan(), L=lineup(p,t.id,people());
-  const sec=ROLES.map(([r,l])=>{const x=L.seated.filter(y=>y.c.role===r);return x.length?`**${l}**: ${x.map(y=>y.c.name).join(", ")}`:""}).filter(Boolean);
+  const t=teamOf(S.team), p=plan(), L=lineup(p,t.id,planPeople(p));
+  const sec=[...ROLES,["flex","Flex"],[null,"No role"]].map(([r,l])=>{const x=L.seated.filter(y=>y.c.role===r);return x.length?`**${l}**: ${x.map(y=>y.c.name).join(", ")}`:""}).filter(Boolean);
   const need=[...new Set(L.open)].map(r=>`${L.open.filter(x=>x===r).length} ${r==="heal"?"healer":r==="dps"?"any damage":r}`);
   return [`**${t.name}, ${L.seated.length} of ${p.size}**`,...sec,need.length?`**Still open**: ${need.join(", ")}`:"",L.wait.length?`**Waitlist**: ${L.wait.map(x=>x.c.name).join(", ")}`:""].filter(Boolean).join("\n");
 }
@@ -414,9 +451,9 @@ function heatRow(c){
     return `<td><a href="${WOWHEAD(it.id)}" target="_blank" rel="noopener" title="${esc(SLOT_NAME[s]+": "+it.name+(en.has(s)?", no enchant":""))}"><span class="cell ${tier(it.ilvl)}${en.has(s)?" ne":""}">${it.ilvl??"?"}</span></a></td>`}).join("")}</tr>`;
 }
 function showPerson(name){
-  const c=people().find(x=>x.name===name); if(!c) return;
+  const c=planPeople(plan()).find(x=>x.name===name); if(!c) return;
   const en=new Set(enchList(c)), t=teamOf(c.team);
-  dlg.innerHTML=`<div class="head" style="margin:0"><div><h1 style="color:${color(c.class)}">${esc(c.name)}</h1><p class="lead">Level ${c.level??"?"} ${esc(c.class||"")}, ${ROLE_ONE[c.role].toLowerCase()}. ${t?`${STANDINGS.find(([v])=>v===standing(c))[1]} on ${esc(t.name)}.`:"Reserve without a team."} Item level <b class="${tier(c.avgIlvl)}">${c.avgIlvl??"?"}</b>. Last on ${ago(c.lastLogin)}.</p></div><button data-close>Close</button></div>
+  dlg.innerHTML=`<div class="head" style="margin:0"><div><h1 style="color:${color(c.class)}">${esc(c.name)}</h1><p class="lead">Level ${c.level??"?"} ${esc(c.class||"")}, ${roleName(c.role).toLowerCase()}. ${t?`${STANDINGS.find(([v])=>v===standing(c))[1]} on ${esc(t.name)}.`:c.guest?"Signed up, but not on the roster yet. Add them on the Roster page.":"Reserve without a team."} Item level <b class="${tier(c.avgIlvl)}">${c.avgIlvl??"?"}</b>. Last on ${ago(c.lastLogin)}.</p></div><button data-close>Close</button></div>
   ${c.noGear?'<p class="note">Gear shows up after the roster is saved and the next fetch has run.</p>':`<div class="slots">${SLOT_ORDER.map(s=>{const it=c.slots[s];
     return `<div class="slot"><div class="sl"><span>${SLOT_NAME[s]}</span><b class="${it?tier(it.ilvl):"dim"}">${it?(it.ilvl??"?"):twoHand(c,s)?"Two-hander":"Empty"}</b></div>${it?`<a class="q-${esc(it.quality)}" href="${WOWHEAD(it.id)}" target="_blank" rel="noopener">${esc(it.name)}</a>${en.has(s)?' <span class="r">No enchant</span>':""}`:""}</div>`}).join("")}</div>`}
   <p class="note"><a href="${ARMORY(c.name)}" target="_blank" rel="noopener">Open in the Blizzard armory</a></p>`;
@@ -485,6 +522,9 @@ function setupPage(){
   <div class="scroll"><table><thead><tr><th>Item</th><th>Slot</th><th>Worn by</th><th>Item level</th></tr></thead><tbody>${items.map(i=>{const sv=S.overrides[i.id];return `<tr><td><a class="q-${esc(i.quality)}" href="${WOWHEAD(i.id)}" target="_blank" rel="noopener">${esc(i.name)}</a></td><td>${SLOT_NAME[i.slot]}</td><td>${esc(i.who.join(", "))}</td>
     <td class="nw"><input class="il-in" type="number" min="1" max="200" data-a="il" data-n="${i.id}" data-f="il-${i.id}" aria-label="Item level of ${esc(i.name)}" value="${esc(dr[i.id]??sv??"")}">${sv!=null?' <span class="y">Saved, waiting for the next fetch</span>':""}</td></tr>`}).join("")}</tbody></table></div>
   <div class="bar" style="margin-top:12px">${has?`<button class="main" data-a="saveIl" data-f="si"${S.busy?" disabled":""}>Save item levels</button>`:""}<button data-a="clearIl" data-f="ci">Clear what I typed</button></div>`:'<p class="note">Every equipped item has a known item level.</p>'}
+  <h2>Sign-up bot</h2><p class="note">The address of the Guild Hall bot on Cloudflare. The Raid planner then reads who signed up in Discord and in game. It's saved for all officers.</p>
+  <div class="bar"><label class="f">Bot address<input type="text" id="botIn" data-f="bot" style="width:min(380px,86vw)" placeholder="https://guildhall-bot.yourname.workers.dev" value="${esc(S.botTyped??roster().bot??"")}"></label><button data-a="botTest" data-f="bt">Connect</button>${roster().bot?'<button data-a="botOff" data-f="bo">Disconnect</button>':""}</div>
+  ${S.botMsg?`<p class="note" role="status">${esc(S.botMsg)}</p>`:""}
   <h2>Saving from this browser</h2>
   ${has?`<p class="note">This browser can save roster and item level changes to GitHub. The token is stored only here.</p><button data-a="tokForget" data-f="tf">Remove the token</button>`
   :`<p class="note">Do this once per browser so Save can write your changes to GitHub.</p><ol class="note">
@@ -520,7 +560,7 @@ async function save(kind){
   try{
     if(kind==="roster"){
       const sent=S.edits, out=await saveFile("roster.json",b=>clean(applyEdits(b,sent)),"Update roster from dashboard");
-      S.saved=normalize(out); S.edits={chars:{},teams:null}; keepEdits(); store.set("lastSaved",{at:Date.now(),roster:out});
+      S.saved=normalize(out); S.edits={chars:{},teams:null,bot:null}; keepEdits(); store.set("lastSaved",{at:Date.now(),roster:out});
     }else{ S.overrides=await saveFile("item-overrides.json",mergeLevels,"Update item levels from dashboard"); S.ilDraft={}; store.set("ilDraft",{}); }
     S.status="Saved. New gear data arrives here in a few minutes."; waitForFetch();
   }catch(e){ S.status="Not saved. "+e.message; }
@@ -540,13 +580,22 @@ async function copy(text){ try{await navigator.clipboard.writeText(text)}catch(e
 
 /* ---------- events ---------- */
 const CLICK={
-  open:d=>showPerson(d.n), undo(){S.edits={chars:{},teams:null};keepEdits();if(S.team!=="all"&&!teamOf(S.team))S.team=roster().teams[0].id;render()},
+  open:d=>showPerson(d.n), undo(){S.edits={chars:{},teams:null,bot:null};keepEdits();if(S.team!=="all"&&!teamOf(S.team))S.team=roster().teams[0].id;render()},
   hideStatus(){S.status="";render()}, saveRoster:()=>save("roster"), saveIl:()=>save("il"), clearIl(){S.ilDraft={};store.set("ilDraft",{});render()},
   sort(d){if(S.sortKey===d.k)S.sortDir*=-1;else{S.sortKey=d.k;S.sortDir=["name","cls","stand"].includes(d.k)?1:-1}render()},
   force(d){const f={...plan().force};if(d.v)f[d.n]=d.v;else delete f[d.n];setPlan({force:f});render()},
   clearPlan(){setPlan({signed:[],force:{}});S.pasteNote="";S.paste="";render()},
   paste(){const r=readNames(document.getElementById("paste").value),p=plan(),add=r.hit.filter(n=>!p.signed.includes(n));setPlan({signed:[...p.signed,...add]});S.paste="";
     S.pasteNote=[`Added ${plural(add.length,"name")}.`,r.outside.length?`In the guild but not on the roster: ${r.outside.join(", ")}. Add them on the Roster page first.`:"",r.unknown.length?`Not recognized: ${r.unknown.join(", ")}.`:""].filter(Boolean).join(" ");render()},
+  async refreshRaids(){await loadRaids();render()},
+  async botTest(){ let v=document.getElementById("botIn").value.trim().replace(/\/+$/,""); if(v&&!/^https?:/.test(v)) v="https://"+v; S.botTyped=v;
+    if(!BOT_OK.test(v)){S.botMsg="That isn't a bot address. It looks like https://guildhall-bot.yourname.workers.dev";render();return}
+    S.botMsg="Checking the bot…";render();
+    try{ const d=await getJson(v+"/raids"); if(!Array.isArray(d.events)) throw 0;
+      S.edits.bot=v===(S.saved.bot||"")?null:v; S.botTyped=undefined; keepEdits(); S.raidsAsked=false;
+      S.botMsg=`Connected. ${plural(d.events.length,"upcoming raid")} found.${S.edits.bot?" Save to keep it for everyone.":""}`;
+    }catch(e){ S.botMsg="The bot didn't answer with sign-ups. Check the address, that the new worker.js is deployed, and that TEAMS_URL is set on Cloudflare."; } render(); },
+  botOff(){S.edits.bot=S.saved.bot?"":null;keepEdits();S.raids=null;S.botMsg="";render()},
   async copyLineup(){await copy(lineupText());S.copied=true;render();setTimeout(()=>{S.copied=false;if(page()==="planner")render()},1500)},
   async copyFile(d,el){await copy(el.closest("details").querySelector("textarea").value);el.textContent="Copied"},
   tAdd(){const t=nextTeam();editTeams([...roster().teams,t]);render()},
@@ -560,6 +609,7 @@ const CLICK={
 };
 const CHANGE={
   team(d,v){S.team=v;store.set("team",v);S.pasteNote="";render()}, set(d,v){S[d.k]=/^(green|yellow)$/.test(d.k)?+v:v;store.set(d.k,S[d.k]);render()},
+  event(d,v){const e=(S.raids||[]).find(x=>x.key===v);if(e)pullRaid(e);else setPlan({event:"",signed:[],roles:{},guests:[],maybe:[],force:{}});render()},
   plan(d,v){setPlan({[d.k]:+v});render()}, sign(d,v,el){const p=plan(),f={...p.force};delete f[d.n];setPlan({signed:el.checked?[...p.signed,d.n]:p.signed.filter(n=>n!==d.n),force:f});render()},
   tName(d,v){v=v.trim();if(v)editTeams(roster().teams.map(t=>t.id===d.t?{...t,name:v}:t));render()}, tNum(d,v){editTeams(roster().teams.map(t=>t.id===d.t?{...t,[d.k]:+v}:t));render()},
   cTeam(d,v){editChar(d.n,{team:v||null});render()}, cStand(d,v){editChar(d.n,{standing:v});render()}, cRole(d,v){editChar(d.n,{role:v});render()},
