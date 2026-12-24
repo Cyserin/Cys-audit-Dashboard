@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798074715000,
+    "last_login_timestamp": 1798098953000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/specializations?namespace=profile-forever-us"
     },
@@ -417,8 +417,8 @@
           "item_modified_appearance_id": 160983
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 70"
+          "value": 38,
+          "display_string": "Durability 38 / 70"
         }
       },
       {
@@ -842,8 +842,8 @@
           "second_item_modified_appearance_id": 161200
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 60"
+          "value": 35,
+          "display_string": "Durability 35 / 60"
         }
       },
       {
@@ -912,43 +912,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/22272?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/278255?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22272
+          "id": 278255
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Stamina +3 and Armor +24",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/4265?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Heavy Armor Kit",
-              "id": 4265
-            },
-            "enchantment_id": 8484,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
         },
         "quantity": 1,
-        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Forest's Embrace",
+        "name": "Echoesworn Brigandine",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/22272?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/278255?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 22272
+          "id": 278255
         },
         "item_class": {
           "key": {
@@ -973,9 +955,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 151,
+          "value": 205,
           "display": {
-            "display_string": "151 Armor",
+            "display_string": "205 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -990,9 +972,25 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 9,
+            "value": 27,
             "display": {
-              "display_string": "+9 Intellect",
+              "display_string": "+27 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 18,
+            "display": {
+              "display_string": "+18 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1006,10 +1004,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 15,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+15 Spell Damage",
+              "display_string": "+12 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1023,27 +1021,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 44,
+            "value": 37,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+44 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Mana Regeneration per 5 sec",
+              "display_string": "+37 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1057,10 +1038,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 8,
+            "value": 20,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spirit",
+              "display_string": "+20 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1071,12 +1052,18 @@
           }
         ],
         "sell_price": {
-          "value": 15903,
+          "value": 48798,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "59",
-            "copper": "3"
+            "gold": "4",
+            "silver": "87",
+            "copper": "98"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "transmog": {
@@ -1091,8 +1078,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 100"
+          "value": 75,
+          "display_string": "Durability 75 / 120"
         }
       },
       {
@@ -1405,8 +1392,8 @@
           "item_modified_appearance_id": 159522
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 35"
+          "value": 21,
+          "display_string": "Durability 21 / 35"
         }
       },
       {
@@ -1416,6 +1403,23 @@
           },
           "id": 16694
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Spell Power +6 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252487?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mystic Rugged Armor Kit",
+              "id": 252487
+            },
+            "enchantment_id": 8492,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "LEGS",
           "name": "Legs"
@@ -1686,8 +1690,8 @@
           "item_modified_appearance_id": 160894
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 65"
+          "value": 39,
+          "display_string": "Durability 39 / 65"
         }
       },
       {
@@ -1697,6 +1701,23 @@
           },
           "id": 13954
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Spell Power +6 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252487?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mystic Rugged Armor Kit",
+              "id": 252487
+            },
+            "enchantment_id": 8492,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
@@ -1845,8 +1866,8 @@
           "item_modified_appearance_id": 304869
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 50"
+          "value": 30,
+          "display_string": "Durability 30 / 50"
         }
       },
       {
@@ -1856,6 +1877,23 @@
           },
           "id": 226782
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Healing Spells +24",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273575?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Bracer - Healing Power",
+              "id": 273575
+            },
+            "enchantment_id": 2566,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
@@ -2142,8 +2180,8 @@
           "item_modified_appearance_id": 304876
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 22,
+          "display_string": "Durability 22 / 35"
         }
       },
       {
@@ -2153,6 +2191,23 @@
           },
           "id": 226784
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Spell Power +6 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252487?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mystic Rugged Armor Kit",
+              "id": 252487
+            },
+            "enchantment_id": 8492,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "HANDS",
           "name": "Hands"
@@ -2439,8 +2494,8 @@
           "item_modified_appearance_id": 159527
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 24,
+          "display_string": "Durability 24 / 40"
         }
       },
       {
@@ -3238,8 +3293,8 @@
           "item_modified_appearance_id": 301177
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 47,
+          "display_string": "Durability 47 / 65"
         }
       },
       {
