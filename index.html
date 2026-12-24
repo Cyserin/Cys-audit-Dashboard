@@ -115,7 +115,7 @@ const CLASS_COLOR={Warrior:"#C69B6D",Paladin:"#F48CBA",Hunter:"#AAD372",Rogue:"#
 const CLASS_BY_ID={1:"Warrior",2:"Paladin",3:"Hunter",4:"Rogue",5:"Priest",7:"Shaman",8:"Mage",9:"Warlock",11:"Druid"};
 const WOWHEAD=id=>"https://www.wowhead.com/forever/item="+id;
 const ARMORY=n=>"https://worldofwarcraft.blizzard.com/en-us/character/us/"+encodeURIComponent(n.toLowerCase().replace(/\s+/g,"-"));
-const REPO="https://github.com/Cyserin/cys-audit";
+const REPO="https://github.com/Cyserin/Cys-audit-Dashboard";
 
 const store={get(k,d){try{const v=localStorage.getItem("cysaudit."+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
              set(k,v){try{localStorage.setItem("cysaudit."+k,JSON.stringify(v))}catch(e){}}};
@@ -345,12 +345,12 @@ function missing(all){
 }
 
 /* ---------- one-click saving (GitHub) ---------- */
-const API="https://api.github.com/repos/Cyserin/cys-audit/contents/";
+const API="https://api.github.com/repos/Cyserin/Cys-audit-Dashboard/contents/";
 const token=()=>store.get("ghToken","");
 const b64=str=>btoa(unescape(encodeURIComponent(str)));
 async function gh(path,opts={}){
   const r=await fetch(API+path+(opts.method?"":"?ref=main"),{...opts,headers:{Authorization:"Bearer "+token(),Accept:"application/vnd.github+json",...(opts.body?{"Content-Type":"application/json"}:{})},cache:"no-store"});
-  if(!r.ok){ let m=""; try{m=(await r.json()).message}catch(e){} throw new Error(r.status===401?"GitHub didn't accept the token (expired or mistyped).":r.status===403||r.status===404?"The token can't write to cys-audit. Check it has Contents: Read and write on that repo.":`GitHub error ${r.status} ${m}`); }
+  if(!r.ok){ let m=""; try{m=(await r.json()).message}catch(e){} throw new Error(r.status===401?"GitHub didn't accept the token (expired or mistyped).":r.status===403||r.status===404?"The token can't write to Cys-audit-Dashboard. Check it has Contents: Read and write on that repo.":`GitHub error ${r.status} ${m}`); }
   return r.json();
 }
 async function saveFile(path,obj,message){
@@ -398,7 +398,7 @@ function setup(){
       <ol class="note" style="line-height:1.8">
         <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
         <li>Name it <b>CysAudit dashboard</b> and pick an expiration (up to a year).</li>
-        <li>Under <b>Repository access</b> choose <b>Only select repositories</b> → <b>cys-audit</b>.</li>
+        <li>Under <b>Repository access</b> choose <b>Only select repositories</b> → <b>Cys-audit-Dashboard</b>.</li>
         <li>Under <b>Permissions</b> → <b>Repository permissions</b>, set <b>Contents</b> to <b>Read and write</b>.</li>
         <li>Click <b>Generate token</b>, copy it, and paste it here.</li></ol>
       <div class="bar"><label class="ok" style="display:flex;flex-direction:column;gap:3px;font-size:12px">Token<input type="password" id="tokIn" placeholder="github_pat_…" autocomplete="off" style="min-width:320px"></label>
