@@ -1,141 +1,204 @@
 {
   "region": "us",
   "guild": "Forever In Exile",
+  "teams": [
+    {
+      "id": "1",
+      "name": "Raid team 1",
+      "size": 10,
+      "tanks": 2,
+      "healers": 2
+    }
+  ],
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
       "group": "main",
-      "role": "tank"
+      "role": "tank",
+      "team": "1",
+      "core": false
     },
     {
       "name": "Cys Valorguard",
       "group": "main",
-      "role": "tank"
+      "role": "tank",
+      "team": "1",
+      "core": false
     },
     {
       "name": "Kasaad Soulforged",
       "group": "main",
-      "role": "heal"
+      "role": "heal",
+      "team": "1",
+      "core": false
     },
     {
       "name": "Lucian Dawnsworn",
       "group": "main",
-      "role": "heal"
-    },
-    {
-      "name": "Ranger Hebrew",
-      "group": "main",
-      "role": "melee"
-    },
-    {
-      "name": "Castl Es",
-      "group": "main",
-      "role": "melee"
+      "role": "heal",
+      "team": "1",
+      "core": false
     },
     {
       "name": "Stabby Dabbydoo",
       "group": "main",
-      "role": "melee"
-    },
-    {
-      "name": "Stray Cats",
-      "group": "main",
-      "role": "melee"
+      "role": "melee",
+      "team": "1",
+      "core": false
     },
     {
       "name": "Benny Arnold",
       "group": "main",
-      "role": "melee"
+      "role": "melee",
+      "team": "1",
+      "core": false
     },
     {
       "name": "Sir Axelton",
       "group": "main",
-      "role": "melee"
+      "role": "melee",
+      "team": "1",
+      "core": false
     },
     {
       "name": "Sunflower Radius",
       "group": "main",
-      "role": "ranged"
-    },
-    {
-      "name": "Chillz Forever",
-      "group": "main",
-      "role": "ranged"
+      "role": "ranged",
+      "team": "1",
+      "core": false
     },
     {
       "name": "Jarvik Ironfang",
       "group": "main",
-      "role": "ranged"
-    },
-    {
-      "name": "Magia Veloestelar",
-      "group": "main",
-      "role": "ranged"
-    },
-    {
-      "name": "Snipe Fest",
-      "group": "main",
-      "role": "ranged"
-    },
-    {
-      "name": "Sinpree Starstrike",
-      "group": "main",
-      "role": "ranged"
+      "role": "ranged",
+      "team": "1",
+      "core": false
     },
     {
       "name": "Booty Bears",
       "group": "bench",
-      "role": "heal"
+      "role": "heal",
+      "team": null,
+      "core": false
     },
     {
       "name": "Shamalynne Rainwielder",
       "group": "bench",
-      "role": "heal"
+      "role": "heal",
+      "team": null,
+      "core": false
     },
     {
       "name": "Cazieri Silverwind",
       "group": "bench",
-      "role": "heal"
+      "role": "heal",
+      "team": null,
+      "core": false
     },
     {
       "name": "Crunchy Cake",
       "group": "bench",
-      "role": "heal"
+      "role": "heal",
+      "team": null,
+      "core": false
     },
     {
       "name": "Tru Collins",
       "group": "bench",
-      "role": "heal"
+      "role": "heal",
+      "team": null,
+      "core": false
+    },
+    {
+      "name": "Ranger Hebrew",
+      "group": "bench",
+      "role": "melee",
+      "team": null,
+      "core": false
+    },
+    {
+      "name": "Castl Es",
+      "group": "bench",
+      "role": "melee",
+      "team": null,
+      "core": false
+    },
+    {
+      "name": "Stray Cats",
+      "group": "bench",
+      "role": "melee",
+      "team": null,
+      "core": false
     },
     {
       "name": "Keldric Emberforge",
       "group": "bench",
-      "role": "melee"
+      "role": "melee",
+      "team": null,
+      "core": false
     },
     {
       "name": "Lynnaerian Terrastorm",
       "group": "bench",
-      "role": "melee"
+      "role": "melee",
+      "team": null,
+      "core": false
     },
     {
       "name": "Yockmier Skyharth",
       "group": "bench",
-      "role": "melee"
+      "role": "melee",
+      "team": null,
+      "core": false
+    },
+    {
+      "name": "Chillz Forever",
+      "group": "bench",
+      "role": "ranged",
+      "team": null,
+      "core": false
+    },
+    {
+      "name": "Magia Veloestelar",
+      "group": "bench",
+      "role": "ranged",
+      "team": null,
+      "core": false
+    },
+    {
+      "name": "Snipe Fest",
+      "group": "bench",
+      "role": "ranged",
+      "team": null,
+      "core": false
+    },
+    {
+      "name": "Sinpree Starstrike",
+      "group": "bench",
+      "role": "ranged",
+      "team": null,
+      "core": false
     },
     {
       "name": "Lassarinore Redleaf",
       "group": "bench",
-      "role": "ranged"
+      "role": "ranged",
+      "team": null,
+      "core": false
     },
     {
       "name": "Maran Knifesplice",
       "group": "bench",
-      "role": "ranged"
+      "role": "ranged",
+      "team": null,
+      "core": false
     },
     {
       "name": "Nemesis Dots",
       "group": "bench",
-      "role": "ranged"
+      "role": "ranged",
+      "team": null,
+      "core": false
     }
   ]
 }
