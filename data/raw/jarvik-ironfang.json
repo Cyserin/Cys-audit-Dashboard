@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797988804000,
+    "last_login_timestamp": 1798058787000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -1143,8 +1143,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 130,
-          "display_string": "Durability 130 / 140"
+          "value": 128,
+          "display_string": "Durability 128 / 140"
         }
       },
       {
@@ -1294,8 +1294,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 50"
+          "value": 46,
+          "display_string": "Durability 46 / 50"
         }
       },
       {
@@ -2395,8 +2395,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 50"
+          "value": 47,
+          "display_string": "Durability 47 / 50"
         }
       },
       {
@@ -2973,26 +2973,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18484?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12225?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18484
+          "id": 12225
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "COMMON",
+          "name": "Common"
         },
-        "name": "Cho'Rush's Blade",
+        "name": "Blump Family Fishing Pole",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18484?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12225?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18484
+          "id": 12225
         },
         "item_class": {
           "key": {
@@ -3003,14 +3003,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/20?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Sword",
-          "id": 7
+          "name": "Fishing Pole",
+          "id": 20
         },
         "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
+          "type": "TWOHWEAPON",
+          "name": "Two-Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -3018,50 +3018,33 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 67,
-            "max_value": 125,
-            "display_string": "67 - 125 Damage",
+            "min_value": 13,
+            "max_value": 21,
+            "display_string": "13 - 21 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2400,
-            "display_string": "Speed 2.40"
+            "value": 3000,
+            "display_string": "Speed 3.00"
           },
           "dps": {
-            "value": 40,
-            "display_string": "(40 damage per second)"
+            "value": 5.666666,
+            "display_string": "(5.7 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "BONUS_STAT_FISHING_SKILL,",
+              "name": "Fishing Skill"
             },
-            "value": 20,
+            "value": 3,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+20 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "BONUS_STAT_ATTACK_POWER_VS_HUMANOID,",
-              "name": "Attack Power Vs Humanoids"
-            },
-            "value": 30,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+30 Attack Power Vs Humanoids",
+              "display_string": "+3 Fishing Skill",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3072,181 +3055,30 @@
           }
         ],
         "sell_price": {
-          "value": 52229,
+          "value": 187,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "5",
-            "silver": "22",
-            "copper": "29"
+            "gold": "0",
+            "silver": "1",
+            "copper": "87"
           }
         },
         "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
-          }
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
+          "skill": {
+            "profession": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/profession/356?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Fishing",
+              "id": 356
             },
-            "name": "Eater of the Dead",
-            "id": 10805
-          },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
+            "level": 1,
+            "display_string": "Requires Fishing (1)"
+          }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280021?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 280021
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Tooth of the Matriarch",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280021?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 280021
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Dagger",
-          "id": 15
-        },
-        "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 49,
-            "max_value": 92,
-            "display_string": "49 - 92 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
-            }
-          },
-          "attack_speed": {
-            "value": 1700,
-            "display_string": "Speed 1.70"
-          },
-          "dps": {
-            "value": 41.47059,
-            "display_string": "(41.5 damage per second)"
-          }
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Nature Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 56943,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "5",
-            "silver": "69",
-            "copper": "43"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
-          }
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Eater of the Dead",
-            "id": 10805
-          },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
-        },
-        "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -3397,17 +3229,6 @@
             "value": 58,
             "display_string": "Requires Level 58"
           }
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/10805?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Eater of the Dead",
-            "id": 10805
-          },
-          "display_string": "Transmogrified to:\nEater of the Dead",
-          "item_modified_appearance_id": 160185
         },
         "durability": {
           "value": 73,

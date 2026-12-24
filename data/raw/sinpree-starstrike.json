@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797948326000,
+    "last_login_timestamp": 1798070169000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -255,8 +255,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 85"
+          "value": 36,
+          "display_string": "Durability 36 / 85"
         }
       },
       {
@@ -469,8 +469,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 24,
+          "display_string": "Durability 24 / 60"
         }
       },
       {
@@ -644,8 +644,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 40,
+          "display_string": "Durability 40 / 100"
         }
       },
       {
@@ -751,8 +751,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 17,
+          "display_string": "Durability 17 / 35"
         }
       },
       {
@@ -919,8 +919,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 33,
+          "display_string": "Durability 33 / 75"
         }
       },
       {
@@ -1042,8 +1042,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 21,
+          "display_string": "Durability 21 / 45"
         }
       },
       {
@@ -1261,8 +1261,8 @@
           "display_string": "Beaststalker Armor (1/8)"
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 16,
+          "display_string": "Durability 16 / 40"
         }
       },
       {
@@ -1429,8 +1429,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 17,
+          "display_string": "Durability 17 / 35"
         }
       },
       {
@@ -1932,9 +1932,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/275701?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/279910?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275701
+          "id": 279910
         },
         "slot": {
           "type": "MAIN_HAND",
@@ -1943,15 +1943,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Copper Plated Pipe",
+        "name": "Beastslayer's Trident",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/275701?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/279910?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275701
+          "id": 279910
         },
         "item_class": {
           "key": {
@@ -1962,10 +1962,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/10?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Staff",
-          "id": 10
+          "name": "Polearm",
+          "id": 6
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -1977,32 +1977,32 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 115,
-            "max_value": 173,
-            "display_string": "115 - 173 Damage",
+            "min_value": 140,
+            "max_value": 210,
+            "display_string": "140 - 210 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3200,
-            "display_string": "Speed 3.20"
+            "value": 3300,
+            "display_string": "Speed 3.30"
           },
           "dps": {
-            "value": 45,
-            "display_string": "(45 damage per second)"
+            "value": 53.0303,
+            "display_string": "(53.0 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 12,
+            "value": 26,
             "display": {
-              "display_string": "+12 Intellect",
+              "display_string": "+26 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2013,33 +2013,51 @@
           },
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 20,
+            "value": 16,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+20 Agility",
+              "display_string": "+16 Hit",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_ATTACK_POWER_VS_BEAST,",
+              "name": "Attack Power Vs Beasts"
+            },
+            "value": 33,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+33 Attack Power Vs Beasts",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 47664,
+          "value": 68297,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "4",
-            "silver": "76",
-            "copper": "64"
+            "gold": "6",
+            "silver": "82",
+            "copper": "97"
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 85"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2156,8 +2174,8 @@
           }
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 33,
+          "display_string": "Durability 33 / 75"
         }
       },
       {

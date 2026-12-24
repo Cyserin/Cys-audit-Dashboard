@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sir-axelton/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798023987000,
+    "last_login_timestamp": 1798065106000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sir-axelton/specializations?namespace=profile-forever-us"
     },
@@ -265,8 +265,8 @@
           "item_modified_appearance_id": 164381
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 78,
+          "display_string": "Durability 78 / 80"
         }
       },
       {
@@ -517,8 +517,8 @@
           "second_item_modified_appearance_id": 164308
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 78,
+          "display_string": "Durability 78 / 80"
         }
       },
       {
@@ -709,8 +709,8 @@
           }
         },
         "durability": {
-          "value": 120,
-          "display_string": "Durability 120 / 120"
+          "value": 118,
+          "display_string": "Durability 118 / 120"
         }
       },
       {
@@ -860,8 +860,8 @@
           "item_modified_appearance_id": 160446
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 54,
+          "display_string": "Durability 54 / 55"
         }
       },
       {
@@ -1039,8 +1039,8 @@
           "item_modified_appearance_id": 311435
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 70,
+          "display_string": "Durability 70 / 75"
         }
       },
       {
@@ -1167,9 +1167,20 @@
             "display_string": "Requires Level 42"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/270013?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Miner's Workboots",
+            "id": 270013
+          },
+          "display_string": "Transmogrified to:\nMiner's Workboots",
+          "item_modified_appearance_id": 304869
+        },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 48,
+          "display_string": "Durability 48 / 50"
         }
       },
       {
@@ -1314,8 +1325,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 39,
+          "display_string": "Durability 39 / 40"
         }
       },
       {
@@ -1510,8 +1521,8 @@
           "item_modified_appearance_id": 156256
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
@@ -2098,6 +2109,21 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Weighted +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12643?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Weightstone",
+              "id": 12643
+            },
+            "enchantment_id": 1703,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
           }
         ],
         "slot": {
@@ -2245,17 +2271,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/15217?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/12621?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Widow Blade",
-            "id": 15217
+            "name": "Demonfork",
+            "id": 12621
           },
-          "display_string": "Transmogrified to:\nWidow Blade",
-          "item_modified_appearance_id": 162136
+          "display_string": "Transmogrified to:\nDemonfork",
+          "item_modified_appearance_id": 160587
         },
         "durability": {
-          "value": 105,
-          "display_string": "Durability 105 / 105"
+          "value": 102,
+          "display_string": "Durability 102 / 105"
         }
       },
       {
@@ -2279,6 +2305,21 @@
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
+            }
+          },
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
             }
           }
         ],
@@ -2400,17 +2441,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/15217?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/12621?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Widow Blade",
-            "id": 15217
+            "name": "Demonfork",
+            "id": 12621
           },
-          "display_string": "Transmogrified to:\nWidow Blade",
-          "item_modified_appearance_id": 162136
+          "display_string": "Transmogrified to:\nDemonfork",
+          "item_modified_appearance_id": 160587
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 89,
+          "display_string": "Durability 89 / 90"
         }
       },
       {
@@ -2531,13 +2572,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/15217?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/12621?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Widow Blade",
-            "id": 15217
+            "name": "Demonfork",
+            "id": 12621
           },
-          "display_string": "Transmogrified to:\nWidow Blade",
-          "item_modified_appearance_id": 162136
+          "display_string": "Transmogrified to:\nDemonfork",
+          "item_modified_appearance_id": 160587
         },
         "durability": {
           "value": 75,
