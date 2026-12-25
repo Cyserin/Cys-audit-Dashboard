@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T21:30:41.873Z",
+  "updated": "2026-12-25T05:53:10.585Z",
   "region": "us",
-  "raidAvg": 60.3,
+  "raidAvg": 60.5,
   "characters": [
     {
       "name": "Grimvalor Oathbreaker",
@@ -11,7 +11,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798145341000,
+      "lastLogin": 1798151015000,
       "avgIlvl": 62.2,
       "lowest": {
         "slot": "TRINKET_2",
@@ -187,25 +187,29 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798142392000,
-      "avgIlvl": 58.9,
+      "lastLogin": 1798169481000,
+      "avgIlvl": 61.6,
       "lowest": {
-        "slot": "RANGED",
-        "ilvl": 45,
-        "name": "Skypierce Javelin"
+        "slot": "HANDS",
+        "ilvl": 55,
+        "name": "Handguards of Heroism"
       },
       "emptySlots": [],
-      "unknownIlvlSlots": [],
+      "unknownIlvlSlots": [
+        "CHEST"
+      ],
       "missingEnchants": [
         "HEAD",
-        "SHOULDER"
+        "SHOULDER",
+        "BACK",
+        "CHEST"
       ],
       "slots": {
         "HEAD": {
-          "name": "Fury Visor",
-          "id": 20521,
+          "name": "Helm of the Executioner",
+          "id": 22411,
           "quality": "RARE",
-          "ilvl": 52,
+          "ilvl": 63,
           "enchanted": false,
           "inventoryType": "HEAD"
         },
@@ -218,10 +222,10 @@
           "inventoryType": "NECK"
         },
         "SHOULDER": {
-          "name": "Razorsteel Shoulders",
-          "id": 20517,
+          "name": "Spaulders of Valor",
+          "id": 16733,
           "quality": "RARE",
-          "ilvl": 52,
+          "ilvl": 60,
           "enchanted": false,
           "inventoryType": "SHOULDER"
         },
@@ -234,18 +238,18 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Mighty Tunic of the Tiger",
-          "id": 10151,
-          "quality": "UNCOMMON",
-          "ilvl": 64,
-          "enchanted": true,
+          "name": "Ironoak Breastplate",
+          "id": 278207,
+          "quality": "EPIC",
+          "ilvl": null,
+          "enchanted": false,
           "inventoryType": "CHEST"
         },
         "WAIST": {
-          "name": "Adventurer's Belt of the Tiger",
-          "id": 10259,
-          "quality": "UNCOMMON",
-          "ilvl": 62,
+          "name": "Waistguard of Heroism",
+          "id": 226866,
+          "quality": "RARE",
+          "ilvl": 65,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
@@ -258,24 +262,24 @@
           "inventoryType": "LEGS"
         },
         "FEET": {
-          "name": "Lavawalker Greaves",
-          "id": 13527,
+          "name": "Boots of Valor",
+          "id": 16734,
           "quality": "RARE",
-          "ilvl": 62,
+          "ilvl": 59,
           "enchanted": true,
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Battleborn Armbraces",
-          "id": 12936,
+          "name": "Wristguards of Heroism",
+          "id": 226865,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 65,
           "enchanted": true,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Gauntlets of Heroism",
-          "id": 226861,
+          "name": "Handguards of Heroism",
+          "id": 226870,
           "quality": "EPIC",
           "ilvl": 55,
           "enchanted": true,
@@ -298,27 +302,27 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Blackhand's Breadth",
-          "id": 13965,
+          "name": "Royal Seal of Eldre'Thalas",
+          "id": 18466,
           "quality": "RARE",
-          "ilvl": 63,
+          "ilvl": 62,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Cleansed Vilebranch Medallion",
-          "id": 270275,
-          "quality": "UNCOMMON",
-          "ilvl": 51,
+          "name": "Adaptive Combat Assistant",
+          "id": 272437,
+          "quality": "RARE",
+          "ilvl": 65,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "BACK": {
-          "name": "Cape of the Black Baron",
-          "id": 13340,
+          "name": "Stoneskin Gargoyle Cape",
+          "id": 13397,
           "quality": "RARE",
-          "ilvl": 63,
-          "enchanted": true,
+          "ilvl": 61,
+          "enchanted": false,
           "inventoryType": "CLOAK"
         },
         "MAIN_HAND": {
@@ -330,20 +334,20 @@
           "inventoryType": "WEAPONMAINHAND"
         },
         "OFF_HAND": {
-          "name": "Dal'Rend's Tribal Guardian",
-          "id": 12939,
+          "name": "Draconian Deflector",
+          "id": 12602,
           "quality": "RARE",
           "ilvl": 63,
           "enchanted": true,
-          "inventoryType": "WEAPONOFFHAND"
+          "inventoryType": "SHIELD"
         },
         "RANGED": {
-          "name": "Skypierce Javelin",
-          "id": 287070,
+          "name": "Carapace Spine Crossbow",
+          "id": 18738,
           "quality": "RARE",
-          "ilvl": 45,
+          "ilvl": 61,
           "enchanted": false,
-          "inventoryType": "THROWN"
+          "inventoryType": "RANGEDRIGHT"
         },
         "TABARD": {
           "name": "Guild Tabard",
@@ -371,7 +375,7 @@
       "class": "Paladin",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798089665000,
+      "lastLogin": 1798154480000,
       "avgIlvl": 62,
       "lowest": {
         "slot": "TRINKET_2",
@@ -1058,7 +1062,7 @@
       "class": "Shaman",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798134331000,
+      "lastLogin": 1798169912000,
       "avgIlvl": 62.8,
       "lowest": {
         "slot": "HANDS",
@@ -1392,7 +1396,7 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798139661000,
+      "lastLogin": 1798167480000,
       "avgIlvl": 60.8,
       "lowest": {
         "slot": "TRINKET_1",
@@ -1750,7 +1754,7 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798116335000,
+      "lastLogin": 1798157191000,
       "avgIlvl": 59.7,
       "lowest": {
         "slot": "FEET",
@@ -2278,7 +2282,7 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798147705000,
+      "lastLogin": 1798153624000,
       "avgIlvl": 56.5,
       "lowest": {
         "slot": "SHOULDER",
@@ -2952,7 +2956,7 @@
       "class": "Priest",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798143826000,
+      "lastLogin": 1798173265000,
       "avgIlvl": 52.6,
       "lowest": {
         "slot": "SHOULDER",
@@ -3300,7 +3304,7 @@
       "class": "Rogue",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798143066000,
+      "lastLogin": 1798173246000,
       "avgIlvl": 61.8,
       "lowest": {
         "slot": "HANDS",
@@ -3483,7 +3487,7 @@
       "class": "Warrior",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1797982835000,
+      "lastLogin": 1798154317000,
       "avgIlvl": 54.7,
       "lowest": {
         "slot": "TRINKET_2",
@@ -4169,8 +4173,8 @@
       "class": "Hunter",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798100213000,
-      "avgIlvl": 24.2,
+      "lastLogin": 1798166210000,
+      "avgIlvl": 27.4,
       "lowest": {
         "slot": "FINGER_1",
         "ilvl": 21,
@@ -4185,7 +4189,11 @@
       "missingEnchants": [
         "SHOULDER",
         "BACK",
+        "CHEST",
         "WRIST",
+        "HANDS",
+        "LEGS",
+        "FEET",
         "MAIN_HAND"
       ],
       "slots": {
@@ -4214,51 +4222,51 @@
           "inventoryType": "BODY"
         },
         "CHEST": {
-          "name": "Superior Tunic of the Wolf",
-          "id": 9809,
-          "quality": "UNCOMMON",
-          "ilvl": 28,
-          "enchanted": true,
+          "name": "Studded Doublet",
+          "id": 2463,
+          "quality": "COMMON",
+          "ilvl": 37,
+          "enchanted": false,
           "inventoryType": "CHEST"
         },
         "WAIST": {
-          "name": "Forest Leather Belt",
-          "id": 6382,
-          "quality": "UNCOMMON",
-          "ilvl": 23,
+          "name": "Studded Belt",
+          "id": 2464,
+          "quality": "COMMON",
+          "ilvl": 37,
           "enchanted": false,
           "inventoryType": "WAIST"
         },
         "LEGS": {
-          "name": "Pelt Pants",
-          "id": 281295,
-          "quality": "UNCOMMON",
-          "ilvl": 29,
-          "enchanted": true,
+          "name": "Studded Pants",
+          "id": 2465,
+          "quality": "COMMON",
+          "ilvl": 37,
+          "enchanted": false,
           "inventoryType": "LEGS"
         },
         "FEET": {
-          "name": "Superior Boots of the Channeler",
-          "id": 9802,
-          "quality": "UNCOMMON",
-          "ilvl": 26,
-          "enchanted": true,
+          "name": "Studded Boots",
+          "id": 2467,
+          "quality": "COMMON",
+          "ilvl": 37,
+          "enchanted": false,
           "inventoryType": "FEET"
         },
         "WRIST": {
-          "name": "Hardened Leather Bracers",
-          "id": 3802,
-          "quality": "POOR",
-          "ilvl": 34,
+          "name": "Studded Bracers",
+          "id": 2468,
+          "quality": "COMMON",
+          "ilvl": 37,
           "enchanted": false,
           "inventoryType": "WRIST"
         },
         "HANDS": {
-          "name": "Dervish Gloves of the Beast",
-          "id": 6605,
-          "quality": "UNCOMMON",
-          "ilvl": 28,
-          "enchanted": true,
+          "name": "Studded Gloves",
+          "id": 2469,
+          "quality": "COMMON",
+          "ilvl": 37,
+          "enchanted": false,
           "inventoryType": "HAND"
         },
         "FINGER_1": {
@@ -4327,7 +4335,7 @@
       "class": "Warlock",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798133556000,
+      "lastLogin": 1798170835000,
       "avgIlvl": 19.5,
       "lowest": {
         "slot": "HANDS",
@@ -4460,12 +4468,12 @@
       "name": "Nemesis Dots",
       "group": "bench",
       "role": "ranged",
-      "level": 55,
+      "level": 57,
       "class": "Warlock",
       "spec": null,
       "guild": "Forever In Exile",
-      "lastLogin": 1798140119000,
-      "avgIlvl": 48.8,
+      "lastLogin": 1798174086000,
+      "avgIlvl": 50.6,
       "lowest": {
         "slot": "FEET",
         "ilvl": 31,
@@ -4493,10 +4501,10 @@
           "inventoryType": "HEAD"
         },
         "NECK": {
-          "name": "Curio-Adorned Necklace",
-          "id": 279850,
-          "quality": "RARE",
-          "ilvl": 44,
+          "name": "Illegible Dogtags",
+          "id": 274384,
+          "quality": "UNCOMMON",
+          "ilvl": 58,
           "enchanted": false,
           "inventoryType": "NECK"
         },
@@ -4581,18 +4589,18 @@
           "inventoryType": "FINGER"
         },
         "TRINKET_1": {
-          "name": "Heart of the Primeval",
-          "id": 274615,
-          "quality": "RARE",
-          "ilvl": 40,
+          "name": "Carrot on a Stick",
+          "id": 11122,
+          "quality": "UNCOMMON",
+          "ilvl": 50,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
         "TRINKET_2": {
-          "name": "Abyss Shard",
-          "id": 20534,
+          "name": "Heart of the Primeval",
+          "id": 274615,
           "quality": "RARE",
-          "ilvl": 52,
+          "ilvl": 40,
           "enchanted": false,
           "inventoryType": "TRINKET"
         },
@@ -4613,10 +4621,10 @@
           "inventoryType": "WEAPONMAINHAND"
         },
         "OFF_HAND": {
-          "name": "Salve and Salvation",
-          "id": 276898,
-          "quality": "RARE",
-          "ilvl": 38,
+          "name": "Depleted Eye of Influence",
+          "id": 275630,
+          "quality": "UNCOMMON",
+          "ilvl": 58,
           "enchanted": false,
           "inventoryType": "HOLDABLE"
         },

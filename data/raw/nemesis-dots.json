@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 55,
-    "experience": 44928,
+    "level": 57,
+    "experience": 150978,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798140119000,
+    "last_login_timestamp": 1798174086000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -226,16 +226,16 @@
           }
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279850?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/274384?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279850
+          "id": 274384
         },
         "slot": {
           "type": "NECK",
@@ -244,15 +244,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Curio-Adorned Necklace",
+        "name": "Illegible Dogtags",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279850?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274384?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279850
+          "id": 274384
         },
         "item_class": {
           "key": {
@@ -282,9 +282,25 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 9,
+            "value": 4,
             "display": {
-              "display_string": "+9 Intellect",
+              "display_string": "+4 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 5,
+            "display": {
+              "display_string": "+5 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -298,27 +314,10 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 5,
+            "value": 13,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Spirit",
+              "display_string": "+13 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -329,12 +328,12 @@
           }
         ],
         "sell_price": {
-          "value": 6986,
+          "value": 15192,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "69",
-            "copper": "86"
+            "gold": "1",
+            "silver": "51",
+            "copper": "92"
           }
         },
         "is_subclass_hidden": true
@@ -447,8 +446,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -663,8 +662,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -796,8 +795,8 @@
           }
         },
         "durability": {
-          "value": 19,
-          "display_string": "Durability 19 / 25"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -959,8 +958,8 @@
           }
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1089,8 +1088,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1222,8 +1221,8 @@
           }
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 25"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -1313,8 +1312,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 25"
+          "value": 25,
+          "display_string": "Durability 25 / 25"
         }
       },
       {
@@ -1512,13 +1511,83 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11122
+        },
+        "slot": {
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Carrot on a Stick",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11122
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mount Speed",
+              "id": 13587
+            },
+            "description": "Equip: Increases mount speed by 3%."
+          }
+        ],
+        "sell_price": {
+          "value": 9347,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 274615
         },
         "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
         },
         "quantity": 1,
         "context": 1,
@@ -1601,126 +1670,6 @@
             "display_string": "Requires Level 35"
           }
         },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20534?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 20534
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Abyss Shard",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20534?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 20534
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
-            },
-            "value": 12,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+12 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SHADOW_RESISTANCE",
-              "name": "Shadow Resistance"
-            },
-            "value": 10,
-            "display": {
-              "display_string": "+10 Shadow Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/25112?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Summon Voidwalker",
-              "id": 25112
-            },
-            "description": "Use: Casts your Summon Voidwalker spell with no mana or Soul Shard requirements. (15 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 12722,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
-          }
-        },
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Warlock",
-                "id": 9
-              }
-            ],
-            "display_string": "Classes: Warlock"
-          }
-        },
-        "description": "Dark rituals are trapped in dark gems.",
         "is_subclass_hidden": true
       },
       {
@@ -1976,16 +1925,16 @@
           }
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/276898?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/275630?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276898
+          "id": 275630
         },
         "slot": {
           "type": "OFF_HAND",
@@ -1994,15 +1943,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Salve and Salvation",
+        "name": "Depleted Eye of Influence",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/276898?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/275630?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276898
+          "id": 275630
         },
         "item_class": {
           "key": {
@@ -2029,64 +1978,13 @@
         "stats": [
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 3,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Spell Damage",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 9,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+9 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "EXTRA_ARMOR",
-              "name": "Bonus Armor"
-            },
-            "value": 50,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+50 Bonus Armor",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 9,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+9 Spirit",
+              "display_string": "+12 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2096,13 +1994,25 @@
             }
           }
         ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1297085?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Eye of Influence",
+              "id": 1297085
+            },
+            "description": "Equip: Chance on harmful spell cast to reduce target's attack power by 60 for 30 sec.\r\n"
+          }
+        ],
         "sell_price": {
-          "value": 4383,
+          "value": 15359,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "43",
-            "copper": "83"
+            "gold": "1",
+            "silver": "53",
+            "copper": "59"
           }
         },
         "is_subclass_hidden": true
@@ -2257,8 +2167,8 @@
           }
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       }
     ]
