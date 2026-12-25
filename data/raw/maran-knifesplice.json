@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 32,
-    "experience": 661,
+    "experience": 28297,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/maran-knifesplice/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/maran-knifesplice/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798170835000,
+    "last_login_timestamp": 1798219669000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/maran-knifesplice/specializations?namespace=profile-forever-us"
     },
@@ -117,6 +117,138 @@
       "slug": "maran-knifesplice"
     },
     "equipped_items": [
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/3556?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 3556
+        },
+        "slot": {
+          "type": "HEAD",
+          "name": "Head"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Dread Mage Hat",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/3556?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 3556
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Cloth",
+          "id": 1
+        },
+        "inventory_type": {
+          "type": "HEAD",
+          "name": "Head"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 35,
+          "display": {
+            "display_string": "35 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 1285,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "12",
+            "copper": "85"
+          }
+        },
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Warlock",
+                "id": 9
+              }
+            ],
+            "display_string": "Classes: Warlock"
+          }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271751?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Helm",
+            "id": 271751
+          },
+          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Helm",
+          "item_modified_appearance_id": 307680
+        },
+        "durability": {
+          "value": 45,
+          "display_string": "Durability 45 / 45"
+        }
+      },
       {
         "item": {
           "key": {
@@ -239,8 +371,8 @@
           "second_item_modified_appearance_id": 307683
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -421,8 +553,8 @@
           "item_modified_appearance_id": 307678
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -688,8 +820,8 @@
           "item_modified_appearance_id": 307681
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -805,8 +937,8 @@
           "item_modified_appearance_id": 307676
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -923,8 +1055,8 @@
           "item_modified_appearance_id": 156771
         },
         "durability": {
-          "value": 18,
-          "display_string": "Durability 18 / 20"
+          "value": 20,
+          "display_string": "Durability 20 / 20"
         }
       },
       {
@@ -1041,8 +1173,8 @@
           "item_modified_appearance_id": 307679
         },
         "durability": {
-          "value": 19,
-          "display_string": "Durability 19 / 20"
+          "value": 20,
+          "display_string": "Durability 20 / 20"
         }
       },
       {
@@ -1596,8 +1728,8 @@
           }
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       }
     ]
