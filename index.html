@@ -313,7 +313,7 @@ function miniTable(l){
 /* ---------- raid planner ---------- */
 function plan(){
   const t=teamOf(S.team), all=store.get("plans",{}), p=all[t.id]||{};
-  return {size:p.size||t.size,tanks:p.tanks??t.tanks??2,healers:p.healers??t.healers??2,signed:p.signed||[],force:p.force||{},event:p.event||"",roles:p.roles||{},guests:p.guests||[],maybe:p.maybe||[]};
+  return {size:p.size||t.size,tanks:p.tanks??t.tanks??2,healers:p.healers??t.healers??2,signed:p.signed||[],force:p.force||{},event:p.event||"",roles:p.roles||{},guests:p.guests||[],maybe:p.maybe||[],order:p.order||null,tent:p.tent||[],late:p.late||[],hold:p.hold||0};
 }
 function setPlan(patch,id){ const all=store.get("plans",{}); id=id||S.team; all[id]={...(id===S.team?plan():all[id]||{}),...patch}; store.set("plans",all); }
 /* ---------- sign-ups from the Guild Hall Discord bot ---------- */
@@ -323,7 +323,7 @@ async function loadRaids(){
   S.raidsBusy=true;
   try{ const d=await getJson(bot+"/raids"); S.raids=(d.events||[]).filter(e=>e&&e.key&&teamOf(e.team)); S.raidsErr=""; S.raidsAt=Date.now();
     for(const e of S.raids) if((store.get("plans",{})[e.team]||{}).event===e.key) pullRaid(e);
-    const p=plan(); if(p.event&&!S.raids.some(e=>e.key===p.event&&e.team===S.team)) setPlan({event:"",guests:[],roles:{},maybe:[]});
+    const p=plan(); if(p.event&&!S.raids.some(e=>e.key===p.event&&e.team===S.team)) setPlan({event:"",guests:[],roles:{},maybe:[],tent:[],late:[],hold:0});
   }catch(e){ S.raidsErr="The sign-up bot didn't answer. Try again, or add names by hand."; }
   S.raidsBusy=false;
 }
@@ -331,7 +331,8 @@ function pullRaid(e){
   const have=new Set(roster().characters.map(c=>c.name)), low=new Map([...have].map(n=>[n.toLowerCase(),n]));
   const nm=n=>low.get(String(n).toLowerCase())||String(n), who=e.who||[], going=who.filter(w=>w.b==="going"), old=(store.get("plans",{})[e.team]||{});
   setPlan({event:e.key,size:e.size,tanks:e.tanks,healers:e.healers,signed:going.map(w=>nm(w.n)),
-    roles:Object.fromEntries(going.filter(w=>BOT_ROLE[w.r]).map(w=>[nm(w.n),BOT_ROLE[w.r]])),
+    tent:who.filter(w=>w.b==="tentative").map(w=>nm(w.n)), late:going.filter(w=>w.late).map(w=>nm(w.n)), hold:e.hold||0, order:who.map(w=>nm(w.n)),
+    roles:Object.fromEntries(who.filter(w=>BOT_ROLE[w.r]).map(w=>[nm(w.n),BOT_ROLE[w.r]])),
     guests:going.filter(w=>!have.has(nm(w.n))).map(w=>({name:nm(w.n),class:w.c?w.c[0]+w.c.slice(1).toLowerCase():undefined})),
     maybe:who.filter(w=>w.b==="tentative"||w.b==="standby").map(w=>nm(w.n)), force:old.event===e.key?old.force||{}:{}},e.team);
 }
@@ -343,28 +344,41 @@ function planPeople(p){
 }
 const raidName=e=>`${e.title}, ${new Date(e.at*1000).toLocaleString([],{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}`;
 /* The sign-up bot has the same rules (seat() in worker.js): change both.
-   Core first, always. Then tanks and healers up to the numbers wanted, then damage.
-   Within each step: raiders of this team, its bench, reserves, other teams; earlier sign-ups first. */
+   Core first, always; then the held seats of tentative core (until p.hold, 24 hours before the raid). Then tanks and healers up to the numbers wanted, then damage.
+   Within each step: raiders of this team, its bench, reserves, other teams; earlier sign-ups first.
+   Late core (was tentative when the held seats opened up) never takes the seat of someone who signed up before,
+   but keeps a seat that was still free then. */
+const holding=p=>Date.now()/1000<p.hold;
 function lineup(p,teamId,list){
   const by=new Map(list.map(c=>[c.name,c]));
   const rank=c=>c.team===teamId?(c.core?0:c.group==="main"?1:2):c.team==null?3:4;
-  const cand=p.signed.map(n=>by.get(n)).filter(Boolean).map((c,i)=>({c,i,k:rank(c)})).sort((a,b)=>a.k-b.k||a.i-b.i);
+  const held=n=>holding(p)&&p.tent.includes(n)&&rank(by.get(n))===0&&!p.signed.includes(n);
+  const names=p.event&&p.order?p.order.filter(n=>p.signed.includes(n)||(by.has(n)&&held(n))):p.signed;
+  const all=names.map(n=>by.get(n)).filter(Boolean).map((c,i)=>{const k=rank(c),core=k===0,h=held(c.name),late=core&&!holding(p)&&p.late.includes(c.name);
+    return {c,i,core,held:h,late,k:late?5:h?.5:k}});
+  for(const x of all) if(x.late&&fillSeats(p,all.filter(y=>y.i<=x.i)).seated.includes(x)) x.k=.7;
+  return {...fillSeats(p,all),missing:list.filter(c=>c.team===teamId&&c.core&&!p.signed.includes(c.name)&&!p.tent.includes(c.name)),
+    unsure:list.filter(c=>c.team===teamId&&c.core&&p.tent.includes(c.name))};
+}
+function fillSeats(p,people){
+  const cand=people.slice().sort((a,b)=>a.k-b.k||a.i-b.i);
   const seated=[], wait=[], free=()=>p.size-seated.length;
   let rest=[];
   for(const x of cand){ if(p.force[x.c.name]==="out") wait.push({...x,why:"Moved here by hand"}); else rest.push(x); }
   const take=(f,max)=>{ let n=0; rest=rest.filter(x=>{ if(n<max&&free()>0&&f(x)){seated.push(x);n++;return false} return true}); return n; };
-  take(x=>x.k===0,99); take(x=>p.force[x.c.name]==="in",99);
+  take(x=>x.k<1,99); take(x=>p.force[x.c.name]==="in",99);
   const has=r=>seated.filter(x=>x.c.role===r).length;
   const open=[]; let spare=has("flex");
   for(const [r,want] of [["tank",p.tanks],["heal",p.healers]]){ let need=Math.max(0,want-has(r));
     for(let k=1;k<=4&&need>0;k++){ need-=take(x=>x.k===k&&x.c.role===r,need); need-=take(x=>x.k===k&&x.c.role==="flex",need); }
+    for(const w of [r,"flex"]) need-=take(x=>x.k===5&&x.c.role===w,Math.max(0,need-spare)); /* late core only where no core flex covers it already */
     const cover=Math.min(spare,need); spare-=cover; need-=cover; for(let i=0;i<need;i++) open.push(r); }
   const keep=Math.min(open.length,free()); open.length=keep;
   take(x=>x.c.role!=="tank"&&x.c.role!=="heal",Math.max(0,free()-keep));
-  for(const x of rest) wait.push({...x,why:x.k===0?"Core, but every seat is taken by core":x.c.role==="tank"&&has("tank")>=p.tanks?"Enough tanks":x.c.role==="heal"&&has("heal")>=p.healers?"Enough healers":free()>0?"Open seats are held for "+[...new Set(open)].map(r=>r==="tank"?"a tank":"a healer").join(" and "):"Raid is full"});
+  for(const x of rest) if(!x.held) wait.push({...x,why:x.k===0?"Core, but every seat is taken by core":x.c.role==="tank"&&has("tank")>=p.tanks?"Enough tanks":x.c.role==="heal"&&has("heal")>=p.healers?"Enough healers":free()>0?"Open seats are held for "+[...new Set(open)].map(r=>r==="tank"?"a tank":"a healer").join(" and "):"Raid is full"});
   while(open.length<free()) open.push("dps");
   const o=x=>{const i=ROLES.findIndex(([r])=>r===x.c.role);return i<0?9:i}; seated.sort((a,b)=>o(a)-o(b)||a.k-b.k);
-  return {seated,wait,open,missing:list.filter(c=>c.team===teamId&&c.core&&!p.signed.includes(c.name))};
+  return {seated,wait,open};
 }
 function plannerPage(){
   if(S.team==="all") S.team=roster().teams[0].id;
@@ -373,7 +387,7 @@ function plannerPage(){
   if(bot&&!S.raidsAsked){ S.raidsAsked=true; loadRaids().then(()=>{if(page()==="planner")render()}); }
   const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>[a+i,a+i]);
   const groups=[["Core",c=>c.team===t.id&&c.core],["Raiders",c=>c.team===t.id&&!c.core&&c.group==="main"],["Bench",c=>c.team===t.id&&c.group!=="main"],["Reserves without a team",c=>!c.team&&!c.guest],["Not on the roster yet",c=>c.guest],["Other teams",c=>c.team&&c.team!==t.id]];
-  const why=x=>x.k===0?'<span class="core">Core</span>':`<span>${["","Raider","Bench","Reserve",esc(teamOf(x.c.team)?.name||"")][x.k]}</span>`;
+  const why=x=>x.core?`<span class="core">Core${x.held?", held":""}</span>`:`<span>${["","Raider","Bench","Reserve",esc(teamOf(x.c.team)?.name||"")][x.k]}</span>`;
   const mv=(x,to,l)=>`<button data-a="force" data-n="${esc(x.c.name)}" data-v="${to}" data-f="fo-${esc(x.c.name)}" aria-label="${l} ${esc(x.c.name)}">${l}</button>`;
   const cnt=r=>L.seated.filter(x=>x.c.role===r).length;
   return `<div class="head"><div><h1>Raid planner</h1><p class="lead">Mark who signed up and the seats fill themselves: core first, then the tanks and healers you still need, then damage by standing and sign-up order.</p></div></div>
@@ -394,6 +408,7 @@ function plannerPage(){
     <ul class="frames">${L.seated.map(x=>frame(x.c,why(x))).join("")}${L.open.map(r=>openFrame(r==="tank"?"Needs a tank":r==="heal"?"Needs a healer":"Open seat")).join("")}</ul>
     <p class="note">${cnt("tank")} tanks, ${cnt("heal")} healers, ${cnt("melee")} melee, ${cnt("ranged")} ranged${cnt("flex")?`, ${cnt("flex")} flex`:""}. Average item level ${avgOf(L.seated.map(x=>x.c))??"?"}.</p>
     ${L.missing.length?`<div class="call"><b>Core not signed up yet:</b> ${L.missing.map(c=>esc(c.name)).join(", ")}</div>`:""}
+    ${L.unsure.length?`<div class="call"><b>Core, but tentative:</b> ${L.unsure.map(c=>esc(c.name)).join(", ")}.${p.hold?holding(p)?` ${L.unsure.length===1?"The seat is":"Their seats are"} held until ${new Date(p.hold*1000).toLocaleString([],{weekday:"long",hour:"numeric",minute:"2-digit"})}.`:" Seats are no longer held for this raid.":""}</div>`:""}
     ${L.wait.length?`<h2>Waitlist</h2><div class="scroll"><table><thead><tr><th>Character</th><th>Role</th><th class="num">Item level</th><th>Why</th><th></th></tr></thead><tbody>${L.wait.map(x=>`<tr><td class="nw">${person(x.c)}</td><td>${roleName(x.c.role)}</td><td class="num ${tier(x.c.avgIlvl)}">${x.c.avgIlvl??"?"}</td><td>${x.why}</td><td>${p.force[x.c.name]==="out"?mv(x,"","Put back"):x.k===0?"":mv(x,"in","Give a seat")}</td></tr>`).join("")}</tbody></table></div>`:""}
     ${L.seated.length?`<details style="margin-top:24px" data-d="hand"${S.handOpen?" open":""}><summary>Change a seat by hand</summary><ul class="people">${L.seated.map(x=>`<li class="l1"><span>${esc(x.c.name)}</span>${p.force[x.c.name]==="in"?mv(x,"","Back to automatic"):mv(x,"out","Move to waitlist")}</li>`).join("")}</ul></details>`:""}
     <p class="note">${ev?"The Discord post fills seats by the same rules. Seats you change by hand show only here, so post those with Copy for Discord.":"The plan is kept in this browser only. Other officers see the teams, not your lineup."}</p>
@@ -413,7 +428,7 @@ function readNames(text){
 }
 function lineupText(){
   const t=teamOf(S.team), p=plan(), L=lineup(p,t.id,planPeople(p));
-  const sec=[...ROLES,["flex","Flex"],[null,"No role"]].map(([r,l])=>{const x=L.seated.filter(y=>y.c.role===r);return x.length?`**${l}**: ${x.map(y=>y.c.name).join(", ")}`:""}).filter(Boolean);
+  const sec=[...ROLES,["flex","Flex"],[null,"No role"]].map(([r,l])=>{const x=L.seated.filter(y=>y.c.role===r);return x.length?`**${l}**: ${x.map(y=>y.c.name+(y.held?" (held)":"")).join(", ")}`:""}).filter(Boolean);
   const need=[...new Set(L.open)].map(r=>`${L.open.filter(x=>x===r).length} ${r==="heal"?"healer":r==="dps"?"any damage":r}`);
   return [`**${t.name}, ${L.seated.length} of ${p.size}**`,...sec,need.length?`**Still open**: ${need.join(", ")}`:"",L.wait.length?`**Waitlist**: ${L.wait.map(x=>x.c.name).join(", ")}`:""].filter(Boolean).join("\n");
 }
@@ -609,7 +624,7 @@ const CLICK={
 };
 const CHANGE={
   team(d,v){S.team=v;store.set("team",v);S.pasteNote="";render()}, set(d,v){S[d.k]=/^(green|yellow)$/.test(d.k)?+v:v;store.set(d.k,S[d.k]);render()},
-  event(d,v){const e=(S.raids||[]).find(x=>x.key===v);if(e)pullRaid(e);else setPlan({event:"",signed:[],roles:{},guests:[],maybe:[],force:{}});render()},
+  event(d,v){const e=(S.raids||[]).find(x=>x.key===v);if(e)pullRaid(e);else setPlan({event:"",signed:[],roles:{},guests:[],maybe:[],tent:[],late:[],hold:0,force:{}});render()},
   plan(d,v){setPlan({[d.k]:+v});render()}, sign(d,v,el){const p=plan(),f={...p.force};delete f[d.n];setPlan({signed:el.checked?[...p.signed,d.n]:p.signed.filter(n=>n!==d.n),force:f});render()},
   tName(d,v){v=v.trim();if(v)editTeams(roster().teams.map(t=>t.id===d.t?{...t,name:v}:t));render()}, tNum(d,v){editTeams(roster().teams.map(t=>t.id===d.t?{...t,[d.k]:+v}:t));render()},
   cTeam(d,v){editChar(d.n,{team:v||null});render()}, cStand(d,v){editChar(d.n,{standing:v});render()}, cRole(d,v){editChar(d.n,{role:v});render()},
