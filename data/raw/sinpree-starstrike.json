@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798153624000,
+    "last_login_timestamp": 1798181329000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -255,8 +255,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 76,
-          "display_string": "Durability 76 / 85"
+          "value": 85,
+          "display_string": "Durability 85 / 85"
         }
       },
       {
@@ -469,8 +469,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -644,33 +644,33 @@
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/21312?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 21312
+          "id": 16680
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Belt of the Den Watcher",
+        "name": "Beaststalker's Belt",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/21312?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16680?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 21312
+          "id": 16680
         },
         "item_class": {
           "key": {
@@ -691,13 +691,13 @@
           "name": "Waist"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 148,
+          "value": 193,
           "display": {
-            "display_string": "148 Armor",
+            "display_string": "193 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -707,6 +707,54 @@
           }
         },
         "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 9,
+            "display": {
+              "display_string": "+9 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "STAMINA",
@@ -725,13 +773,13 @@
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 24,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+24 Attack Power",
+              "display_string": "+11 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -742,17 +790,132 @@
           }
         ],
         "sell_price": {
-          "value": 6377,
+          "value": 13535,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "63",
-            "copper": "77"
+            "gold": "1",
+            "silver": "35",
+            "copper": "35"
           }
         },
+        "requirements": {
+          "level": {
+            "value": 53,
+            "display_string": "Requires Level 53"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/186?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Beaststalker Armor",
+            "id": 186
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16680?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Belt",
+                "id": 16680
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16675?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Boots",
+                "id": 16675
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16681?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Bindings",
+                "id": 16681
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16677?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Cap",
+                "id": 16677
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16674?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Tunic",
+                "id": 16674
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16678?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Pants",
+                "id": 16678
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16679?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Mantle",
+                "id": 16679
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16676?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Beaststalker's Gloves",
+                "id": 16676
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "(3) Set: +30 Attack Power.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Beaststalker Armor (2/8)"
+        },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 35"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -919,8 +1082,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 75"
+          "value": 74,
+          "display_string": "Durability 74 / 75"
         }
       },
       {
@@ -1032,8 +1195,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1159,7 +1322,8 @@
                 },
                 "name": "Beaststalker's Belt",
                 "id": 16680
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1228,8 +1392,9 @@
           ],
           "effects": [
             {
-              "display_string": "(2) Set: +8 All Resistances.",
-              "required_count": 2
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
             },
             {
               "display_string": "(3) Set: +30 Attack Power.",
@@ -1248,11 +1413,11 @@
               "required_count": 6
             }
           ],
-          "display_string": "Beaststalker Armor (1/8)"
+          "display_string": "Beaststalker Armor (2/8)"
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 40"
+          "value": 39,
+          "display_string": "Durability 39 / 40"
         }
       },
       {
@@ -1419,8 +1584,8 @@
           "display_string": "Devilsaur Armor (2/2)"
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1632,116 +1797,13 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19991?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 19991
-        },
-        "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Devilsaur Eye",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19991?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 19991
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 16,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+16 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24352?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devilsaur Glare",
-              "id": 24352
-            },
-            "description": "Use: Your next melee or ranged attack within 10 sec will Root the target for 2.5 sec. The duration of this effect is doubled if the target was moving. Only works against Beasts. (5 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 12722,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
-          }
-        },
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Hunter",
-                "id": 3
-              }
-            ],
-            "display_string": "Classes: Hunter"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/19992?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 19992
         },
         "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
         },
         "quantity": 1,
         "context": 11,
@@ -1830,6 +1892,95 @@
               }
             ],
             "display_string": "Classes: Hunter"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/270275?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 270275
+        },
+        "slot": {
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Cleansed Vilebranch Medallion",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270275?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 270275
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318001?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Authority",
+              "id": 1318001
+            },
+            "description": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
+          }
+        ],
+        "sell_price": {
+          "value": 9540,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "95",
+            "copper": "40"
           }
         },
         "is_subclass_hidden": true
@@ -2069,9 +2220,20 @@
             "copper": "97"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3206?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Cavalier Two-hander",
+            "id": 3206
+          },
+          "display_string": "Transmogrified to:\nCavalier Two-hander",
+          "item_modified_appearance_id": 157173
+        },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2187,9 +2349,20 @@
             "display_string": "Requires Level 50"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/3206?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Cavalier Two-hander",
+            "id": 3206
+          },
+          "display_string": "Transmogrified to:\nCavalier Two-hander",
+          "item_modified_appearance_id": 157173
+        },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -2334,7 +2507,8 @@
               },
               "name": "Beaststalker's Belt",
               "id": 16680
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2403,8 +2577,9 @@
         ],
         "effects": [
           {
-            "display_string": "(2) Set: +8 All Resistances.",
-            "required_count": 2
+            "display_string": "Set: +8 All Resistances.",
+            "required_count": 2,
+            "is_active": true
           },
           {
             "display_string": "(3) Set: +30 Attack Power.",
@@ -2423,7 +2598,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Beaststalker Armor (1/8)"
+        "display_string": "Beaststalker Armor (2/8)"
       },
       {
         "item_set": {
