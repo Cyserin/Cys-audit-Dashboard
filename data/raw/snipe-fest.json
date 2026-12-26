@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798222876000,
+    "last_login_timestamp": 1798252889000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -127,6 +127,23 @@
           },
           "id": 252605
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/11647?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Lesser Arcanum of Voracity",
+              "id": 11647
+            },
+            "enchantment_id": 1508,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "HEAD",
           "name": "Head"
@@ -243,9 +260,20 @@
             "display_string": "Requires Level 56"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271751?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Helm",
+            "id": 271751
+          },
+          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Helm",
+          "item_modified_appearance_id": 307680
+        },
         "durability": {
-          "value": 84,
-          "display_string": "Durability 84 / 85"
+          "value": 85,
+          "display_string": "Durability 85 / 85"
         }
       },
       {
@@ -469,9 +497,28 @@
             "display_string": "Requires Level 53"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271754?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Pauldrons",
+            "id": 271754
+          },
+          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Pauldrons\nShen'dorei Skyseer's Pauldrons",
+          "item_modified_appearance_id": 307683,
+          "second_item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271754?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Pauldrons",
+            "id": 271754
+          },
+          "second_item_modified_appearance_id": 307683
+        },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -524,6 +571,17 @@
             "silver": "0",
             "copper": "1"
           }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271669?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Thendal Warrior's Shirt",
+            "id": 271669
+          },
+          "display_string": "Transmogrified to:\nThendal Warrior's Shirt",
+          "item_modified_appearance_id": 307624
         },
         "is_subclass_hidden": true
       },
@@ -651,9 +709,20 @@
             "display_string": "Requires Level 56"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271753?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Vest",
+            "id": 271753
+          },
+          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Vest",
+          "item_modified_appearance_id": 307682
+        },
         "durability": {
-          "value": 118,
-          "display_string": "Durability 118 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
@@ -791,9 +860,20 @@
             "display_string": "Requires Level 55"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271746?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Belt",
+            "id": 271746
+          },
+          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Belt",
+          "item_modified_appearance_id": 307675
+        },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -803,6 +883,23 @@
           },
           "id": 15062
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/11647?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Lesser Arcanum of Voracity",
+              "id": 11647
+            },
+            "enchantment_id": 1508,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "LEGS",
           "name": "Legs"
@@ -959,9 +1056,20 @@
           ],
           "display_string": "Devilsaur Armor (2/2)"
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271752?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Leggings",
+            "id": 271752
+          },
+          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Leggings",
+          "item_modified_appearance_id": 307681
+        },
         "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1194,9 +1302,20 @@
           ],
           "display_string": "Beaststalker Armor (1/8)"
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271747?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Boots",
+            "id": 271747
+          },
+          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Boots",
+          "item_modified_appearance_id": 307676
+        },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1622,9 +1741,20 @@
           ],
           "display_string": "Devilsaur Armor (2/2)"
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271750?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Gloves",
+            "id": 271750
+          },
+          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Gloves",
+          "item_modified_appearance_id": 307679
+        },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2313,6 +2443,17 @@
           ],
           "display_string": "Spirit of Eskhandar (1/4)"
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/134111?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Hidden Cloak",
+            "id": 134111
+          },
+          "display_string": "Transmogrified to:\nHidden Cloak",
+          "item_modified_appearance_id": 77345
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2440,6 +2581,17 @@
             "silver": "82",
             "copper": "97"
           }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/9372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Sul'thraze the Lasher",
+            "id": 9372
+          },
+          "display_string": "Transmogrified to:\nSul'thraze the Lasher",
+          "item_modified_appearance_id": 159305
         },
         "durability": {
           "value": 100,
@@ -2570,6 +2722,17 @@
             "silver": "41",
             "copper": "71"
           }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/9372?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Sul'thraze the Lasher",
+            "id": 9372
+          },
+          "display_string": "Transmogrified to:\nSul'thraze the Lasher",
+          "item_modified_appearance_id": 159305
         },
         "durability": {
           "value": 75,
