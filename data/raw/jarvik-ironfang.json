@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798309092000,
+    "last_login_timestamp": 1798323586000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/jarvik-ironfang/specializations?namespace=profile-forever-us"
     },
@@ -2791,9 +2791,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2805,12 +2805,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Seal of the Dawn",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -2834,19 +2834,38 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Seal of the Dawn",
-              "id": 23930
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
