@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798347574000,
+    "last_login_timestamp": 1798383492000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -521,8 +521,8 @@
           }
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -737,8 +737,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -1011,8 +1011,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1233,8 +1233,8 @@
           "display_string": "Necropile Raiment (1/5)"
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1396,8 +1396,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1653,8 +1653,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1910,16 +1910,16 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/273030?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18314?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273030
+          "id": 18314
         },
         "slot": {
           "type": "FINGER_1",
@@ -1931,12 +1931,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Ring of Power Regulation",
+        "name": "Ring of Demonic Guile",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/273030?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18314?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273030
+          "id": 18314
         },
         "item_class": {
           "key": {
@@ -1960,17 +1960,32 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 3,
+            "value": 10,
+            "display": {
+              "display_string": "+10 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Mana Regeneration per 5 sec",
+              "display_string": "+10 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1981,13 +1996,13 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
             },
-            "value": 6,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Power",
+              "display_string": "+4 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1998,18 +2013,18 @@
           }
         ],
         "sell_price": {
-          "value": 2920,
+          "value": 18949,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "29",
-            "copper": "20"
+            "gold": "1",
+            "silver": "89",
+            "copper": "49"
           }
         },
         "requirements": {
           "level": {
-            "value": 28,
-            "display_string": "Requires Level 28"
+            "value": 54,
+            "display_string": "Requires Level 54"
           }
         },
         "is_subclass_hidden": true
@@ -2580,8 +2595,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2788,8 +2803,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       }
     ],

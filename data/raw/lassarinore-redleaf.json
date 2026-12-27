@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 34,
-    "experience": 27940,
+    "experience": 48546,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798330001000,
+    "last_login_timestamp": 1798356413000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/specializations?namespace=profile-forever-us"
     },
@@ -464,8 +464,8 @@
           }
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 85"
+          "value": 64,
+          "display_string": "Durability 64 / 85"
         }
       },
       {
@@ -629,8 +629,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 65"
+          "value": 47,
+          "display_string": "Durability 47 / 65"
         }
       },
       {
@@ -720,8 +720,8 @@
           }
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 45"
+          "value": 36,
+          "display_string": "Durability 36 / 45"
         }
       },
       {
@@ -794,8 +794,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 30"
+          "value": 23,
+          "display_string": "Durability 23 / 30"
         }
       },
       {
@@ -885,8 +885,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 30"
+          "value": 25,
+          "display_string": "Durability 25 / 30"
         }
       },
       {
@@ -1189,26 +1189,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/2520?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/5813?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 2520
+          "id": 5813
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 14,
+        "context": 11,
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Broadsword",
+        "name": "Emil's Brand",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/2520?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/5813?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 2520
+          "id": 5813
         },
         "item_class": {
           "key": {
@@ -1219,133 +1219,84 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/8?namespace=static-1.60.1_70399-forever-us"
           },
           "name": "Sword",
-          "id": 7
+          "id": 8
         },
         "inventory_type": {
-          "type": "WEAPONMAINHAND",
-          "name": "Main Hand"
+          "type": "TWOHWEAPON",
+          "name": "Two-Hand"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "weapon": {
           "damage": {
-            "min_value": 28,
-            "max_value": 53,
-            "display_string": "28 - 53 Damage",
+            "min_value": 53,
+            "max_value": 81,
+            "display_string": "53 - 81 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2300,
-            "display_string": "Speed 2.30"
+            "value": 3100,
+            "display_string": "Speed 3.10"
           },
           "dps": {
-            "value": 17.608694,
-            "display_string": "(17.6 damage per second)"
+            "value": 21.612902,
+            "display_string": "(21.6 damage per second)"
           }
         },
-        "sell_price": {
-          "value": 4925,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "49",
-            "copper": "25"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 31,
-            "display_string": "Requires Level 31"
-          }
-        },
-        "durability": {
-          "value": 67,
-          "display_string": "Durability 67 / 75"
-        }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/2526?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 2526
-        },
-        "slot": {
-          "type": "OFF_HAND",
-          "name": "Off Hand"
-        },
-        "quantity": 1,
-        "context": 14,
-        "quality": {
-          "type": "COMMON",
-          "name": "Common"
-        },
-        "name": "Main Gauche",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/2526?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 2526
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Weapon",
-          "id": 2
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Dagger",
-          "id": 15
-        },
-        "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
-        },
-        "weapon": {
-          "damage": {
-            "min_value": 18,
-            "max_value": 35,
-            "display_string": "18 - 35 Damage",
-            "damage_class": {
-              "type": "PHYSICAL",
-              "name": "Physical"
+        "stats": [
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
             }
           },
-          "attack_speed": {
-            "value": 1600,
-            "display_string": "Speed 1.60"
-          },
-          "dps": {
-            "value": 16.5625,
-            "display_string": "(16.6 damage per second)"
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 3,
+            "display": {
+              "display_string": "+3 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
           }
-        },
+        ],
         "sell_price": {
-          "value": 3867,
+          "value": 7087,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "38",
-            "copper": "67"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 29,
-            "display_string": "Requires Level 29"
+            "silver": "70",
+            "copper": "87"
           }
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 55"
+          "value": 85,
+          "display_string": "Durability 85 / 85"
         }
       },
       {
@@ -1446,8 +1397,8 @@
           }
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 65"
+          "value": 51,
+          "display_string": "Durability 51 / 65"
         }
       },
       {
