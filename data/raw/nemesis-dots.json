@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798383492000,
+    "last_login_timestamp": 1798401185000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -1917,26 +1917,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18314?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272406?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18314
+          "id": 272406
         },
         "slot": {
           "type": "FINGER_1",
           "name": "Ring 1"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Ring of Demonic Guile",
+        "name": "Channeler's Ring",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18314?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272406?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18314
+          "id": 272406
         },
         "item_class": {
           "key": {
@@ -1960,15 +1960,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 10,
+            "value": 14,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+14 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1996,13 +1997,13 @@
           },
           {
             "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 4,
+            "value": 9,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Mana Regeneration per 5 sec",
+              "display_string": "+9 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2013,18 +2014,18 @@
           }
         ],
         "sell_price": {
-          "value": 18949,
+          "value": 23961,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "89",
-            "copper": "49"
+            "gold": "2",
+            "silver": "39",
+            "copper": "61"
           }
         },
         "requirements": {
           "level": {
-            "value": 54,
-            "display_string": "Requires Level 54"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -2261,26 +2262,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274615
+          "id": 11122
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Heart of the Primeval",
+        "name": "Carrot on a Stick",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274615?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274615
+          "id": 11122
         },
         "item_class": {
           "key": {
@@ -2305,49 +2306,25 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
-            },
-            "value": 18,
-            "display": {
-              "display_string": "+18 Frost Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1295233?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Heart of the Primeval",
-              "id": 1295233
+              "name": "Mount Speed",
+              "id": 13587
             },
-            "description": "Use: Increases damage and healing done by magical spells and effects by up to 19 for 30 sec. (6 Min Cooldown)"
+            "description": "Equip: Increases mount speed by 3%."
           }
         ],
         "sell_price": {
-          "value": 5444,
+          "value": 9347,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "54",
-            "copper": "44"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 35,
-            "display_string": "Requires Level 35"
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true
@@ -2470,22 +2447,6 @@
           },
           "id": 18372
         },
-        "enchantments": [
-          {
-            "display_string": "Spellstone 3",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/13603?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Major Spellstone",
-              "id": 13603
-            },
-            "enchantment_id": 8061,
-            "enchantment_slot": {
-              "id": 8
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
