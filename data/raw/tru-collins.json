@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798313548000,
+    "last_login_timestamp": 1798341099000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -497,8 +497,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 45"
+          "value": 26,
+          "display_string": "Durability 26 / 45"
         }
       },
       {
@@ -628,8 +628,8 @@
           }
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 80"
+          "value": 68,
+          "display_string": "Durability 68 / 80"
         }
       },
       {
@@ -775,8 +775,8 @@
           }
         },
         "durability": {
-          "value": 11,
-          "display_string": "Durability 11 / 30"
+          "value": 18,
+          "display_string": "Durability 18 / 30"
         }
       },
       {
@@ -921,8 +921,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 65"
+          "value": 55,
+          "display_string": "Durability 55 / 65"
         }
       },
       {
@@ -1050,33 +1050,33 @@
           }
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 40"
+          "value": 25,
+          "display_string": "Durability 25 / 40"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16697?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226949?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16697
+          "id": 226949
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Devout Bracers",
+        "name": "Virtuous Bracers",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16697?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226949?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16697
+          "id": 226949
         },
         "item_class": {
           "key": {
@@ -1097,13 +1097,13 @@
           "name": "Wrist"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 35,
+          "value": 40,
           "display": {
-            "display_string": "35 Armor",
+            "display_string": "40 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1118,9 +1118,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 8,
+            "value": 9,
             "display": {
-              "display_string": "+8 Intellect",
+              "display_string": "+9 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1134,9 +1134,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 7,
+            "value": 8,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1150,10 +1150,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 4,
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Spell Damage",
+              "display_string": "+6 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1167,10 +1167,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 11,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Spell Healing",
+              "display_string": "+18 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1184,10 +1184,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 10,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spirit",
+              "display_string": "+11 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1198,100 +1198,108 @@
           }
         ],
         "sell_price": {
-          "value": 8512,
+          "value": 12839,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "85",
-            "copper": "12"
+            "gold": "1",
+            "silver": "28",
+            "copper": "39"
           }
         },
         "requirements": {
-          "level": {
-            "value": 52,
-            "display_string": "Requires Level 52"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Priest",
+                "id": 5
+              }
+            ],
+            "display_string": "Classes: Priest"
           }
         },
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/182?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1675?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Vestments of the Devout",
-            "id": 182
+            "name": "Vestments of the Virtuous",
+            "id": 1675
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16696?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226967?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Devout Belt",
-                "id": 16696
+                "name": "Virtuous Boots",
+                "id": 226967
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16691?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226968?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Devout Sandals",
-                "id": 16691
+                "name": "Virtuous Chest",
+                "id": 226968
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16697?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226966?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Devout Bracers",
-                "id": 16697
+                "name": "Virtuous Gloves",
+                "id": 226966
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226965?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Virtuous Helm",
+                "id": 226965
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226964?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Virtuous Legs",
+                "id": 226964
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226963?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Virtuous Shoulders",
+                "id": 226963
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226949?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Virtuous Bracers",
+                "id": 226949
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16693?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226962?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Devout Crown",
-                "id": 16693
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16692?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Gloves",
-                "id": 16692
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16695?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Mantle",
-                "id": 16695
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16694?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Skirt",
-                "id": 16694
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16690?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Robe",
-                "id": 16690
+                "name": "Virtuous Waist",
+                "id": 226962
               }
             }
           ],
@@ -1301,27 +1309,27 @@
               "required_count": 2
             },
             {
-              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+              "display_string": "(3) Set: Restores 8 mana per 5 sec.",
               "required_count": 3
             },
             {
-              "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
+              "display_string": "(4) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
               "required_count": 4
             },
             {
-              "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
+              "display_string": "(5) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
               "required_count": 5
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
               "required_count": 6
             }
           ],
-          "display_string": "Vestments of the Devout (1/8)"
+          "display_string": "Vestments of the Virtuous (1/8)"
         },
         "durability": {
-          "value": 17,
-          "display_string": "Durability 17 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1411,8 +1419,8 @@
           }
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 25"
+          "value": 22,
+          "display_string": "Durability 22 / 25"
         }
       },
       {
@@ -1654,96 +1662,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10455?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/274648?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10455
+          "id": 274648
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Chained Essence of Eranikus",
+        "name": "The Desert Rose",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10455?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274648?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10455
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique",
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/12766?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Cloud of Chained Essence",
-              "id": 12766
-            },
-            "description": "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 16580,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "65",
-            "copper": "80"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 270276
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Cleansed Vilebranch Icon",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270276?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 270276
+          "id": 274648
         },
         "item_class": {
           "key": {
@@ -1768,44 +1706,101 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318004?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1294646?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Stolen Power",
-              "id": 1318004
+              "name": "The Desert Rose",
+              "id": 1294646
             },
-            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+            "description": "Equip: Increases mount speed by 7% in Desert areas."
           }
         ],
         "sell_price": {
-          "value": 9576,
+          "value": 9095,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "95",
-            "copper": "76"
+            "silver": "90",
+            "copper": "95"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 42,
+            "display_string": "Requires Level 42"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11122
+        },
+        "slot": {
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Carrot on a Stick",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11122
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mount Speed",
+              "id": 13587
+            },
+            "description": "Equip: Increases mount speed by 3%."
+          }
+        ],
+        "sell_price": {
+          "value": 9347,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
           }
         },
         "is_subclass_hidden": true
@@ -2013,8 +2008,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 90"
+          "value": 81,
+          "display_string": "Durability 81 / 90"
         }
       },
       {
@@ -2220,8 +2215,8 @@
         },
         "description": "Woe to those who oppose.",
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 65"
+          "value": 59,
+          "display_string": "Durability 59 / 65"
         }
       }
     ],
@@ -2229,83 +2224,83 @@
       {
         "item_set": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/182?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-set/1675?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Vestments of the Devout",
-          "id": 182
+          "name": "Vestments of the Virtuous",
+          "id": 1675
         },
         "items": [
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16696?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226967?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devout Belt",
-              "id": 16696
+              "name": "Virtuous Boots",
+              "id": 226967
             }
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16691?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226968?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devout Sandals",
-              "id": 16691
+              "name": "Virtuous Chest",
+              "id": 226968
             }
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16697?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226966?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devout Bracers",
-              "id": 16697
+              "name": "Virtuous Gloves",
+              "id": 226966
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226965?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Virtuous Helm",
+              "id": 226965
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226964?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Virtuous Legs",
+              "id": 226964
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226963?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Virtuous Shoulders",
+              "id": 226963
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/226949?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Virtuous Bracers",
+              "id": 226949
             },
             "is_equipped": true
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16693?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226962?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devout Crown",
-              "id": 16693
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16692?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Gloves",
-              "id": 16692
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16695?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Mantle",
-              "id": 16695
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16694?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Skirt",
-              "id": 16694
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16690?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Robe",
-              "id": 16690
+              "name": "Virtuous Waist",
+              "id": 226962
             }
           }
         ],
@@ -2315,23 +2310,23 @@
             "required_count": 2
           },
           {
-            "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+            "display_string": "(3) Set: Restores 8 mana per 5 sec.",
             "required_count": 3
           },
           {
-            "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
+            "display_string": "(4) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
             "required_count": 4
           },
           {
-            "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
+            "display_string": "(5) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
             "required_count": 5
           },
           {
-            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+            "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
             "required_count": 6
           }
         ],
-        "display_string": "Vestments of the Devout (1/8)"
+        "display_string": "Vestments of the Virtuous (1/8)"
       }
     ]
   }

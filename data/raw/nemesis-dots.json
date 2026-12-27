@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798261036000,
+    "last_login_timestamp": 1798347574000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -521,8 +521,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -737,8 +737,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 54,
+          "display_string": "Durability 54 / 80"
         }
       },
       {
@@ -1011,8 +1011,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 27,
+          "display_string": "Durability 27 / 30"
         }
       },
       {
@@ -1233,8 +1233,8 @@
           "display_string": "Necropile Raiment (1/5)"
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 53,
+          "display_string": "Durability 53 / 65"
         }
       },
       {
@@ -1396,8 +1396,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 32,
+          "display_string": "Durability 32 / 40"
         }
       },
       {
@@ -1653,8 +1653,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 23,
+          "display_string": "Durability 23 / 30"
         }
       },
       {
@@ -1910,8 +1910,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 26,
+          "display_string": "Durability 26 / 30"
         }
       },
       {
@@ -2246,26 +2246,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 274615
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Carrot on a Stick",
+        "name": "Heart of the Primeval",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274615?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 274615
         },
         "item_class": {
           "key": {
@@ -2290,25 +2290,49 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "FROST_RESISTANCE",
+              "name": "Frost Resistance"
+            },
+            "value": 18,
+            "display": {
+              "display_string": "+18 Frost Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1295233?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mount Speed",
-              "id": 13587
+              "name": "Heart of the Primeval",
+              "id": 1295233
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "description": "Use: Increases damage and healing done by magical spells and effects by up to 19 for 30 sec. (6 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 5444,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "silver": "54",
+            "copper": "44"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 35,
+            "display_string": "Requires Level 35"
           }
         },
         "is_subclass_hidden": true
@@ -2316,26 +2340,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/275046?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18350?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275046
+          "id": 18350
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Twilight Overlord Drape",
+        "name": "Amplifying Cloak",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/275046?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18350?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275046
+          "id": 18350
         },
         "item_class": {
           "key": {
@@ -2360,9 +2384,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 30,
+          "value": 43,
           "display": {
-            "display_string": "30 Armor",
+            "display_string": "43 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2374,29 +2398,13 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 9,
-            "display": {
-              "display_string": "+9 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
-            },
-            "value": 4,
+            "value": 15,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Spell Damage",
+              "display_string": "+15 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2407,13 +2415,13 @@
           },
           {
             "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 11,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Spell Healing",
+              "display_string": "+14 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2424,12 +2432,18 @@
           }
         ],
         "sell_price": {
-          "value": 5381,
+          "value": 15668,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "53",
-            "copper": "81"
+            "gold": "1",
+            "silver": "56",
+            "copper": "68"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "is_subclass_hidden": true
@@ -2437,9 +2451,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11922?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18372?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11922
+          "id": 18372
         },
         "enchantments": [
           {
@@ -2467,12 +2481,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blood-Etched Blade",
+        "name": "Blade of the New Moon",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11922?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18372?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11922
+          "id": 18372
         },
         "item_class": {
           "key": {
@@ -2499,20 +2513,20 @@
         "weapon": {
           "damage": {
             "min_value": 26,
-            "max_value": 49,
-            "display_string": "26 - 49 Damage",
+            "max_value": 50,
+            "display_string": "26 - 50 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1500,
-            "display_string": "Speed 1.50"
+            "value": 1400,
+            "display_string": "Speed 1.40"
           },
           "dps": {
-            "value": 24.999998,
-            "display_string": "(25.0 damage per second)"
+            "value": 27.142855,
+            "display_string": "(27.1 damage per second)"
           }
         },
         "stats": [
@@ -2521,9 +2535,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 15,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+15 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2534,13 +2548,13 @@
           },
           {
             "type": {
-              "type": "HEALTH_REGEN",
-              "name": "Health Per 5 Sec."
+              "type": "BONUS_STAT_SHADOW_DAMAGE_DONE",
+              "name": "Shadow Damage"
             },
-            "value": 8,
+            "value": 88,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Health Per 5 Sec.",
+              "display_string": "+88 Shadow Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2551,23 +2565,23 @@
           }
         ],
         "sell_price": {
-          "value": 42563,
+          "value": 54840,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "4",
-            "silver": "25",
-            "copper": "63"
+            "gold": "5",
+            "silver": "48",
+            "copper": "40"
           }
         },
         "requirements": {
           "level": {
-            "value": 52,
-            "display_string": "Requires Level 52"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 59,
+          "display_string": "Durability 59 / 65"
         }
       },
       {
@@ -2774,8 +2788,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 57,
+          "display_string": "Durability 57 / 65"
         }
       }
     ],

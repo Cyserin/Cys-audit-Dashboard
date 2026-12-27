@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798326266000,
+    "last_login_timestamp": 1798332779000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -286,8 +286,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 80"
+          "value": 48,
+          "display_string": "Durability 48 / 80"
         }
       },
       {
@@ -701,8 +701,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 80"
+          "value": 52,
+          "display_string": "Durability 52 / 80"
         }
       },
       {
@@ -1045,8 +1045,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 115"
+          "value": 61,
+          "display_string": "Durability 61 / 115"
         }
       },
       {
@@ -1343,8 +1343,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 45"
+          "value": 29,
+          "display_string": "Durability 29 / 45"
         }
       },
       {
@@ -1624,8 +1624,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 74,
-          "display_string": "Durability 74 / 100"
+          "value": 66,
+          "display_string": "Durability 66 / 100"
         }
       },
       {
@@ -1922,8 +1922,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 75"
+          "value": 44,
+          "display_string": "Durability 44 / 75"
         }
       },
       {
@@ -2220,8 +2220,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 45"
+          "value": 32,
+          "display_string": "Durability 32 / 45"
         }
       },
       {
@@ -2535,8 +2535,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 55"
+          "value": 39,
+          "display_string": "Durability 39 / 55"
         }
       },
       {
@@ -2672,26 +2672,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13098?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/275968?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13098
+          "id": 275968
         },
         "slot": {
           "type": "FINGER_2",
           "name": "Ring 2"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Painweaver Band",
+        "name": "Initiate's Signet of Ferocity",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13098?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/275968?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13098
+          "id": 275968
         },
         "item_class": {
           "key": {
@@ -2715,15 +2715,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "limit_category": "Unique-Equipped: Watcher's Ring (1)",
         "stats": [
           {
             "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 9,
+            "value": 10,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2734,13 +2735,13 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 14,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+10 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2754,10 +2755,10 @@
               "type": "ATTACK_POWER",
               "name": "Attack Power"
             },
-            "value": 12,
+            "value": 20,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Attack Power",
+              "display_string": "+20 Attack Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2767,19 +2768,21 @@
             }
           }
         ],
-        "sell_price": {
-          "value": 23033,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
-          }
-        },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 60,
+            "display_string": "Requires Level 60"
+          },
+          "reputation": {
+            "faction": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2819?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "The Watchers",
+              "id": 2819
+            },
+            "min_reputation_level": 4,
+            "display_string": "Requires The Watchers - Friendly"
           }
         },
         "is_subclass_hidden": true
@@ -2787,9 +2790,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19812?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19812
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2801,12 +2804,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Rune of the Dawn",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19812?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19812
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -2830,19 +2833,38 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24198?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Rune of the Dawn",
-              "id": 24198
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -3097,9 +3119,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12583?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13348?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12583
+          "id": 13348
         },
         "enchantments": [
           {
@@ -3128,12 +3150,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blackhand Doomsaw",
+        "name": "Demonshear",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12583?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13348?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12583
+          "id": 13348
         },
         "item_class": {
           "key": {
@@ -3144,10 +3166,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/8?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Polearm",
-          "id": 6
+          "name": "Sword",
+          "id": 8
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -3159,33 +3181,33 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 151,
-            "max_value": 227,
-            "display_string": "151 - 227 Damage",
+            "min_value": 163,
+            "max_value": 246,
+            "display_string": "163 - 246 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3500,
-            "display_string": "Speed 3.50"
+            "value": 3800,
+            "display_string": "Speed 3.80"
           },
           "dps": {
-            "value": 53.999996,
-            "display_string": "(54.0 damage per second)"
+            "value": 53.81579,
+            "display_string": "(53.8 damage per second)"
           }
         },
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/16549?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/17483?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Fatal Wound",
-              "id": 16549
+              "name": "Shadow Bolt",
+              "id": 17483
             },
-            "description": "Chance on hit: Delivers a fatal wound for 395 to 555 Physical damage. Deals 50% increased damage to targets below 25% health."
+            "description": "Chance on hit: Sends a shadowy bolt at the enemy causing 150 Shadow damage and dealing 34 damage every 2 sec for 6 sec."
           }
         ],
         "sell_price": {
@@ -3215,8 +3237,8 @@
           "item_modified_appearance_id": 160972
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
