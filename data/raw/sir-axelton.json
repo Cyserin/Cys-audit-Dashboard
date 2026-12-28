@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sir-axelton/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798416276000,
+    "last_login_timestamp": 1798444422000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sir-axelton/specializations?namespace=profile-forever-us"
     },
@@ -256,17 +256,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/20640?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/14907?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Southsea Head Bucket",
-            "id": 20640
+            "name": "Brutish Helmet",
+            "id": 14907
           },
-          "display_string": "Transmogrified to:\nSouthsea Head Bucket",
-          "item_modified_appearance_id": 164381
+          "display_string": "Transmogrified to:\nBrutish Helmet",
+          "item_modified_appearance_id": 161881
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -276,6 +276,23 @@
           },
           "id": 15411
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +5",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273633?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Necklace - Agility",
+              "id": 273633
+            },
+            "enchantment_id": 904,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "NECK",
           "name": "Neck"
@@ -622,21 +639,21 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/20517?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/14909?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Razorsteel Shoulders",
-            "id": 20517
+            "name": "Brutish Shoulders",
+            "id": 14909
           },
-          "display_string": "Transmogrified to:\nRazorsteel Shoulders\nRazorsteel Shoulders",
-          "item_modified_appearance_id": 164308,
+          "display_string": "Transmogrified to:\nBrutish Shoulders\nBrutish Shoulders",
+          "item_modified_appearance_id": 161883,
           "second_item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/20517?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/14909?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Razorsteel Shoulders",
-            "id": 20517
+            "name": "Brutish Shoulders",
+            "id": 14909
           },
-          "second_item_modified_appearance_id": 164308
+          "second_item_modified_appearance_id": 161883
         },
         "durability": {
           "value": 100,
@@ -714,6 +731,23 @@
           },
           "id": 252484
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: All Stats +4",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273558?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Chest - Greater Stats",
+              "id": 273558
+            },
+            "enchantment_id": 1891,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
@@ -833,17 +867,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/15825?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/15376?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Traphook Jerkin",
-            "id": 15825
+            "name": "Wolf Rider's Padded Armor",
+            "id": 15376
           },
-          "display_string": "Transmogrified to:\nTraphook Jerkin",
-          "item_modified_appearance_id": 162616
+          "display_string": "Transmogrified to:\nWolf Rider's Padded Armor",
+          "item_modified_appearance_id": 162282
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
@@ -984,17 +1018,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/12115?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/10788?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Stalwart Clutch",
-            "id": 12115
+            "name": "Atal'ai Girdle",
+            "id": 10788
           },
-          "display_string": "Transmogrified to:\nStalwart Clutch",
-          "item_modified_appearance_id": 160446
+          "display_string": "Transmogrified to:\nAtal'ai Girdle",
+          "item_modified_appearance_id": 160175
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1163,17 +1197,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/279900?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/14638?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Deepgrave Trousers",
-            "id": 279900
+            "name": "Cadaverous Leggings",
+            "id": 14638
           },
-          "display_string": "Transmogrified to:\nDeepgrave Trousers",
-          "item_modified_appearance_id": 311435
+          "display_string": "Transmogrified to:\nCadaverous Leggings",
+          "item_modified_appearance_id": 161651
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1303,13 +1337,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/22270?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/14911?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Entrenching Boots",
-            "id": 22270
+            "name": "Brutish Boots",
+            "id": 14911
           },
-          "display_string": "Transmogrified to:\nEntrenching Boots",
-          "item_modified_appearance_id": 164876
+          "display_string": "Transmogrified to:\nBrutish Boots",
+          "item_modified_appearance_id": 161885
         },
         "durability": {
           "value": 65,
@@ -1457,9 +1491,20 @@
             "display_string": "Requires Level 55"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/10358?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Duracin Bracers",
+            "id": 10358
+          },
+          "display_string": "Transmogrified to:\nDuracin Bracers",
+          "item_modified_appearance_id": 160000
+        },
         "durability": {
-          "value": 17,
-          "display_string": "Durability 17 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1471,15 +1516,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Strength +10",
+            "display_string": "Enchanted: Agility +10",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273550?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273549?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Enchant Gloves - Greater Strength",
-              "id": 273550
+              "name": "Enchant Gloves - Greater Agility",
+              "id": 273549
             },
-            "enchantment_id": 8207,
+            "enchantment_id": 8206,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -1645,17 +1690,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/1302?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/7756?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Black Whelp Gloves",
-            "id": 1302
+            "name": "Dog Training Gloves",
+            "id": 7756
           },
-          "display_string": "Transmogrified to:\nBlack Whelp Gloves",
-          "item_modified_appearance_id": 156256
+          "display_string": "Transmogrified to:\nDog Training Gloves",
+          "item_modified_appearance_id": 159025
         },
         "durability": {
-          "value": 15,
-          "display_string": "Durability 15 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
@@ -2398,8 +2443,8 @@
           "item_modified_appearance_id": 310229
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 105"
+          "value": 105,
+          "display_string": "Durability 105 / 105"
         }
       },
       {
@@ -2541,8 +2586,8 @@
           "item_modified_appearance_id": 310229
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 105"
+          "value": 104,
+          "display_string": "Durability 104 / 105"
         }
       },
       {
@@ -2672,8 +2717,8 @@
           "item_modified_appearance_id": 310229
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {

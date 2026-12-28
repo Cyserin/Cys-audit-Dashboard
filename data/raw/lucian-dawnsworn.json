@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798437470000,
+    "last_login_timestamp": 1798438999000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -3032,6 +3032,23 @@
           },
           "id": 279262
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: +1% Critical Strike Chance",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273605?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Shield - Critical Strike",
+              "id": 273605
+            },
+            "enchantment_id": 7664,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"

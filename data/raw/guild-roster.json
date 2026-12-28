@@ -388,7 +388,7 @@
         },
         "name": "Sunflower",
         "id": 3407591,
-        "level": 37,
+        "level": 38,
         "playable_class": {
           "key": {
             "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
@@ -1116,7 +1116,7 @@
         },
         "name": "Lt",
         "id": 5778294,
-        "level": 41,
+        "level": 42,
         "playable_class": {
           "key": {
             "href": "https://us.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-us"
@@ -2628,7 +2628,7 @@
         },
         "name": "Stumpy",
         "id": 22770216,
-        "level": 58,
+        "level": 59,
         "playable_class": {
           "key": {
             "href": "https://us.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-us"
@@ -4024,6 +4024,34 @@
     {
       "character": {
         "key": {
+          "href": "https://us.api.blizzard.com/profile/wow/character/cake-wasnttaken?namespace=profile-forever-us"
+        },
+        "name": "Cake",
+        "id": 63566089,
+        "level": 16,
+        "playable_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 9
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/playable-race/1?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 1
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Wasnttaken",
+        "slug": "cake-wasnttaken"
+      },
+      "rank": 7
+    },
+    {
+      "character": {
+        "key": {
           "href": "https://us.api.blizzard.com/profile/wow/character/gulzy-spells?namespace=profile-forever-us"
         },
         "name": "Gulzy",
@@ -4836,6 +4864,34 @@
     {
       "character": {
         "key": {
+          "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-tanks?namespace=profile-forever-us"
+        },
+        "name": "Nemesis",
+        "id": 105683637,
+        "level": 8,
+        "playable_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/playable-race/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 4
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Tanks",
+        "slug": "nemesis-tanks"
+      },
+      "rank": 9
+    },
+    {
+      "character": {
+        "key": {
           "href": "https://us.api.blizzard.com/profile/wow/character/shadow-swiftfoot?namespace=profile-forever-us"
         },
         "name": "Shadow",
@@ -5196,34 +5252,6 @@
         "slug": "wee-crit"
       },
       "rank": 7
-    },
-    {
-      "character": {
-        "key": {
-          "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-tanks?namespace=profile-forever-us"
-        },
-        "name": "Nemesis",
-        "id": 105683637,
-        "level": 8,
-        "playable_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/playable-race/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 4
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Tanks",
-        "slug": "nemesis-tanks"
-      },
-      "rank": 9
     }
   ]
 }

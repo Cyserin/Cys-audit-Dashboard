@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798414454000,
+    "last_login_timestamp": 1798439990000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/specializations?namespace=profile-forever-us"
     },
@@ -405,8 +405,8 @@
           "item_modified_appearance_id": 164837
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -803,8 +803,8 @@
           "second_item_modified_appearance_id": 164840
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1181,8 +1181,8 @@
           "item_modified_appearance_id": 164841
         },
         "durability": {
-          "value": 89,
-          "display_string": "Durability 89 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
@@ -1333,8 +1333,8 @@
           "item_modified_appearance_id": 164834
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1529,8 +1529,8 @@
           "item_modified_appearance_id": 164839
         },
         "durability": {
-          "value": 51,
-          "display_string": "Durability 51 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1821,8 +1821,8 @@
           "item_modified_appearance_id": 164835
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -2118,8 +2118,8 @@
           "item_modified_appearance_id": 164836
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2314,8 +2314,8 @@
           "item_modified_appearance_id": 164838
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2569,9 +2569,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2583,12 +2583,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Seal of the Dawn",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -2612,19 +2612,38 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Seal of the Dawn",
-              "id": 23930
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2896,6 +2915,21 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
           }
         ],
         "slot": {
@@ -3057,8 +3091,8 @@
           "item_modified_appearance_id": 163421
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -3082,6 +3116,21 @@
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
+            }
+          },
+          {
+            "display_string": "Sharpened +8",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/12404?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Dense Sharpening Stone",
+              "id": 12404
+            },
+            "enchantment_id": 1643,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
             }
           }
         ],
@@ -3245,8 +3294,8 @@
           "item_modified_appearance_id": 163421
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -3376,8 +3425,8 @@
           "item_modified_appearance_id": 163421
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
