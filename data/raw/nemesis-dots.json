@@ -43,7 +43,7 @@
     },
     "level": 60,
     "experience": 0,
-    "achievement_points": 0,
+    "achievement_points": 1,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/achievements?namespace=profile-forever-us"
     },
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798401185000,
+    "last_login_timestamp": 1798428486000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -528,59 +528,6 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6097?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 6097
-        },
-        "slot": {
-          "type": "SHIRT",
-          "name": "Shirt"
-        },
-        "quantity": 1,
-        "context": 75,
-        "quality": {
-          "type": "COMMON",
-          "name": "Common"
-        },
-        "name": "Acolyte's Shirt",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6097?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 6097
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "BODY",
-          "name": "Shirt"
-        },
-        "sell_price": {
-          "value": 1,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "0",
-            "copper": "1"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/11924?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 11924
@@ -1018,9 +965,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/14632?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 14632
+          "id": 12965
         },
         "slot": {
           "type": "LEGS",
@@ -1032,12 +979,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Necropile Leggings",
+        "name": "Spiritshroud Leggings",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/14632?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 14632
+          "id": 12965
         },
         "item_class": {
           "key": {
@@ -1062,9 +1009,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 76,
+          "value": 78,
           "display": {
-            "display_string": "76 Armor",
+            "display_string": "78 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1079,9 +1026,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 18,
+            "value": 16,
             "display": {
-              "display_string": "+18 Intellect",
+              "display_string": "+16 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1095,9 +1042,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 21,
+            "value": 13,
             "display": {
-              "display_string": "+21 Stamina",
+              "display_string": "+13 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1111,10 +1058,10 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 8,
+            "value": 19,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spell Power",
+              "display_string": "+19 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1128,10 +1075,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 12,
+            "value": 16,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spirit",
+              "display_string": "+16 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1142,95 +1089,19 @@
           }
         ],
         "sell_price": {
-          "value": 20891,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "8",
-            "copper": "91"
+            "silver": "30",
+            "copper": "33"
           }
         },
         "requirements": {
           "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
-        },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/122?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Necropile Raiment",
-            "id": 122
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14631?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Necropile Boots",
-                "id": 14631
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14629?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Necropile Cuffs",
-                "id": 14629
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14632?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Necropile Leggings",
-                "id": 14632
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14633?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Necropile Mantle",
-                "id": 14633
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/14626?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Necropile Robe",
-                "id": 14626
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(2) Set: Improves your chance to hit by 0.5%.",
-              "required_count": 2
-            },
-            {
-              "display_string": "(3) Set: Harmful spell casts have a chance to steal 28 life from the target enemy.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(4) Set: +5 All Resistances.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 5
-            }
-          ],
-          "display_string": "Necropile Raiment (1/5)"
         },
         "durability": {
           "value": 65,
@@ -2262,26 +2133,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 274615
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Carrot on a Stick",
+        "name": "Heart of the Primeval",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274615?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 274615
         },
         "item_class": {
           "key": {
@@ -2306,25 +2177,49 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "FROST_RESISTANCE",
+              "name": "Frost Resistance"
+            },
+            "value": 18,
+            "display": {
+              "display_string": "+18 Frost Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1295233?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mount Speed",
-              "id": 13587
+              "name": "Heart of the Primeval",
+              "id": 1295233
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "description": "Use: Increases damage and healing done by magical spells and effects by up to 19 for 30 sec. (6 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 5444,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "silver": "54",
+            "copper": "44"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 35,
+            "display_string": "Requires Level 35"
           }
         },
         "is_subclass_hidden": true
@@ -2770,82 +2665,6 @@
       }
     ],
     "equipped_item_sets": [
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/122?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Necropile Raiment",
-          "id": 122
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14631?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Necropile Boots",
-              "id": 14631
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14629?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Necropile Cuffs",
-              "id": 14629
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14632?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Necropile Leggings",
-              "id": 14632
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14633?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Necropile Mantle",
-              "id": 14633
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/14626?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Necropile Robe",
-              "id": 14626
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: Improves your chance to hit by 0.5%.",
-            "required_count": 2
-          },
-          {
-            "display_string": "(3) Set: Harmful spell casts have a chance to steal 28 life from the target enemy.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: +5 All Resistances.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-            "required_count": 5
-          }
-        ],
-        "display_string": "Necropile Raiment (1/5)"
-      },
       {
         "item_set": {
           "key": {

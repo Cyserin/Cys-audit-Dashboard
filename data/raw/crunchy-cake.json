@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798390168000,
+    "last_login_timestamp": 1798430400000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/specializations?namespace=profile-forever-us"
     },
@@ -376,8 +376,8 @@
           "display_string": "Raiments of Conviction (1/6)"
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 60"
+          "value": 47,
+          "display_string": "Durability 47 / 60"
         }
       },
       {
@@ -613,8 +613,8 @@
           }
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 50"
+          "value": 33,
+          "display_string": "Durability 33 / 50"
         }
       },
       {
@@ -800,8 +800,8 @@
           }
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 80"
+          "value": 54,
+          "display_string": "Durability 54 / 80"
         }
       },
       {
@@ -945,8 +945,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 30"
+          "value": 24,
+          "display_string": "Durability 24 / 30"
         }
       },
       {
@@ -1075,8 +1075,8 @@
           }
         },
         "durability": {
-          "value": 56,
-          "display_string": "Durability 56 / 65"
+          "value": 50,
+          "display_string": "Durability 50 / 65"
         }
       },
       {
@@ -1238,8 +1238,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 40"
+          "value": 27,
+          "display_string": "Durability 27 / 40"
         }
       },
       {
@@ -1499,8 +1499,8 @@
           "display_string": "Vestments of the Virtuous (1/8)"
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 30"
+          "value": 22,
+          "display_string": "Durability 22 / 30"
         }
       },
       {
@@ -1607,8 +1607,8 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 30"
+          "value": 22,
+          "display_string": "Durability 22 / 30"
         }
       },
       {
@@ -1832,9 +1832,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13968?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 13968
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1843,15 +1843,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Argent Dawn Commission",
+        "name": "Eye of the Beast",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13968?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 13968
         },
         "item_class": {
           "key": {
@@ -1875,8 +1875,38 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "description": "Equipping this badge is an indication of service to the Argent Dawn.",
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318956?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Increased Critical 1 - Spell",
+              "id": 1318956
+            },
+            "description": "Equip: Improves your chance to get a Critical Strike with Spells by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1287840?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Eye of the Beast",
+              "id": 1287840
+            },
+            "description": "Use: Increases your Spell Hit chance by 7% for 20 sec. (5 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 23033,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2232,8 +2262,8 @@
           }
         },
         "durability": {
-          "value": 91,
-          "display_string": "Durability 91 / 100"
+          "value": 92,
+          "display_string": "Durability 92 / 100"
         }
       },
       {

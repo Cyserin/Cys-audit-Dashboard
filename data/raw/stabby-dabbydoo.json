@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797796312000,
+    "last_login_timestamp": 1798426913000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 60"
+          "value": 39,
+          "display_string": "Durability 39 / 60"
         }
       },
       {
@@ -482,8 +482,8 @@
           }
         },
         "durability": {
-          "value": 46,
-          "display_string": "Durability 46 / 50"
+          "value": 31,
+          "display_string": "Durability 31 / 50"
         }
       },
       {
@@ -713,8 +713,8 @@
           }
         },
         "durability": {
-          "value": 88,
-          "display_string": "Durability 88 / 100"
+          "value": 65,
+          "display_string": "Durability 65 / 100"
         }
       },
       {
@@ -971,8 +971,8 @@
           "display_string": "Shadowcraft Armor (4/8)"
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 35"
+          "value": 20,
+          "display_string": "Durability 20 / 35"
         }
       },
       {
@@ -1230,8 +1230,8 @@
           "display_string": "Shadowcraft Armor (4/8)"
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 75"
+          "value": 48,
+          "display_string": "Durability 48 / 75"
         }
       },
       {
@@ -1360,8 +1360,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 50"
+          "value": 31,
+          "display_string": "Durability 31 / 50"
         }
       },
       {
@@ -1602,8 +1602,8 @@
           "display_string": "Shadowcraft Armor (4/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 35"
+          "value": 28,
+          "display_string": "Durability 28 / 35"
         }
       },
       {
@@ -1877,8 +1877,8 @@
           "display_string": "Shadowcraft Armor (4/8)"
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 35"
+          "value": 24,
+          "display_string": "Durability 24 / 35"
         }
       },
       {
@@ -2269,6 +2269,23 @@
           },
           "id": 13340
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +3",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273528?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Cloak - Lesser Agility",
+              "id": 273528
+            },
+            "enchantment_id": 849,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "BACK",
           "name": "Back"
@@ -2394,6 +2411,21 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Instant Poison VI (175 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Instant Poison VI",
+              "id": 8928
+            },
+            "enchantment_id": 625,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 175
           }
         ],
         "slot": {
@@ -2524,8 +2556,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 65"
+          "value": 22,
+          "display_string": "Durability 22 / 65"
         }
       },
       {
@@ -2550,6 +2582,21 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Deadly Poison IV (162 |4Charge:Charges;)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Deadly Poison IV",
+              "id": 8985
+            },
+            "enchantment_id": 627,
+            "enchantment_slot": {
+              "id": 8
+            },
+            "charges": 162
           }
         ],
         "slot": {
@@ -2678,8 +2725,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 65"
+          "value": 16,
+          "display_string": "Durability 16 / 65"
         }
       },
       {
@@ -2792,8 +2839,8 @@
           }
         },
         "durability": {
-          "value": 183,
-          "display_string": "Durability 183 / 200"
+          "value": 150,
+          "display_string": "Durability 150 / 200"
         }
       }
     ],

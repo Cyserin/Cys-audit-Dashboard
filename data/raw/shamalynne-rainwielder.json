@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 49,
-    "experience": 33887,
+    "experience": 76332,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798394206000,
+    "last_login_timestamp": 1798414474000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/specializations?namespace=profile-forever-us"
     },
@@ -237,8 +237,8 @@
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 34,
+          "display_string": "Durability 34 / 50"
         }
       },
       {
@@ -476,8 +476,8 @@
           }
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 50"
+          "value": 40,
+          "display_string": "Durability 40 / 50"
         }
       },
       {
@@ -675,8 +675,8 @@
           }
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 80"
+          "value": 56,
+          "display_string": "Durability 56 / 80"
         }
       },
       {
@@ -822,8 +822,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 30"
+          "value": 22,
+          "display_string": "Durability 22 / 30"
         }
       },
       {
@@ -947,33 +947,33 @@
           }
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 65"
+          "value": 52,
+          "display_string": "Durability 52 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279840?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17748?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279840
+          "id": 17748
         },
         "slot": {
           "type": "FEET",
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Renewing Footpads",
+        "name": "Vinerot Sandals",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279840?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17748?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279840
+          "id": 17748
         },
         "item_class": {
           "key": {
@@ -984,10 +984,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Cloth",
+          "id": 1
         },
         "inventory_type": {
           "type": "FEET",
@@ -998,9 +998,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 78,
+          "value": 50,
           "display": {
-            "display_string": "78 Armor",
+            "display_string": "50 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1015,25 +1015,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 11,
+            "value": 9,
             "display": {
-              "display_string": "+11 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 5,
-            "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+9 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1047,10 +1031,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 4,
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Spell Damage",
+              "display_string": "+6 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1064,10 +1048,43 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 11,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Spell Healing",
+              "display_string": "+18 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 12,
+            "display": {
+              "display_string": "+12 Nature Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1078,17 +1095,23 @@
           }
         ],
         "sell_price": {
-          "value": 3615,
+          "value": 9001,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "36",
-            "copper": "15"
+            "silver": "90",
+            "copper": "1"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 46,
+            "display_string": "Requires Level 46"
           }
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 50"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -1217,8 +1240,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 23,
+          "display_string": "Durability 23 / 30"
         }
       },
       {
@@ -1324,8 +1347,8 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 25"
+          "value": 20,
+          "display_string": "Durability 20 / 25"
         }
       },
       {
@@ -1865,26 +1888,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279853?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17710?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279853
+          "id": 17710
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Stick No Rock",
+        "name": "Charstone Dirk",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279853?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17710?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279853
+          "id": 17710
         },
         "item_class": {
           "key": {
@@ -1895,14 +1918,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/10?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/15?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Staff",
-          "id": 10
+          "name": "Dagger",
+          "id": 15
         },
         "inventory_type": {
-          "type": "TWOHWEAPON",
-          "name": "Two-Hand"
+          "type": "WEAPONMAINHAND",
+          "name": "Main Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -1910,32 +1933,32 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 80,
-            "max_value": 121,
-            "display_string": "80 - 121 Damage",
+            "min_value": 26,
+            "max_value": 50,
+            "display_string": "26 - 50 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3300,
-            "display_string": "Speed 3.30"
+            "value": 1600,
+            "display_string": "Speed 1.60"
           },
           "dps": {
-            "value": 30.454544,
-            "display_string": "(30.5 damage per second)"
+            "value": 23.75,
+            "display_string": "(23.8 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 10,
+            "value": 11,
             "display": {
-              "display_string": "+10 Strength",
+              "display_string": "+11 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1946,30 +1969,13 @@
           },
           {
             "type": {
-              "type": "HEALTH_REGEN",
-              "name": "Health Per 5 Sec."
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
             },
-            "value": 22,
+            "value": 2,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+22 Health Per 5 Sec.",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 18,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+18 Spirit",
+              "display_string": "+2 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1980,15 +1986,179 @@
           }
         ],
         "sell_price": {
-          "value": 27815,
+          "value": 35737,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "3",
+            "silver": "57",
+            "copper": "37"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 49,
+            "display_string": "Requires Level 49"
+          }
+        },
+        "durability": {
+          "value": 65,
+          "display_string": "Durability 65 / 65"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/17718?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 17718
+        },
+        "slot": {
+          "type": "OFF_HAND",
+          "name": "Off Hand"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Gizlock's Hypertech Buckler",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17718?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 17718
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Shield",
+          "id": 6
+        },
+        "inventory_type": {
+          "type": "SHIELD",
+          "name": "Off Hand"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 1835,
+          "display": {
+            "display_string": "1,835 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "shield_block": {
+          "value": 4587,
+          "display": {
+            "display_string": "4,587 Block",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 5,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+5 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 13,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+13 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 4,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+4 Mana Regeneration per 5 sec",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 21577,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "78",
-            "copper": "15"
+            "silver": "15",
+            "copper": "77"
           }
         },
-        "description": "Need rock.",
+        "requirements": {
+          "level": {
+            "value": 48,
+            "display_string": "Requires Level 48"
+          }
+        },
         "durability": {
           "value": 100,
           "display_string": "Durability 100 / 100"

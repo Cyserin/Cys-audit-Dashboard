@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798334405000,
+    "last_login_timestamp": 1798437470000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -1571,13 +1571,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/4046?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/270090?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Mistscape Pants",
-            "id": 4046
+            "name": "Beggar's Leggings",
+            "id": 270090
           },
-          "display_string": "Transmogrified to:\nMistscape Pants",
-          "item_modified_appearance_id": 157623
+          "display_string": "Transmogrified to:\nBeggar's Leggings",
+          "item_modified_appearance_id": 304932
         },
         "durability": {
           "value": 65,
@@ -3028,43 +3028,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19312?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/279262?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19312
+          "id": 279262
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: +6 Intellect and +5 Spirit",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273600?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Enchant Off-Hand - Wisdom",
-              "id": 273600
-            },
-            "enchantment_id": 7661,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"
         },
         "quantity": 1,
-        "context": 14,
         "quality": {
           "type": "EPIC",
           "name": "Epic"
         },
-        "name": "Lei of the Lifegiver",
+        "name": "Evergreen Shield",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19312?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/279262?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19312
+          "id": 279262
         },
         "item_class": {
           "key": {
@@ -3075,29 +3057,52 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Miscellaneous",
-          "id": 0
+          "name": "Shield",
+          "id": 6
         },
         "inventory_type": {
-          "type": "HOLDABLE",
-          "name": "Held In Off-hand"
+          "type": "SHIELD",
+          "name": "Off Hand"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
-        "unique_equipped": "Unique",
+        "armor": {
+          "value": 2468,
+          "display": {
+            "display_string": "2,468 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "shield_block": {
+          "value": 6170,
+          "display": {
+            "display_string": "6,170 Block",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
         "stats": [
           {
             "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 11,
+            "value": 16,
             "display": {
-              "display_string": "+11 Stamina",
+              "display_string": "+16 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -3108,13 +3113,30 @@
           },
           {
             "type": {
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 12,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spell Damage",
+              "display_string": "+8 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3128,27 +3150,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 37,
+            "value": 23,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+37 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
-            },
-            "value": 5,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+5 Mana Regeneration per 5 sec",
+              "display_string": "+23 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3159,32 +3164,35 @@
           }
         ],
         "sell_price": {
-          "value": 125000,
+          "value": 55955,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "12",
-            "silver": "50",
-            "copper": "0"
+            "gold": "5",
+            "silver": "59",
+            "copper": "55"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/7344?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/12602?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Torch of Holy Flame",
-            "id": 7344
+            "name": "Draconian Deflector",
+            "id": 12602
           },
-          "display_string": "Transmogrified to:\nTorch of Holy Flame",
-          "item_modified_appearance_id": 158826
+          "display_string": "Transmogrified to:\nDraconian Deflector",
+          "item_modified_appearance_id": 160569
         },
-        "is_subclass_hidden": true
+        "durability": {
+          "value": 120,
+          "display_string": "Durability 120 / 120"
+        }
       },
       {
         "item": {
