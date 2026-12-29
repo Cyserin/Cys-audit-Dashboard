@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798428486000,
+    "last_login_timestamp": 1798580671000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -521,8 +521,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 48,
+          "display_string": "Durability 48 / 50"
         }
       },
       {
@@ -684,8 +684,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 74,
+          "display_string": "Durability 74 / 80"
         }
       },
       {
@@ -958,8 +958,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
@@ -1104,8 +1104,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 56,
+          "display_string": "Durability 56 / 65"
         }
       },
       {
@@ -1267,8 +1267,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -1524,8 +1524,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
@@ -1781,8 +1781,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 28,
+          "display_string": "Durability 28 / 30"
         }
       },
       {
@@ -2133,9 +2133,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274615?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/280074?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274615
+          "id": 280074
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2147,12 +2147,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Heart of the Primeval",
+        "name": "Scalding Flamehoof",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274615?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280074?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274615
+          "id": 280074
         },
         "item_class": {
           "key": {
@@ -2180,12 +2180,77 @@
         "stats": [
           {
             "type": {
-              "type": "FROST_RESISTANCE",
-              "name": "Frost Resistance"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 18,
+            "value": 4,
             "display": {
-              "display_string": "+18 Frost Resistance",
+              "display_string": "+4 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 4,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+4 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2199,27 +2264,27 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1295233?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1309551?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Heart of the Primeval",
-              "id": 1295233
+              "name": "Scalding Flamehoof",
+              "id": 1309551
             },
-            "description": "Use: Increases damage and healing done by magical spells and effects by up to 19 for 30 sec. (6 Min Cooldown)"
+            "description": "Use: Increases Fire damage taken by 14% and movement speed by 14% for 20 sec. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 5444,
+          "value": 21120,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "54",
-            "copper": "44"
+            "gold": "2",
+            "silver": "11",
+            "copper": "20"
           }
         },
         "requirements": {
           "level": {
-            "value": 35,
-            "display_string": "Requires Level 35"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "is_subclass_hidden": true

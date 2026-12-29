@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798511836000,
+    "last_login_timestamp": 1798574552000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -80,11 +80,11 @@
     },
     "active_title": {
       "key": {
-        "href": "https://us.api.blizzard.com/data/wow/title/14?namespace=static-1.60.1_70399-forever-us"
+        "href": "https://us.api.blizzard.com/data/wow/title/35?namespace=static-1.60.1_70399-forever-us"
       },
-      "name": "Knight-Lieutenant",
-      "id": 14,
-      "display_string": "Knight-Lieutenant {name}"
+      "name": "Knight-Captain",
+      "id": 35,
+      "display_string": "Knight-Captain {name}"
     },
     "reputations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/reputations?namespace=profile-forever-us"
@@ -386,8 +386,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -752,8 +752,8 @@
           "second_item_modified_appearance_id": 223452
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -1122,16 +1122,16 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 150,
-          "display_string": "Durability 150 / 165"
+          "value": 165,
+          "display_string": "Durability 165 / 165"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/272720?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272779?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272720
+          "id": 272779
         },
         "slot": {
           "type": "WAIST",
@@ -1139,19 +1139,16 @@
         },
         "quantity": 1,
         "context": 14,
-        "bonus_list": [
-          13899
-        ],
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Premier Chevalier Cinch",
+        "name": "Premier Knight-Captain's Chevalier Belt",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/272720?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272779?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272720
+          "id": 272779
         },
         "item_class": {
           "key": {
@@ -1176,9 +1173,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 353,
+          "value": 433,
           "display": {
-            "display_string": "353 Armor",
+            "display_string": "433 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1193,9 +1190,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 7,
+            "value": 10,
             "display": {
-              "display_string": "+7 Intellect",
+              "display_string": "+10 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1209,9 +1206,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 12,
+            "value": 17,
             "display": {
-              "display_string": "+12 Strength",
+              "display_string": "+17 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1225,9 +1222,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 19,
+            "value": 27,
             "display": {
-              "display_string": "+19 Stamina",
+              "display_string": "+27 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1239,8 +1236,8 @@
         ],
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 60,
+            "display_string": "Requires Level 60"
           },
           "playable_classes": {
             "links": [
@@ -1267,8 +1264,8 @@
           "item_modified_appearance_id": 223454
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1533,8 +1530,8 @@
           "item_modified_appearance_id": 223455
         },
         "durability": {
-          "value": 91,
-          "display_string": "Durability 91 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1544,6 +1541,23 @@
           },
           "id": 272718
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Spell Power +6 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252487?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mystic Rugged Armor Kit",
+              "id": 252487
+            },
+            "enchantment_id": 8492,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
@@ -1781,16 +1795,16 @@
           "item_modified_appearance_id": 223457
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/272721?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272778?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272721
+          "id": 272778
         },
         "slot": {
           "type": "WRIST",
@@ -1798,19 +1812,16 @@
         },
         "quantity": 1,
         "context": 14,
-        "bonus_list": [
-          13899
-        ],
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Premier Chevalier Armsplints",
+        "name": "Premier Knight-Captain's Chevalier Armguards",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/272721?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272778?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272721
+          "id": 272778
         },
         "item_class": {
           "key": {
@@ -1835,9 +1846,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 274,
+          "value": 337,
           "display": {
-            "display_string": "274 Armor",
+            "display_string": "337 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1852,9 +1863,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 5,
+            "value": 7,
             "display": {
-              "display_string": "+5 Intellect",
+              "display_string": "+7 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1868,9 +1879,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 9,
+            "value": 12,
             "display": {
-              "display_string": "+9 Strength",
+              "display_string": "+12 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1884,9 +1895,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 14,
+            "value": 21,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+21 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1898,8 +1909,8 @@
         ],
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 60,
+            "display_string": "Requires Level 60"
           },
           "playable_classes": {
             "links": [
@@ -1915,8 +1926,8 @@
           }
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 45"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -2222,8 +2233,8 @@
           "item_modified_appearance_id": 223458
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -2977,8 +2988,8 @@
           "item_modified_appearance_id": 164307
         },
         "durability": {
-          "value": 113,
-          "display_string": "Durability 113 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {

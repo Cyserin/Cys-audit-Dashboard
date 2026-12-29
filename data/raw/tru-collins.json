@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798519365000,
+    "last_login_timestamp": 1798561828000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -654,9 +654,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274605?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16696?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274605
+          "id": 16696
         },
         "slot": {
           "type": "WAIST",
@@ -668,12 +668,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Briny Sash",
+        "name": "Devout Belt",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274605?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16696?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274605
+          "id": 16696
         },
         "item_class": {
           "key": {
@@ -694,13 +694,13 @@
           "name": "Waist"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 33,
+          "value": 46,
           "display": {
-            "display_string": "33 Armor",
+            "display_string": "46 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -715,9 +715,25 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 9,
+            "value": 20,
             "display": {
-              "display_string": "+9 Intellect",
+              "display_string": "+20 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -731,10 +747,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 9,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spell Damage",
+              "display_string": "+4 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -748,10 +764,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 26,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+26 Spell Healing",
+              "display_string": "+11 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -762,13 +778,13 @@
           },
           {
             "type": {
-              "type": "EXTRA_ARMOR",
-              "name": "Bonus Armor"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 30,
+            "value": 9,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+30 Bonus Armor",
+              "display_string": "+9 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -779,19 +795,130 @@
           }
         ],
         "sell_price": {
-          "value": 2625,
+          "value": 9023,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "26",
-            "copper": "25"
+            "silver": "90",
+            "copper": "23"
           }
         },
         "requirements": {
           "level": {
-            "value": 35,
-            "display_string": "Requires Level 35"
+            "value": 53,
+            "display_string": "Requires Level 53"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/182?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Vestments of the Devout",
+            "id": 182
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16696?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Belt",
+                "id": 16696
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16691?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Sandals",
+                "id": 16691
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16697?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Bracers",
+                "id": 16697
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16693?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Crown",
+                "id": 16693
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16692?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Gloves",
+                "id": 16692
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16695?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Mantle",
+                "id": 16695
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16694?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Skirt",
+                "id": 16694
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16690?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Devout Robe",
+                "id": 16690
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 585 damage. Can only occur once every 60 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Vestments of the Devout (3/8)"
         },
         "durability": {
           "value": 30,
@@ -972,7 +1099,8 @@
                 },
                 "name": "Devout Belt",
                 "id": 16696
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1047,8 +1175,9 @@
               "is_active": true
             },
             {
-              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-              "required_count": 3
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+              "required_count": 3,
+              "is_active": true
             },
             {
               "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 585 damage. Can only occur once every 60 sec.",
@@ -1063,7 +1192,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Vestments of the Devout (2/8)"
+          "display_string": "Vestments of the Devout (3/8)"
         },
         "durability": {
           "value": 65,
@@ -1651,7 +1780,8 @@
                 },
                 "name": "Devout Belt",
                 "id": 16696
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1726,8 +1856,9 @@
               "is_active": true
             },
             {
-              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-              "required_count": 3
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+              "required_count": 3,
+              "is_active": true
             },
             {
               "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 585 damage. Can only occur once every 60 sec.",
@@ -1742,7 +1873,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Vestments of the Devout (2/8)"
+          "display_string": "Vestments of the Devout (3/8)"
         },
         "durability": {
           "value": 30,
@@ -2867,7 +2998,8 @@
               },
               "name": "Devout Belt",
               "id": 16696
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2942,8 +3074,9 @@
             "is_active": true
           },
           {
-            "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-            "required_count": 3
+            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+            "required_count": 3,
+            "is_active": true
           },
           {
             "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 585 damage. Can only occur once every 60 sec.",
@@ -2958,7 +3091,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Vestments of the Devout (2/8)"
+        "display_string": "Vestments of the Devout (3/8)"
       }
     ]
   }
