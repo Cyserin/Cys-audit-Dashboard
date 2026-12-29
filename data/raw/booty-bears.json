@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798433927000,
+    "last_login_timestamp": 1798525054000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/specializations?namespace=profile-forever-us"
     },
@@ -270,8 +270,8 @@
           "item_modified_appearance_id": 160983
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -730,8 +730,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 97,
-          "display_string": "Durability 97 / 100"
+          "value": 98,
+          "display_string": "Durability 98 / 100"
         }
       },
       {
@@ -1188,8 +1188,8 @@
           "item_modified_appearance_id": 304869
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1322,8 +1322,8 @@
           "item_modified_appearance_id": 304876
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 32,
+          "display_string": "Durability 32 / 35"
         }
       },
       {
@@ -2114,26 +2114,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18502?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18420?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18502
+          "id": 18420
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Monstrous Glaive",
+        "name": "Bonecrusher",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18502?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18420?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18502
+          "id": 18420
         },
         "item_class": {
           "key": {
@@ -2144,10 +2144,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/5?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Polearm",
-          "id": 6
+          "name": "Mace",
+          "id": 5
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -2159,32 +2159,32 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 123,
-            "max_value": 185,
-            "display_string": "123 - 185 Damage",
+            "min_value": 129,
+            "max_value": 194,
+            "display_string": "129 - 194 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2900,
-            "display_string": "Speed 2.90"
+            "value": 3000,
+            "display_string": "Speed 3.00"
           },
           "dps": {
-            "value": 53.103447,
-            "display_string": "(53.1 damage per second)"
+            "value": 53.83333,
+            "display_string": "(53.8 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 23,
+            "value": 26,
             "display": {
-              "display_string": "+23 Stamina",
+              "display_string": "+26 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2195,13 +2195,13 @@
           },
           {
             "type": {
-              "type": "PARRY_RATING",
-              "name": "Parry"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 15,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+15 Parry",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2212,30 +2212,13 @@
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "BONUS_STAT_ATTACK_POWER_VS_UNDEAD,",
+              "name": "Attack Power Vs Undead"
             },
-            "value": 24,
+            "value": 30,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+24 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "BONUS_STAT_ATTACK_POWER_VS_HUMANOID,",
-              "name": "Attack Power Vs Humanoids"
-            },
-            "value": 36,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+36 Attack Power Vs Humanoids",
+              "display_string": "+30 Attack Power Vs Undead",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2246,18 +2229,12 @@
           }
         ],
         "sell_price": {
-          "value": 68550,
+          "value": 71978,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "6",
-            "silver": "85",
-            "copper": "50"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 57,
-            "display_string": "Requires Level 57"
+            "gold": "7",
+            "silver": "19",
+            "copper": "78"
           }
         },
         "transmog": {
