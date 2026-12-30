@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798329784000,
+    "last_login_timestamp": 1798604126000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sinpree-starstrike/specializations?namespace=profile-forever-us"
     },
@@ -1202,9 +1202,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13210?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13967?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13210
+          "id": 13967
         },
         "slot": {
           "type": "FEET",
@@ -1216,12 +1216,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Pads of the Dread Wolf",
+        "name": "Windreaver Greaves",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13210?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13967?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13210
+          "id": 13967
         },
         "item_class": {
           "key": {
@@ -1232,10 +1232,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "FEET",
@@ -1246,9 +1246,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 116,
+          "value": 247,
           "display": {
-            "display_string": "116 Armor",
+            "display_string": "247 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1260,12 +1260,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 14,
+            "value": 4,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+4 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1276,13 +1276,29 @@
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 40,
+            "value": 20,
+            "display": {
+              "display_string": "+20 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+40 Attack Power",
+              "display_string": "+10 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1293,23 +1309,23 @@
           }
         ],
         "sell_price": {
-          "value": 18703,
+          "value": 23607,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "87",
-            "copper": "3"
+            "gold": "2",
+            "silver": "36",
+            "copper": "7"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1949,9 +1965,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19992?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19992
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1963,12 +1979,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Devilsaur Tooth",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19992?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19992
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -1992,58 +2008,36 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24353?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devilsaur Tooth",
-              "id": 24353
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Use: Reduces the Mana cost of your next Revive Pet cast within 30 sec by 100%. (10 Min Cooldown)"
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 12722,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
-          }
-        },
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Hunter",
-                "id": 3
-              }
-            ],
-            "display_string": "Classes: Hunter"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
           }
         },
         "is_subclass_hidden": true

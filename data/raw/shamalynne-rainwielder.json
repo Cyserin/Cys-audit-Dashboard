@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 49,
-    "experience": 110106,
+    "level": 50,
+    "experience": 13629,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798526729000,
+    "last_login_timestamp": 1798602305000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/specializations?namespace=profile-forever-us"
     },
@@ -476,8 +476,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 45,
+          "display_string": "Durability 45 / 50"
         }
       },
       {
@@ -675,8 +675,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 78,
+          "display_string": "Durability 78 / 80"
         }
       },
       {
@@ -822,8 +822,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 27,
+          "display_string": "Durability 27 / 30"
         }
       },
       {
@@ -947,8 +947,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 61,
+          "display_string": "Durability 61 / 65"
         }
       },
       {
@@ -1110,8 +1110,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 36,
+          "display_string": "Durability 36 / 40"
         }
       },
       {
@@ -1604,26 +1604,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280766?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/274641?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280766
+          "id": 274641
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Satchel of Potions",
+        "name": "Theka's Last Breath",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280766?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274641?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280766
+          "id": 274641
         },
         "item_class": {
           "key": {
@@ -1647,28 +1647,53 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Mana Regeneration per 5 sec",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1309685?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1294617?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Satchel of Potions",
-              "id": 1309685
+              "name": "Theka's Last Breath",
+              "id": 1294617
             },
-            "description": "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+            "description": "Use: Transform all enemies within 10 yds into scarabs, slowing movement speed by 45% for 10 sec. Qiraji and Silithid targets are stunned for 5 sec. (7 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 2489,
+          "value": 8862,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "24",
-            "copper": "89"
+            "silver": "88",
+            "copper": "62"
           }
         },
-        "description": "Not every potion is meant for consumption.",
+        "requirements": {
+          "level": {
+            "value": 42,
+            "display_string": "Requires Level 42"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -1892,6 +1917,15 @@
           },
           "id": 17710
         },
+        "enchantments": [
+          {
+            "display_string": "Rockbiter 5",
+            "enchantment_id": 1663,
+            "enchantment_slot": {
+              "id": 8
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"

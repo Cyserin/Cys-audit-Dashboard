@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798509977000,
+    "last_login_timestamp": 1798596508000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/specializations?namespace=profile-forever-us"
     },
@@ -252,8 +252,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 83,
-          "display_string": "Durability 83 / 85"
+          "value": 74,
+          "display_string": "Durability 74 / 85"
         }
       },
       {
@@ -540,8 +540,8 @@
           "display_string": "Blue Dragon Mail (2/3)"
         },
         "durability": {
-          "value": 67,
-          "display_string": "Durability 67 / 70"
+          "value": 60,
+          "display_string": "Durability 60 / 70"
         }
       },
       {
@@ -777,8 +777,8 @@
           "display_string": "Blue Dragon Mail (2/3)"
         },
         "durability": {
-          "value": 115,
-          "display_string": "Durability 115 / 120"
+          "value": 101,
+          "display_string": "Durability 101 / 120"
         }
       },
       {
@@ -938,8 +938,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 35,
+          "display_string": "Durability 35 / 40"
         }
       },
       {
@@ -1067,8 +1067,8 @@
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 90"
+          "value": 76,
+          "display_string": "Durability 76 / 90"
         }
       },
       {
@@ -1213,8 +1213,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 60"
+          "value": 52,
+          "display_string": "Durability 52 / 60"
         }
       },
       {
@@ -1374,8 +1374,8 @@
           }
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -1644,8 +1644,8 @@
           "display_string": "The Elements (1/8)"
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 33,
+          "display_string": "Durability 33 / 40"
         }
       },
       {
@@ -2163,10 +2163,19 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13003?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13983?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13003
+          "id": 13983
         },
+        "enchantments": [
+          {
+            "display_string": "Windfury 4",
+            "enchantment_id": 1669,
+            "enchantment_slot": {
+              "id": 8
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2177,12 +2186,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Lord Alexander's Battle Axe",
+        "name": "Gravestone War Axe",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13003?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13983?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13003
+          "id": 13983
         },
         "item_class": {
           "key": {
@@ -2203,96 +2212,58 @@
           "name": "Two-Hand"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "weapon": {
           "damage": {
-            "min_value": 123,
-            "max_value": 185,
-            "display_string": "123 - 185 Damage",
+            "min_value": 144,
+            "max_value": 217,
+            "display_string": "144 - 217 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3200,
-            "display_string": "Speed 3.20"
+            "value": 3400,
+            "display_string": "Speed 3.40"
           },
           "dps": {
-            "value": 48.125,
-            "display_string": "(48.1 damage per second)"
+            "value": 53.088234,
+            "display_string": "(53.1 damage per second)"
           }
         },
-        "stats": [
+        "spells": [
           {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/18289?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Creeping Mold",
+              "id": 18289
             },
-            "value": 17,
-            "display": {
-              "display_string": "+17 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 16,
-            "display": {
-              "display_string": "+16 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 16,
-            "display": {
-              "display_string": "+16 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
+            "description": "Chance on hit: Diseases target enemy for 42 Nature damage every 3 sec for 12 sec."
           }
         ],
         "sell_price": {
-          "value": 49640,
+          "value": 68550,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "4",
-            "silver": "96",
-            "copper": "40"
+            "gold": "6",
+            "silver": "85",
+            "copper": "50"
           }
         },
         "requirements": {
           "level": {
-            "value": 51,
-            "display_string": "Requires Level 51"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "durability": {
-          "value": 96,
-          "display_string": "Durability 96 / 100"
+          "value": 88,
+          "display_string": "Durability 88 / 100"
         }
       },
       {
