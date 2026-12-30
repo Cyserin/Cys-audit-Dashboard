@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798583237000,
+    "last_login_timestamp": 1798627923000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/specializations?namespace=profile-forever-us"
     },
@@ -376,8 +376,8 @@
           "display_string": "Raiments of Conviction (1/6)"
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -491,9 +491,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18681?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18720?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18681
+          "id": 18720
         },
         "slot": {
           "type": "SHOULDER",
@@ -505,12 +505,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Burial Shawl",
+        "name": "Shroud of the Nathrezim",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18681?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18720?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18681
+          "id": 18720
         },
         "item_class": {
           "key": {
@@ -535,9 +535,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 65,
+          "value": 67,
           "display": {
-            "display_string": "65 Armor",
+            "display_string": "67 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -565,16 +565,17 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 4,
+            "value": 14,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Stamina",
+              "display_string": "+14 Critical Strike",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
@@ -584,10 +585,27 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 20,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+20 Spell Power",
+              "display_string": "+7 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 8,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+8 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -598,23 +616,23 @@
           }
         ],
         "sell_price": {
-          "value": 15668,
+          "value": 17274,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "56",
-            "copper": "68"
+            "silver": "72",
+            "copper": "74"
           }
         },
         "requirements": {
           "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -817,8 +835,8 @@
           }
         },
         "durability": {
-          "value": 46,
-          "display_string": "Durability 46 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -962,8 +980,8 @@
           }
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1109,8 +1127,8 @@
           }
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1289,8 +1307,8 @@
           }
         },
         "durability": {
-          "value": 13,
-          "display_string": "Durability 13 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1550,16 +1568,16 @@
           "display_string": "Vestments of the Virtuous (1/8)"
         },
         "durability": {
-          "value": 19,
-          "display_string": "Durability 19 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/275021?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18407?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275021
+          "id": 18407
         },
         "enchantments": [
           {
@@ -1583,17 +1601,16 @@
           "name": "Hands"
         },
         "quantity": 1,
-        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Prisoner Handwraps",
+        "name": "Felcloth Gloves",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/275021?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18407?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275021
+          "id": 18407
         },
         "item_class": {
           "key": {
@@ -1614,13 +1631,13 @@
           "name": "Hands"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 40,
+          "value": 55,
           "display": {
-            "display_string": "40 Armor",
+            "display_string": "55 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1632,30 +1649,29 @@
         "stats": [
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 15,
-            "is_equip_bonus": true,
+            "value": 9,
             "display": {
-              "display_string": "+15 Spell Power",
+              "display_string": "+9 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "BONUS_STAT_SHADOW_DAMAGE_DONE",
+              "name": "Shadow Damage"
             },
-            "value": 12,
+            "value": 33,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spirit",
+              "display_string": "+33 Shadow Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1666,17 +1682,23 @@
           }
         ],
         "sell_price": {
-          "value": 3625,
+          "value": 11139,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "36",
-            "copper": "25"
+            "gold": "1",
+            "silver": "11",
+            "copper": "39"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
         "durability": {
-          "value": 18,
-          "display_string": "Durability 18 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -2330,8 +2352,8 @@
           }
         },
         "durability": {
-          "value": 83,
-          "display_string": "Durability 83 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2450,8 +2472,8 @@
           }
         },
         "durability": {
-          "value": 51,
-          "display_string": "Durability 51 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
