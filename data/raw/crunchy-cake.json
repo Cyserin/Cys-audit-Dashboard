@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798627923000,
+    "last_login_timestamp": 1798664940000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/specializations?namespace=profile-forever-us"
     },
@@ -376,8 +376,8 @@
           "display_string": "Raiments of Conviction (1/6)"
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 48,
+          "display_string": "Durability 48 / 60"
         }
       },
       {
@@ -631,8 +631,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 45,
+          "display_string": "Durability 45 / 50"
         }
       },
       {
@@ -835,16 +835,16 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 65,
+          "display_string": "Durability 65 / 80"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/17755?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18740?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17755
+          "id": 18740
         },
         "slot": {
           "type": "WAIST",
@@ -856,12 +856,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Satyrmane Sash",
+        "name": "Thuzadin Sash",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/17755?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18740?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 17755
+          "id": 18740
         },
         "item_class": {
           "key": {
@@ -886,9 +886,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 40,
+          "value": 49,
           "display": {
-            "display_string": "40 Armor",
+            "display_string": "49 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -903,9 +903,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 10,
+            "value": 12,
             "display": {
-              "display_string": "+10 Intellect",
+              "display_string": "+12 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -919,9 +919,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 7,
+            "value": 11,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+11 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -935,10 +935,10 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 14,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Spell Power",
+              "display_string": "+12 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -949,12 +949,13 @@
           },
           {
             "type": {
-              "type": "SHADOW_RESISTANCE",
-              "name": "Shadow Resistance"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 10,
+            "value": 11,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Shadow Resistance",
+              "display_string": "+11 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -965,23 +966,23 @@
           }
         ],
         "sell_price": {
-          "value": 5608,
+          "value": 10445,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "56",
-            "copper": "8"
+            "gold": "1",
+            "silver": "4",
+            "copper": "45"
           }
         },
         "requirements": {
           "level": {
-            "value": 45,
-            "display_string": "Requires Level 45"
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
@@ -1127,8 +1128,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 55,
+          "display_string": "Durability 55 / 65"
         }
       },
       {
@@ -1307,33 +1308,36 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 31,
+          "display_string": "Durability 31 / 40"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/226953?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11766?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226953
+          "id": 11766
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
+        "bonus_list": [
+          12961
+        ],
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Virtuous Wraps",
+        "name": "Flameweave Cuffs of Magic",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/226953?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11766?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226953
+          "id": 11766
         },
         "item_class": {
           "key": {
@@ -1358,9 +1362,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 40,
+          "value": 35,
           "display": {
-            "display_string": "40 Armor",
+            "display_string": "35 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1372,45 +1376,13 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 11,
-            "display": {
-              "display_string": "+11 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 8,
+            "value": 15,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spell Power",
+              "display_string": "+15 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1421,13 +1393,12 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "FIRE_RESISTANCE",
+              "name": "Fire Resistance"
             },
             "value": 10,
-            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spirit",
+              "display_string": "+10 Fire Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1438,134 +1409,19 @@
           }
         ],
         "sell_price": {
-          "value": 13025,
+          "value": 8512,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "30",
-            "copper": "25"
+            "gold": "0",
+            "silver": "85",
+            "copper": "12"
           }
         },
         "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Priest",
-                "id": 5
-              }
-            ],
-            "display_string": "Classes: Priest"
+          "level": {
+            "value": 52,
+            "display_string": "Requires Level 52"
           }
-        },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/1675?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Vestments of the Virtuous",
-            "id": 1675
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226967?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Virtuous Boots",
-                "id": 226967
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226968?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Virtuous Chest",
-                "id": 226968
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226966?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Virtuous Gloves",
-                "id": 226966
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226965?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Virtuous Helm",
-                "id": 226965
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226964?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Virtuous Legs",
-                "id": 226964
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226963?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Virtuous Shoulders",
-                "id": 226963
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226953?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Virtuous Wraps",
-                "id": 226953
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226962?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Virtuous Waist",
-                "id": 226962
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(2) Set: +8 All Resistances.",
-              "required_count": 2
-            },
-            {
-              "display_string": "(3) Set: Restores 8 mana per 5 sec.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(4) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
-              "required_count": 5
-            },
-            {
-              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6
-            }
-          ],
-          "display_string": "Vestments of the Virtuous (1/8)"
         },
         "durability": {
           "value": 30,
@@ -1697,8 +1553,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 24,
+          "display_string": "Durability 24 / 30"
         }
       },
       {
@@ -2352,8 +2208,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -2472,8 +2328,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 64,
+          "display_string": "Durability 64 / 65"
         }
       },
       {
@@ -2535,113 +2391,6 @@
       }
     ],
     "equipped_item_sets": [
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/1675?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Vestments of the Virtuous",
-          "id": 1675
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226967?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Virtuous Boots",
-              "id": 226967
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226968?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Virtuous Chest",
-              "id": 226968
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226966?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Virtuous Gloves",
-              "id": 226966
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226965?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Virtuous Helm",
-              "id": 226965
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226964?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Virtuous Legs",
-              "id": 226964
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226963?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Virtuous Shoulders",
-              "id": 226963
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226953?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Virtuous Wraps",
-              "id": 226953
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226962?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Virtuous Waist",
-              "id": 226962
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +8 All Resistances.",
-            "required_count": 2
-          },
-          {
-            "display_string": "(3) Set: Restores 8 mana per 5 sec.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-            "required_count": 6
-          }
-        ],
-        "display_string": "Vestments of the Virtuous (1/8)"
-      },
       {
         "item_set": {
           "key": {
