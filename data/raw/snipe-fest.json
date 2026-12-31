@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798602628000,
+    "last_login_timestamp": 1798687922000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -272,8 +272,8 @@
           "item_modified_appearance_id": 307680
         },
         "durability": {
-          "value": 81,
-          "display_string": "Durability 81 / 85"
+          "value": 85,
+          "display_string": "Durability 85 / 85"
         }
       },
       {
@@ -394,9 +394,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18320?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13358?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18320
+          "id": 13358
         },
         "slot": {
           "type": "SHOULDER",
@@ -408,12 +408,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Demondash Spaulders",
+        "name": "Wyrmtongue Shoulders",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18320?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13358?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18320
+          "id": 13358
         },
         "item_class": {
           "key": {
@@ -424,10 +424,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mail",
-          "id": 3
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "SHOULDER",
@@ -438,9 +438,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 258,
+          "value": 132,
           "display": {
-            "display_string": "258 Armor",
+            "display_string": "132 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -455,25 +455,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 14,
+            "value": 23,
             "display": {
-              "display_string": "+14 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 9,
-            "display": {
-              "display_string": "+9 Strength",
+              "display_string": "+23 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -487,9 +471,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 14,
+            "value": 10,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -500,42 +484,23 @@
           }
         ],
         "sell_price": {
-          "value": 20393,
+          "value": 21651,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "3",
-            "copper": "93"
+            "silver": "16",
+            "copper": "51"
           }
         },
         "requirements": {
           "level": {
-            "value": 53,
-            "display_string": "Requires Level 53"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/271754?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Shen'dorei Skyseer's Pauldrons",
-            "id": 271754
-          },
-          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Pauldrons\nShen'dorei Skyseer's Pauldrons",
-          "item_modified_appearance_id": 307683,
-          "second_item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/271754?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Shen'dorei Skyseer's Pauldrons",
-            "id": 271754
-          },
-          "second_item_modified_appearance_id": 307683
-        },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 70"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -755,8 +720,8 @@
           "item_modified_appearance_id": 307682
         },
         "durability": {
-          "value": 113,
-          "display_string": "Durability 113 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
@@ -906,8 +871,8 @@
           "item_modified_appearance_id": 307675
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1102,8 +1067,8 @@
           "item_modified_appearance_id": 307681
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {
@@ -1365,8 +1330,8 @@
           "item_modified_appearance_id": 307676
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1642,8 +1607,8 @@
           "display_string": "Beastmaster Armor (1/8)"
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1838,8 +1803,8 @@
           "item_modified_appearance_id": 307679
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -2696,8 +2661,8 @@
           "item_modified_appearance_id": 159305
         },
         "durability": {
-          "value": 98,
-          "display_string": "Durability 98 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2837,8 +2802,8 @@
           "item_modified_appearance_id": 159305
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 75"
+          "value": 75,
+          "display_string": "Durability 75 / 75"
         }
       },
       {

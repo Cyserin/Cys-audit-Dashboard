@@ -41,8 +41,8 @@
       },
       "slug": "forever-in-exile"
     },
-    "level": 34,
-    "experience": 57749,
+    "level": 35,
+    "experience": 51437,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/achievements?namespace=profile-forever-us"
@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798431612000,
+    "last_login_timestamp": 1798697364000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lassarinore-redleaf/specializations?namespace=profile-forever-us"
     },
@@ -316,8 +316,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 34,
+          "display_string": "Durability 34 / 50"
         }
       },
       {
@@ -464,8 +464,8 @@
           }
         },
         "durability": {
-          "value": 84,
-          "display_string": "Durability 84 / 85"
+          "value": 64,
+          "display_string": "Durability 64 / 85"
         }
       },
       {
@@ -538,8 +538,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 24,
+          "display_string": "Durability 24 / 30"
         }
       },
       {
@@ -629,8 +629,8 @@
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 46,
+          "display_string": "Durability 46 / 65"
         }
       },
       {
@@ -720,8 +720,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 34,
+          "display_string": "Durability 34 / 45"
         }
       },
       {
@@ -794,8 +794,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 24,
+          "display_string": "Durability 24 / 30"
         }
       },
       {
@@ -885,32 +885,33 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 22,
+          "display_string": "Durability 22 / 30"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12052?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270050?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12052
+          "id": 270050
         },
         "slot": {
           "type": "FINGER_1",
           "name": "Ring 1"
         },
         "quantity": 1,
+        "context": 11,
         "quality": {
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Ring of the Moon",
+        "name": "Fury Ring",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12052?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270050?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12052
+          "id": 270050
         },
         "item_class": {
           "key": {
@@ -931,8 +932,8 @@
           "name": "Finger"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "stats": [
           {
@@ -940,9 +941,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 1,
+            "value": 6,
             "display": {
-              "display_string": "+1 Strength",
+              "display_string": "+6 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -953,34 +954,29 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 3,
+            "value": 2,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Stamina",
+              "display_string": "+2 Spirit",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 837,
+          "value": 2518,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "8",
-            "copper": "37"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 16,
-            "display_string": "Requires Level 16"
+            "silver": "25",
+            "copper": "18"
           }
         },
         "is_subclass_hidden": true
@@ -1080,25 +1076,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/4719?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/281319?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4719
+          "id": 281319
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
+        "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Nightsky Cloak",
+        "name": "Golem War Cloak",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/4719?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/281319?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 4719
+          "id": 281319
         },
         "item_class": {
           "key": {
@@ -1119,13 +1116,13 @@
           "name": "Back"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 22,
+          "value": 24,
           "display": {
-            "display_string": "22 Armor",
+            "display_string": "24 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1137,12 +1134,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 2,
+            "value": 6,
             "display": {
-              "display_string": "+2 Stamina",
+              "display_string": "+6 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1153,13 +1150,13 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
             },
-            "value": 6,
+            "value": 72,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spirit",
+              "display_string": "+72 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1170,18 +1167,12 @@
           }
         ],
         "sell_price": {
-          "value": 1676,
+          "value": 1898,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "16",
-            "copper": "76"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 27,
-            "display_string": "Requires Level 27"
+            "silver": "18",
+            "copper": "98"
           }
         },
         "is_subclass_hidden": true
@@ -1189,9 +1180,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/5813?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/3209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 5813
+          "id": 3209
         },
         "slot": {
           "type": "MAIN_HAND",
@@ -1203,12 +1194,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Emil's Brand",
+        "name": "Ancient War Sword",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/5813?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/3209?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 5813
+          "id": 3209
         },
         "item_class": {
           "key": {
@@ -1234,21 +1225,21 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 53,
-            "max_value": 81,
-            "display_string": "53 - 81 Damage",
+            "min_value": 57,
+            "max_value": 86,
+            "display_string": "57 - 86 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3100,
-            "display_string": "Speed 3.10"
+            "value": 3300,
+            "display_string": "Speed 3.30"
           },
           "dps": {
-            "value": 21.612902,
-            "display_string": "(21.6 damage per second)"
+            "value": 21.666666,
+            "display_string": "(21.7 damage per second)"
           }
         },
         "stats": [
@@ -1257,9 +1248,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 11,
+            "value": 9,
             "display": {
-              "display_string": "+11 Strength",
+              "display_string": "+9 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1273,9 +1264,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 3,
+            "value": 6,
             "display": {
-              "display_string": "+3 Stamina",
+              "display_string": "+6 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1286,17 +1277,17 @@
           }
         ],
         "sell_price": {
-          "value": 7087,
+          "value": 6783,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "70",
-            "copper": "87"
+            "silver": "67",
+            "copper": "83"
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 85"
+          "value": 68,
+          "display_string": "Durability 68 / 85"
         }
       },
       {
@@ -1397,8 +1388,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 48,
+          "display_string": "Durability 48 / 65"
         }
       },
       {

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798594854000,
+    "last_login_timestamp": 1798693513000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/specializations?namespace=profile-forever-us"
     },
@@ -556,26 +556,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16718?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226785?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16718
+          "id": 226785
         },
         "slot": {
           "type": "SHOULDER",
           "name": "Shoulders"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Wildheart Spaulders",
+        "name": "Feralheart Mantle",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16718?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226785?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16718
+          "id": 226785
         },
         "item_class": {
           "key": {
@@ -600,9 +600,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 127,
+          "value": 136,
           "display": {
-            "display_string": "127 Armor",
+            "display_string": "136 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -617,9 +617,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 18,
+            "value": 13,
             "display": {
-              "display_string": "+18 Intellect",
+              "display_string": "+13 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -633,9 +633,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 9,
+            "value": 12,
             "display": {
-              "display_string": "+9 Stamina",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -666,10 +666,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 20,
+            "value": 22,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+20 Spell Healing",
+              "display_string": "+22 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -683,10 +683,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 8,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spirit",
+              "display_string": "+12 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -697,130 +697,149 @@
           }
         ],
         "sell_price": {
-          "value": 18703,
+          "value": 24304,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "87",
-            "copper": "3"
+            "gold": "2",
+            "silver": "43",
+            "copper": "4"
           }
         },
         "requirements": {
-          "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Druid",
+                "id": 11
+              }
+            ],
+            "display_string": "Classes: Druid"
           }
         },
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/185?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1667?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Wildheart Raiment",
-            "id": 185
+            "name": "Feralheart Raiment",
+            "id": 1667
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16716?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Wildheart Belt",
-                "id": 16716
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16715?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Wildheart Boots",
-                "id": 16715
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16714?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Wildheart Bracers",
-                "id": 16714
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16720?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Wildheart Cowl",
-                "id": 16720
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16706?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Wildheart Vest",
-                "id": 16706
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16718?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Wildheart Spaulders",
-                "id": 16718
+                "name": "Feralheart Galoshes",
+                "id": 226774
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16719?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226822?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Wildheart Kilt",
-                "id": 16719
+                "name": "Feralheart Chest",
+                "id": 226822
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16717?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226784?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Wildheart Gloves",
-                "id": 16717
+                "name": "Feralheart Gauntlets",
+                "id": 226784
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226819?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Helm",
+                "id": 226819
               }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226787?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Pants",
+                "id": 226787
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226785?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Mantle",
+                "id": 226785
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226780?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Cord",
+                "id": 226780
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226782?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Bindings",
+                "id": 226782
+              },
+              "is_equipped": true
             }
           ],
           "effects": [
             {
-              "display_string": "(2) Set: +8 All Resistances.",
-              "required_count": 2
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
             },
             {
-              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-              "required_count": 3
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
             },
             {
-              "display_string": "(3) Set: +30 Attack Power.",
-              "required_count": 3
+              "display_string": "Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
-              "required_count": 5
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
+              "display_string": "Set: +40 Attack Power.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Wildheart Raiment (1/8)"
+          "display_string": "Feralheart Raiment (6/8)"
         },
         "transmog": {
           "item": {
@@ -1277,11 +1296,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Boots",
-                "id": 226821
-              }
+                "name": "Feralheart Galoshes",
+                "id": 226774
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1314,20 +1334,22 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226818?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226787?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Legs",
-                "id": 226818
-              }
+                "name": "Feralheart Pants",
+                "id": 226787
+              },
+              "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226817?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226785?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Shoulders",
-                "id": 226817
-              }
+                "name": "Feralheart Mantle",
+                "id": 226785
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1362,23 +1384,27 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
-              "required_count": 4
+              "display_string": "Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: +40 Attack Power.",
-              "required_count": 6
+              "display_string": "Set: +40 Attack Power.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Feralheart Raiment (3/8)"
+          "display_string": "Feralheart Raiment (6/8)"
         },
         "transmog": {
           "item": {
@@ -1399,43 +1425,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/16694?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226787?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16694
+          "id": 226787
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Spell Power +6 and Armor +40",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/252487?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Mystic Rugged Armor Kit",
-              "id": 252487
-            },
-            "enchantment_id": 8492,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "LEGS",
           "name": "Legs"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Devout Skirt",
+        "name": "Feralheart Pants",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/16694?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226787?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 16694
+          "id": 226787
         },
         "item_class": {
           "key": {
@@ -1446,10 +1455,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Cloth",
-          "id": 1
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "LEGS",
@@ -1460,9 +1469,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 76,
+          "value": 160,
           "display": {
-            "display_string": "76 Armor",
+            "display_string": "160 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1477,9 +1486,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 15,
+            "value": 16,
             "display": {
-              "display_string": "+15 Intellect",
+              "display_string": "+16 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1493,9 +1502,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 15,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+15 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1509,10 +1518,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 8,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Spell Damage",
+              "display_string": "+10 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1526,10 +1535,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 24,
+            "value": 31,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+24 Spell Healing",
+              "display_string": "+31 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1543,10 +1552,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 23,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+23 Spirit",
+              "display_string": "+18 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1557,183 +1566,189 @@
           }
         ],
         "sell_price": {
-          "value": 20891,
+          "value": 31726,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "8",
-            "copper": "91"
+            "gold": "3",
+            "silver": "17",
+            "copper": "26"
           }
         },
         "requirements": {
-          "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Druid",
+                "id": 11
+              }
+            ],
+            "display_string": "Classes: Druid"
           }
         },
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/182?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1667?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Vestments of the Devout",
-            "id": 182
+            "name": "Feralheart Raiment",
+            "id": 1667
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16696?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Devout Belt",
-                "id": 16696
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16691?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Sandals",
-                "id": 16691
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16697?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Bracers",
-                "id": 16697
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16693?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Crown",
-                "id": 16693
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16692?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Gloves",
-                "id": 16692
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16695?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Mantle",
-                "id": 16695
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16694?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Devout Skirt",
-                "id": 16694
+                "name": "Feralheart Galoshes",
+                "id": 226774
               },
               "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/16690?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226822?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Devout Robe",
-                "id": 16690
+                "name": "Feralheart Chest",
+                "id": 226822
               }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226784?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Gauntlets",
+                "id": 226784
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226819?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Helm",
+                "id": 226819
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226787?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Pants",
+                "id": 226787
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226785?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Mantle",
+                "id": 226785
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226780?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Cord",
+                "id": 226780
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226782?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Bindings",
+                "id": 226782
+              },
+              "is_equipped": true
             }
           ],
           "effects": [
             {
-              "display_string": "(2) Set: +8 All Resistances.",
-              "required_count": 2
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
             },
             {
-              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-              "required_count": 3
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
             },
             {
-              "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
-              "required_count": 4
+              "display_string": "Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
-              "required_count": 5
+              "display_string": "Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-              "required_count": 6
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: +40 Attack Power.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Vestments of the Devout (1/8)"
+          "display_string": "Feralheart Raiment (6/8)"
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/13206?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/279900?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Wolfshear Leggings",
-            "id": 13206
+            "name": "Deepgrave Trousers",
+            "id": 279900
           },
-          "display_string": "Transmogrified to:\nWolfshear Leggings",
-          "item_modified_appearance_id": 160894
+          "display_string": "Transmogrified to:\nDeepgrave Trousers",
+          "item_modified_appearance_id": 311435
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 74,
+          "display_string": "Durability 74 / 75"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13954?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13954
+          "id": 226774
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Spell Power +6 and Armor +40",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/252487?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Mystic Rugged Armor Kit",
-              "id": 252487
-            },
-            "enchantment_id": 8492,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Verdant Footpads",
+        "name": "Feralheart Galoshes",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13954?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/226774?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13954
+          "id": 226774
         },
         "item_class": {
           "key": {
@@ -1758,9 +1773,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 120,
+          "value": 127,
           "display": {
-            "display_string": "120 Armor",
+            "display_string": "127 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1772,13 +1787,45 @@
         "stats": [
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
-            "value": 12,
+            "value": 16,
+            "display": {
+              "display_string": "+16 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
+            },
+            "value": 22,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spell Damage",
+              "display_string": "+22 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1789,47 +1836,13 @@
           },
           {
             "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 38,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+38 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "MANA_REGENERATION",
-              "name": "Mana Regeneration per 5 sec"
-            },
-            "value": 5,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+5 Mana Regeneration per 5 sec",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "BONUS_STAT_SPELL_DAMAGE_VS_UNDEAD,",
-              "name": "Spell Damage Vs Undead"
-            },
-            "value": 21,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+21 Spell Damage Vs Undead",
+              "display_string": "+10 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1840,19 +1853,149 @@
           }
         ],
         "sell_price": {
-          "value": 20620,
+          "value": 24383,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "6",
-            "copper": "20"
+            "silver": "43",
+            "copper": "83"
           }
         },
         "requirements": {
-          "level": {
-            "value": 57,
-            "display_string": "Requires Level 57"
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Druid",
+                "id": 11
+              }
+            ],
+            "display_string": "Classes: Druid"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/1667?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Feralheart Raiment",
+            "id": 1667
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Galoshes",
+                "id": 226774
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226822?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Chest",
+                "id": 226822
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226784?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Gauntlets",
+                "id": 226784
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226819?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Helm",
+                "id": 226819
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226787?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Pants",
+                "id": 226787
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226785?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Mantle",
+                "id": 226785
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226780?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Cord",
+                "id": 226780
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/226782?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Feralheart Bindings",
+                "id": 226782
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Restores 8 mana per 5 sec.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: +40 Attack Power.",
+              "required_count": 6,
+              "is_active": true
+            }
+          ],
+          "display_string": "Feralheart Raiment (6/8)"
         },
         "transmog": {
           "item": {
@@ -1866,8 +2009,8 @@
           "item_modified_appearance_id": 304869
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -2065,11 +2208,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Boots",
-                "id": 226821
-              }
+                "name": "Feralheart Galoshes",
+                "id": 226774
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2102,20 +2246,22 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226818?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226787?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Legs",
-                "id": 226818
-              }
+                "name": "Feralheart Pants",
+                "id": 226787
+              },
+              "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226817?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226785?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Shoulders",
-                "id": 226817
-              }
+                "name": "Feralheart Mantle",
+                "id": 226785
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2150,23 +2296,27 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
-              "required_count": 4
+              "display_string": "Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: +40 Attack Power.",
-              "required_count": 6
+              "display_string": "Set: +40 Attack Power.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Feralheart Raiment (3/8)"
+          "display_string": "Feralheart Raiment (6/8)"
         },
         "transmog": {
           "item": {
@@ -2180,8 +2330,8 @@
           "item_modified_appearance_id": 304876
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 33,
+          "display_string": "Durability 33 / 35"
         }
       },
       {
@@ -2379,11 +2529,12 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Boots",
-                "id": 226821
-              }
+                "name": "Feralheart Galoshes",
+                "id": 226774
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2416,20 +2567,22 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226818?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226787?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Legs",
-                "id": 226818
-              }
+                "name": "Feralheart Pants",
+                "id": 226787
+              },
+              "is_equipped": true
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226817?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226785?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Shoulders",
-                "id": 226817
-              }
+                "name": "Feralheart Mantle",
+                "id": 226785
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -2464,23 +2617,27 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
-              "required_count": 4
+              "display_string": "Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(5) Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
-              "required_count": 5
+              "display_string": "Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
+              "required_count": 5,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6
+              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6,
+              "is_active": true
             },
             {
-              "display_string": "(6) Set: +40 Attack Power.",
-              "required_count": 6
+              "display_string": "Set: +40 Attack Power.",
+              "required_count": 6,
+              "is_active": true
             }
           ],
-          "display_string": "Feralheart Raiment (3/8)"
+          "display_string": "Feralheart Raiment (6/8)"
         },
         "transmog": {
           "item": {
@@ -2783,9 +2940,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270276?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18470?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270276
+          "id": 18470
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2794,15 +2951,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Cleansed Vilebranch Icon",
+        "name": "Royal Seal of Eldre'Thalas",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270276?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18470?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270276
+          "id": 18470
         },
         "item_class": {
           "key": {
@@ -2826,17 +2983,17 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "unique_equipped": "Unique",
         "stats": [
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
             "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Critical Strike",
+              "display_string": "+7 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2844,88 +3001,16 @@
                 "a": 1
               }
             }
-          }
-        ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318004?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Stolen Power",
-              "id": 1318004
-            },
-            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
-          }
-        ],
-        "sell_price": {
-          "value": 9576,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "95",
-            "copper": "76"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/276744?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 276744
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Zarla's Snack Pouch",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/276744?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 276744
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
             },
-            "value": 11,
+            "value": 22,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Spell Power",
+              "display_string": "+22 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2939,9 +3024,9 @@
               "type": "NATURE_RESISTANCE",
               "name": "Nature Resistance"
             },
-            "value": 13,
+            "value": 15,
             "display": {
-              "display_string": "+13 Nature Resistance",
+              "display_string": "+15 Nature Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2955,27 +3040,139 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1315190?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318478?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Zarla's Snack Pouch",
-              "id": 1315190
+              "name": "Royal Seal of Eldre'Thalas",
+              "id": 1318478
             },
-            "description": "Use: Calls forth a Black Dragon Whelp to protect you in battle for a short period of time. (15 Min Cooldown)"
+            "description": "Equip: Increases Spirit by 16 in Forest and Grassland areas."
+          }
+        ],
+        "requirements": {
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Druid",
+                "id": 11
+              }
+            ],
+            "display_string": "Classes: Druid"
+          }
+        },
+        "description": "Blessed by the Shen'dralar Ancients.",
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/272439?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 272439
+        },
+        "slot": {
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
+        },
+        "quantity": 1,
+        "context": 14,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Serenity Field",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272439?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 272439
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "limit_category": "Unique-Equipped: Undermine Trinkets (1)",
+        "stats": [
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 21,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+21 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1291103?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Serenity",
+              "id": 1291103
+            },
+            "description": "Use: Increases Spirit by 72 for 15 sec. (6 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 14584,
+          "value": 16250,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "45",
-            "copper": "84"
+            "silver": "62",
+            "copper": "50"
           }
         },
         "requirements": {
           "level": {
-            "value": 50,
-            "display_string": "Requires Level 50"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "is_subclass_hidden": true
@@ -3300,29 +3497,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/15985?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/15805?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15985
+          "id": 15805
         },
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"
         },
         "quantity": 1,
-        "context": 0,
-        "bonus_list": [
-          12735
-        ],
+        "context": 11,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Arachnidian Branch of Healing",
+        "name": "Penelope's Rose",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/15985?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/15805?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15985
+          "id": 15805
         },
         "item_class": {
           "key": {
@@ -3343,19 +3537,35 @@
           "name": "Held In Off-hand"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "stats": [
+          {
+            "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 11,
+            "display": {
+              "display_string": "+11 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 10,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spell Damage",
+              "display_string": "+7 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3369,10 +3579,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 31,
+            "value": 22,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+31 Spell Healing",
+              "display_string": "+22 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3383,18 +3610,12 @@
           }
         ],
         "sell_price": {
-          "value": 9887,
+          "value": 20891,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "98",
-            "copper": "87"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 52,
-            "display_string": "Requires Level 52"
+            "gold": "2",
+            "silver": "8",
+            "copper": "91"
           }
         },
         "transmog": {
@@ -3647,11 +3868,12 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Feralheart Boots",
-              "id": 226821
-            }
+              "name": "Feralheart Galoshes",
+              "id": 226774
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3684,20 +3906,22 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226818?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226787?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Feralheart Legs",
-              "id": 226818
-            }
+              "name": "Feralheart Pants",
+              "id": 226787
+            },
+            "is_equipped": true
           },
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226817?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226785?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Feralheart Shoulders",
-              "id": 226817
-            }
+              "name": "Feralheart Mantle",
+              "id": 226785
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -3732,241 +3956,27 @@
             "is_active": true
           },
           {
-            "display_string": "(4) Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
-            "required_count": 4
+            "display_string": "Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+            "required_count": 4,
+            "is_active": true
           },
           {
-            "display_string": "(5) Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
-            "required_count": 5
+            "display_string": "Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
+            "required_count": 5,
+            "is_active": true
           },
           {
-            "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-            "required_count": 6
+            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+            "required_count": 6,
+            "is_active": true
           },
           {
-            "display_string": "(6) Set: +40 Attack Power.",
-            "required_count": 6
+            "display_string": "Set: +40 Attack Power.",
+            "required_count": 6,
+            "is_active": true
           }
         ],
-        "display_string": "Feralheart Raiment (3/8)"
-      },
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/185?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Wildheart Raiment",
-          "id": 185
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16716?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wildheart Belt",
-              "id": 16716
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16715?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wildheart Boots",
-              "id": 16715
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16714?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wildheart Bracers",
-              "id": 16714
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16720?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wildheart Cowl",
-              "id": 16720
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16706?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wildheart Vest",
-              "id": 16706
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16718?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wildheart Spaulders",
-              "id": 16718
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16719?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wildheart Kilt",
-              "id": 16719
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16717?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Wildheart Gloves",
-              "id": 16717
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +8 All Resistances.",
-            "required_count": 2
-          },
-          {
-            "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(3) Set: +30 Attack Power.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-            "required_count": 6
-          }
-        ],
-        "display_string": "Wildheart Raiment (1/8)"
-      },
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/182?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Vestments of the Devout",
-          "id": 182
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16696?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Belt",
-              "id": 16696
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16691?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Sandals",
-              "id": 16691
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16697?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Bracers",
-              "id": 16697
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16693?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Crown",
-              "id": 16693
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16692?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Gloves",
-              "id": 16692
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16695?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Mantle",
-              "id": 16695
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16694?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Skirt",
-              "id": 16694
-            },
-            "is_equipped": true
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/16690?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Devout Robe",
-              "id": 16690
-            }
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +8 All Resistances.",
-            "required_count": 2
-          },
-          {
-            "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
-            "required_count": 6
-          }
-        ],
-        "display_string": "Vestments of the Devout (1/8)"
+        "display_string": "Feralheart Raiment (6/8)"
       }
     ]
   }
