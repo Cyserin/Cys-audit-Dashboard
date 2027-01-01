@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798741867000,
+    "last_login_timestamp": 1798776275000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/specializations?namespace=profile-forever-us"
     },
@@ -376,8 +376,8 @@
           "display_string": "Raiments of Conviction (1/6)"
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 60"
+          "value": 15,
+          "display_string": "Durability 15 / 60"
         }
       },
       {
@@ -631,8 +631,8 @@
           }
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 50"
+          "value": 13,
+          "display_string": "Durability 13 / 50"
         }
       },
       {
@@ -835,33 +835,32 @@
           }
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 80"
+          "value": 20,
+          "display_string": "Durability 20 / 80"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/18740?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/278659?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18740
+          "id": 278659
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Thuzadin Sash",
+        "name": "Webwoven Sash",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/18740?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/278659?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 18740
+          "id": 278659
         },
         "item_class": {
           "key": {
@@ -886,9 +885,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 49,
+          "value": 59,
           "display": {
-            "display_string": "49 Armor",
+            "display_string": "59 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -903,9 +902,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 12,
+            "value": 16,
             "display": {
-              "display_string": "+12 Intellect",
+              "display_string": "+16 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -919,9 +918,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 11,
+            "value": 16,
             "display": {
-              "display_string": "+11 Stamina",
+              "display_string": "+16 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -932,13 +931,13 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 12,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spell Power",
+              "display_string": "+10 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -949,13 +948,30 @@
           },
           {
             "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 11,
+            "value": 13,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+11 Spirit",
+              "display_string": "+13 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "BONUS_STAT_SPELL_DAMAGE_VS_BEAST,",
+              "name": "Spell Damage Vs Beasts"
+            },
+            "value": 28,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+28 Spell Damage Vs Beasts",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -966,23 +982,23 @@
           }
         ],
         "sell_price": {
-          "value": 10445,
+          "value": 20391,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "4",
-            "copper": "45"
+            "gold": "2",
+            "silver": "3",
+            "copper": "91"
           }
         },
         "requirements": {
           "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 25,
+          "display_string": "Durability 25 / 35"
         }
       },
       {
@@ -1128,8 +1144,8 @@
           }
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 65"
+          "value": 13,
+          "display_string": "Durability 13 / 65"
         }
       },
       {
@@ -1308,8 +1324,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 40"
+          "value": 9,
+          "display_string": "Durability 9 / 40"
         }
       },
       {
@@ -1424,8 +1440,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 17,
+          "display_string": "Durability 17 / 30"
         }
       },
       {
@@ -1553,8 +1569,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 30"
+          "value": 7,
+          "display_string": "Durability 7 / 30"
         }
       },
       {
@@ -2079,26 +2095,25 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13161?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/278671?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13161
+          "id": 278671
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Trindlehaven Staff",
+        "name": "Parallax",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13161?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/278671?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13161
+          "id": 278671
         },
         "item_class": {
           "key": {
@@ -2124,21 +2139,21 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 65,
-            "max_value": 98,
-            "display_string": "65 - 98 Damage",
+            "min_value": 127,
+            "max_value": 192,
+            "display_string": "127 - 192 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2100,
-            "display_string": "Speed 2.10"
+            "value": 3200,
+            "display_string": "Speed 3.20"
           },
           "dps": {
-            "value": 38.80952,
-            "display_string": "(38.8 damage per second)"
+            "value": 49.84375,
+            "display_string": "(49.8 damage per second)"
           }
         },
         "stats": [
@@ -2163,9 +2178,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 27,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+27 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2176,13 +2191,30 @@
           },
           {
             "type": {
+              "type": "HASTE_RATING",
+              "name": "Haste"
+            },
+            "value": 20,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+20 Haste",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "MANA_REGENERATION",
               "name": "Mana Regeneration per 5 sec"
             },
-            "value": 6,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Mana Regeneration per 5 sec",
+              "display_string": "+4 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2193,23 +2225,23 @@
           }
         ],
         "sell_price": {
-          "value": 65286,
+          "value": 136526,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "6",
-            "silver": "52",
-            "copper": "86"
+            "gold": "13",
+            "silver": "65",
+            "copper": "26"
           }
         },
         "requirements": {
           "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
         "durability": {
-          "value": 99,
-          "display_string": "Durability 99 / 100"
+          "value": 94,
+          "display_string": "Durability 94 / 120"
         }
       },
       {
@@ -2328,8 +2360,8 @@
           }
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 65"
+          "value": 44,
+          "display_string": "Durability 44 / 65"
         }
       },
       {

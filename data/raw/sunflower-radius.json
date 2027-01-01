@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sunflower-radius/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798728073000,
+    "last_login_timestamp": 1798783038000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/sunflower-radius/specializations?namespace=profile-forever-us"
     },
@@ -287,8 +287,8 @@
           "item_modified_appearance_id": 163457
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 70"
+          "value": 65,
+          "display_string": "Durability 65 / 70"
         }
       },
       {
@@ -443,42 +443,29 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/15061?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/273375?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15061
+          "id": 273375
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: +5 Nature Resistance",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/18172?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Nature Mantle of the Dawn",
-              "id": 18172
-            },
-            "enchantment_id": 2486,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "SHOULDER",
           "name": "Shoulders"
         },
         "quantity": 1,
+        "context": 14,
+        "bonus_list": [
+          13899
+        ],
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Living Shoulders",
+        "name": "Premier Dreamhide Shoulders",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/15061?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/273375?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15061
+          "id": 273375
         },
         "item_class": {
           "key": {
@@ -499,13 +486,13 @@
           "name": "Shoulder"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 117,
+          "value": 127,
           "display": {
-            "display_string": "117 Armor",
+            "display_string": "127 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -517,12 +504,28 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "INTELLECT",
+              "name": "Intellect"
             },
             "value": 8,
             "display": {
-              "display_string": "+8 Stamina",
+              "display_string": "+8 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 20,
+            "display": {
+              "display_string": "+20 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -536,10 +539,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 10,
+            "value": 5,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spell Damage",
+              "display_string": "+5 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -553,26 +556,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 31,
+            "value": 15,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+31 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Nature Resistance",
+              "display_string": "+15 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -586,10 +573,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 13,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+13 Spirit",
+              "display_string": "+4 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -599,20 +586,109 @@
             }
           }
         ],
-        "sell_price": {
-          "value": 13803,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "38",
-            "copper": "3"
-          }
-        },
         "requirements": {
           "level": {
-            "value": 49,
-            "display_string": "Requires Level 49"
+            "value": 55,
+            "display_string": "Requires Level 55"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Druid",
+                "id": 11
+              }
+            ],
+            "display_string": "Classes: Druid"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/551?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Lieutenant Commander's Refuge",
+            "id": 551
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273377?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Gloves",
+                "id": 273377
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273379?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Footwraps",
+                "id": 273379
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273373?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Leggings",
+                "id": 273373
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273380?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Tunic",
+                "id": 273380
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273375?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Shoulders",
+                "id": 273375
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273374?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Headguard",
+                "id": 273374
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "(6) Set: +20 Stamina.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Lieutenant Commander's Refuge (4/6)"
         },
         "transmog": {
           "item": {
@@ -634,8 +710,8 @@
           "second_item_modified_appearance_id": 160419
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 60"
+          "value": 57,
+          "display_string": "Durability 57 / 60"
         }
       },
       {
@@ -873,8 +949,8 @@
           "item_modified_appearance_id": 158998
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 80"
+          "value": 66,
+          "display_string": "Durability 66 / 80"
         }
       },
       {
@@ -1031,16 +1107,16 @@
           "item_modified_appearance_id": 160045
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 40"
+          "value": 39,
+          "display_string": "Durability 39 / 40"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/252486?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/273373?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 252486
+          "id": 273373
         },
         "enchantments": [
           {
@@ -1064,16 +1140,20 @@
           "name": "Legs"
         },
         "quantity": 1,
+        "context": 14,
+        "bonus_list": [
+          13899
+        ],
         "quality": {
-          "type": "EPIC",
-          "name": "Epic"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Ironfeather Leggings",
+        "name": "Premier Dreamhide Leggings",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/252486?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/273373?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 252486
+          "id": 273373
         },
         "item_class": {
           "key": {
@@ -1094,13 +1174,13 @@
           "name": "Legs"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 164,
+          "value": 148,
           "display": {
-            "display_string": "164 Armor",
+            "display_string": "148 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1115,9 +1195,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 18,
+            "value": 12,
             "display": {
-              "display_string": "+18 Intellect",
+              "display_string": "+12 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1128,13 +1208,29 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 14,
+            "value": 26,
+            "display": {
+              "display_string": "+26 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+7 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1145,13 +1241,30 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
             },
-            "value": 38,
+            "value": 20,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+38 Spell Power",
+              "display_string": "+20 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 4,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+4 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1161,32 +1274,121 @@
             }
           }
         ],
-        "sell_price": {
-          "value": 33639,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "3",
-            "silver": "36",
-            "copper": "39"
-          }
-        },
         "requirements": {
           "level": {
-            "value": 56,
-            "display_string": "Requires Level 56"
+            "value": 55,
+            "display_string": "Requires Level 55"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Druid",
+                "id": 11
+              }
+            ],
+            "display_string": "Classes: Druid"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/551?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Lieutenant Commander's Refuge",
+            "id": 551
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273377?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Gloves",
+                "id": 273377
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273379?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Footwraps",
+                "id": 273379
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273373?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Leggings",
+                "id": 273373
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273380?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Tunic",
+                "id": 273380
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273375?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Shoulders",
+                "id": 273375
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273374?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Headguard",
+                "id": 273374
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "(6) Set: +20 Stamina.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Lieutenant Commander's Refuge (4/6)"
+        },
         "durability": {
-          "value": 77,
-          "display_string": "Durability 77 / 90"
+          "value": 66,
+          "display_string": "Durability 66 / 75"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/280967?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/273379?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280967
+          "id": 273379
         },
         "enchantments": [
           {
@@ -1210,17 +1412,20 @@
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
+        "bonus_list": [
+          13899
+        ],
         "quality": {
-          "type": "EPIC",
-          "name": "Epic"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Grovekeeper Boots",
+        "name": "Premier Dreamhide Footwraps",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/280967?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/273379?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 280967
+          "id": 273379
         },
         "item_class": {
           "key": {
@@ -1245,9 +1450,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 144,
+          "value": 116,
           "display": {
-            "display_string": "144 Armor",
+            "display_string": "116 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1262,9 +1467,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 24,
+            "value": 12,
             "display": {
-              "display_string": "+24 Intellect",
+              "display_string": "+12 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1278,9 +1483,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 16,
+            "value": 19,
             "display": {
-              "display_string": "+16 Stamina",
+              "display_string": "+19 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1294,10 +1499,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 10,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spell Damage",
+              "display_string": "+4 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1311,10 +1516,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 29,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+29 Spell Healing",
+              "display_string": "+11 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1325,12 +1530,13 @@
           },
           {
             "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 8,
+            "value": 4,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+8 Nature Resistance",
+              "display_string": "+4 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1340,19 +1546,10 @@
             }
           }
         ],
-        "sell_price": {
-          "value": 40457,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "4",
-            "silver": "4",
-            "copper": "57"
-          }
-        },
         "requirements": {
           "level": {
-            "value": 60,
-            "display_string": "Requires Level 60"
+            "value": 55,
+            "display_string": "Requires Level 55"
           },
           "playable_classes": {
             "links": [
@@ -1370,87 +1567,88 @@
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/2112?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/551?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Grovekeeper Raiment",
-            "id": 2112
+            "name": "Lieutenant Commander's Refuge",
+            "id": 551
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/280977?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/273377?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Grovekeeper Cover",
-                "id": 280977
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/280976?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Grovekeeper Pauldrons",
-                "id": 280976
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/280974?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Grovekeeper Chestguard",
-                "id": 280974
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/280965?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Grovekeeper Handguards",
-                "id": 280965
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/280971?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Grovekeeper Legguards",
-                "id": 280971
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/280967?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Grovekeeper Boots",
-                "id": 280967
+                "name": "Premier Dreamhide Gloves",
+                "id": 273377
               },
               "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273379?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Footwraps",
+                "id": 273379
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273373?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Leggings",
+                "id": 273373
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273380?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Tunic",
+                "id": 273380
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273375?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Shoulders",
+                "id": 273375
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273374?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Headguard",
+                "id": 273374
+              }
             }
           ],
           "effects": [
             {
-              "display_string": "(2) Set: Increases Spirit by 10.",
-              "required_count": 2
+              "display_string": "Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
+              "required_count": 2,
+              "is_active": true
             },
             {
-              "display_string": "(3) Set: Increases the range of your Rebirth spell by 15 yards and reduces its Mana cost by 50%.",
-              "required_count": 3
+              "display_string": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+              "required_count": 4,
+              "is_active": true
             },
             {
-              "display_string": "(4) Set: Increases healing done by up to 26 and damage done by up to 9 for all magical spells and effects.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: Reduces the cooldown of your Swiftmend spell by 3.0 sec.",
-              "required_count": 5
+              "display_string": "(6) Set: +20 Stamina.",
+              "required_count": 6
             }
           ],
-          "display_string": "Grovekeeper Raiment (1/6)"
+          "display_string": "Lieutenant Commander's Refuge (4/6)"
         },
         "transmog": {
           "item": {
@@ -1464,8 +1662,8 @@
           "item_modified_appearance_id": 304862
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 60"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -1763,16 +1961,16 @@
           "display_string": "Feralheart Raiment (1/8)"
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12554?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/273377?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12554
+          "id": 273377
         },
         "enchantments": [
           {
@@ -1796,17 +1994,20 @@
           "name": "Hands"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 14,
+        "bonus_list": [
+          13899
+        ],
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Hands of the Exalted Herald",
+        "name": "Premier Dreamhide Gloves",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12554?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/273377?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12554
+          "id": 273377
         },
         "item_class": {
           "key": {
@@ -1817,10 +2018,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Cloth",
-          "id": 1
+          "name": "Leather",
+          "id": 2
         },
         "inventory_type": {
           "type": "HAND",
@@ -1831,9 +2032,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 52,
+          "value": 106,
           "display": {
-            "display_string": "52 Armor",
+            "display_string": "106 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1848,9 +2049,25 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 13,
+            "value": 10,
             "display": {
-              "display_string": "+13 Intellect",
+              "display_string": "+10 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 19,
+            "display": {
+              "display_string": "+19 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1864,10 +2081,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 10,
+            "value": 4,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spell Damage",
+              "display_string": "+4 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1881,10 +2098,10 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 31,
+            "value": 11,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+31 Spell Healing",
+              "display_string": "+11 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1898,10 +2115,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 12,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spirit",
+              "display_string": "+7 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1911,35 +2128,136 @@
             }
           }
         ],
-        "sell_price": {
-          "value": 9474,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "94",
-            "copper": "74"
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/23217?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Stealth Detection 10",
+              "id": 23217
+            },
+            "description": "Equip: Increases your effective stealth detection level by 2."
           }
-        },
+        ],
         "requirements": {
           "level": {
-            "value": 54,
-            "display_string": "Requires Level 54"
+            "value": 55,
+            "display_string": "Requires Level 55"
+          },
+          "playable_classes": {
+            "links": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Druid",
+                "id": 11
+              }
+            ],
+            "display_string": "Classes: Druid"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/551?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Lieutenant Commander's Refuge",
+            "id": 551
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273377?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Gloves",
+                "id": 273377
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273379?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Footwraps",
+                "id": 273379
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273373?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Leggings",
+                "id": 273373
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273380?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Tunic",
+                "id": 273380
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273375?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Shoulders",
+                "id": 273375
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/273374?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Premier Dreamhide Headguard",
+                "id": 273374
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "(6) Set: +20 Stamina.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Lieutenant Commander's Refuge (4/6)"
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/9390?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/1506?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Revelosh's Gloves",
-            "id": 9390
+            "name": "Warped Leather Gloves",
+            "id": 1506
           },
-          "display_string": "Transmogrified to:\nRevelosh's Gloves",
-          "item_modified_appearance_id": 159320
+          "display_string": "Transmogrified to:\nWarped Leather Gloves",
+          "item_modified_appearance_id": 156348
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 30"
+          "value": 32,
+          "display_string": "Durability 32 / 35"
         }
       },
       {
@@ -2794,8 +3112,8 @@
           "item_modified_appearance_id": 160980
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -3038,87 +3356,88 @@
       {
         "item_set": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/2112?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-set/551?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Grovekeeper Raiment",
-          "id": 2112
+          "name": "Lieutenant Commander's Refuge",
+          "id": 551
         },
         "items": [
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/280977?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273377?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Grovekeeper Cover",
-              "id": 280977
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/280976?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Grovekeeper Pauldrons",
-              "id": 280976
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/280974?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Grovekeeper Chestguard",
-              "id": 280974
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/280965?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Grovekeeper Handguards",
-              "id": 280965
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/280971?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Grovekeeper Legguards",
-              "id": 280971
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/280967?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Grovekeeper Boots",
-              "id": 280967
+              "name": "Premier Dreamhide Gloves",
+              "id": 273377
             },
             "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273379?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Premier Dreamhide Footwraps",
+              "id": 273379
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273373?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Premier Dreamhide Leggings",
+              "id": 273373
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273380?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Premier Dreamhide Tunic",
+              "id": 273380
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273375?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Premier Dreamhide Shoulders",
+              "id": 273375
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273374?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Premier Dreamhide Headguard",
+              "id": 273374
+            }
           }
         ],
         "effects": [
           {
-            "display_string": "(2) Set: Increases Spirit by 10.",
-            "required_count": 2
+            "display_string": "Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
+            "required_count": 2,
+            "is_active": true
           },
           {
-            "display_string": "(3) Set: Increases the range of your Rebirth spell by 15 yards and reduces its Mana cost by 50%.",
-            "required_count": 3
+            "display_string": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+            "required_count": 4,
+            "is_active": true
           },
           {
-            "display_string": "(4) Set: Increases healing done by up to 26 and damage done by up to 9 for all magical spells and effects.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Reduces the cooldown of your Swiftmend spell by 3.0 sec.",
-            "required_count": 5
+            "display_string": "(6) Set: +20 Stamina.",
+            "required_count": 6
           }
         ],
-        "display_string": "Grovekeeper Raiment (1/6)"
+        "display_string": "Lieutenant Commander's Refuge (4/6)"
       },
       {
         "item_set": {

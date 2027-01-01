@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798767996000,
+    "last_login_timestamp": 1798776917000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/castl-es/specializations?namespace=profile-forever-us"
     },
@@ -803,8 +803,8 @@
           "second_item_modified_appearance_id": 164840
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 60"
+          "value": 28,
+          "display_string": "Durability 28 / 60"
         }
       },
       {
@@ -1181,8 +1181,8 @@
           "item_modified_appearance_id": 164841
         },
         "durability": {
-          "value": 71,
-          "display_string": "Durability 71 / 120"
+          "value": 67,
+          "display_string": "Durability 67 / 120"
         }
       },
       {
@@ -1529,8 +1529,8 @@
           "item_modified_appearance_id": 164839
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 75"
+          "value": 33,
+          "display_string": "Durability 33 / 75"
         }
       },
       {
@@ -1821,8 +1821,8 @@
           "item_modified_appearance_id": 164835
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 60"
+          "value": 36,
+          "display_string": "Durability 36 / 60"
         }
       },
       {
@@ -2118,8 +2118,8 @@
           "item_modified_appearance_id": 164836
         },
         "durability": {
-          "value": 17,
-          "display_string": "Durability 17 / 35"
+          "value": 14,
+          "display_string": "Durability 14 / 35"
         }
       },
       {
@@ -2314,8 +2314,8 @@
           "item_modified_appearance_id": 164838
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 35"
+          "value": 22,
+          "display_string": "Durability 22 / 35"
         }
       },
       {
@@ -2663,26 +2663,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/280032?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 280032
         },
         "slot": {
           "type": "TRINKET_2",
           "name": "Trinket 2"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Seal of the Dawn",
+        "name": "Bolt's Charged Eyeball",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13209?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280032?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13209
+          "id": 280032
         },
         "item_class": {
           "key": {
@@ -2706,19 +2706,34 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23930?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1311505?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Seal of the Dawn",
-              "id": 23930
+              "name": "Grounded Electroshocks",
+              "id": 1311505
             },
-            "description": "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+            "description": "Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs."
           }
         ],
+        "sell_price": {
+          "value": 23707,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "37",
+            "copper": "7"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -3057,8 +3072,8 @@
           "item_modified_appearance_id": 163421
         },
         "durability": {
-          "value": 51,
-          "display_string": "Durability 51 / 90"
+          "value": 48,
+          "display_string": "Durability 48 / 90"
         }
       },
       {
@@ -3245,8 +3260,8 @@
           "item_modified_appearance_id": 163421
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 90"
+          "value": 25,
+          "display_string": "Durability 25 / 90"
         }
       },
       {

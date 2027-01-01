@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798773408000,
+    "last_login_timestamp": 1798788664000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/tru-collins/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -637,8 +637,8 @@
           "display_string": "Vestments of the Devout (1/8)"
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -897,8 +897,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1043,8 +1043,8 @@
           }
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1580,8 +1580,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1821,9 +1821,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10455?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13171?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10455
+          "id": 13171
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1835,12 +1835,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Chained Essence of Eranikus",
+        "name": "Smokey's Lighter",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10455?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13171?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10455
+          "id": 13171
         },
         "item_class": {
           "key": {
@@ -1864,26 +1864,25 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/12766?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/17283?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Cloud of Chained Essence",
-              "id": 12766
+              "name": "Smokey's Lighter",
+              "id": 17283
             },
-            "description": "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)"
+            "description": "Use: Flick the lighter, dealing 210 Fire damage to all enemies in a cone in front of you. Deals 2 times as much damage to Plants. (1 Min 30 Sec Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 16580,
+          "value": 17409,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "65",
-            "copper": "80"
+            "silver": "74",
+            "copper": "9"
           }
         },
         "is_subclass_hidden": true
@@ -1980,26 +1979,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12465?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/275711?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12465
+          "id": 275711
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Nightfall Drape",
+        "name": "Chimaera Wing Cape",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12465?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/275711?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12465
+          "id": 275711
         },
         "item_class": {
           "key": {
@@ -2024,9 +2023,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 38,
+          "value": 43,
           "display": {
-            "display_string": "38 Armor",
+            "display_string": "43 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2041,9 +2040,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 14,
+            "value": 10,
             "display": {
-              "display_string": "+14 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2054,13 +2053,46 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
             },
-            "value": 9,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+9 Spell Power",
+              "display_string": "+8 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 22,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+22 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Nature Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2071,18 +2103,12 @@
           }
         ],
         "sell_price": {
-          "value": 10114,
+          "value": 14897,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "1",
-            "copper": "14"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 48,
-            "display_string": "Requires Level 48"
+            "silver": "48",
+            "copper": "97"
           }
         },
         "is_subclass_hidden": true

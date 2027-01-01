@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798733347000,
+    "last_login_timestamp": 1798783791000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/specializations?namespace=profile-forever-us"
     },
@@ -80,11 +80,11 @@
     },
     "active_title": {
       "key": {
-        "href": "https://us.api.blizzard.com/data/wow/title/35?namespace=static-1.60.1_70399-forever-us"
+        "href": "https://us.api.blizzard.com/data/wow/title/15?namespace=static-1.60.1_70399-forever-us"
       },
-      "name": "Knight-Captain",
-      "id": 35,
-      "display_string": "Knight-Captain {name}"
+      "name": "Knight-Champion",
+      "id": 15,
+      "display_string": "Knight-Champion {name}"
     },
     "reputations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/grimvalor-oathbreaker/reputations?namespace=profile-forever-us"
@@ -771,15 +771,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Spell Power +5 and Armor +32",
+            "display_string": "Enchanted: All Stats +3",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/252462?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/273540?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mystic Thick Armor Kit",
-              "id": 252462
+              "name": "Enchant Chest - Stats",
+              "id": 273540
             },
-            "enchantment_id": 8489,
+            "enchantment_id": 928,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -3045,9 +3045,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19323?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/278661?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19323
+          "id": 278661
         },
         "enchantments": [
           {
@@ -3071,17 +3071,16 @@
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 14,
         "quality": {
           "type": "EPIC",
           "name": "Epic"
         },
-        "name": "The Unstoppable Force",
+        "name": "Hexcalibur",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19323?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/278661?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19323
+          "id": 278661
         },
         "item_class": {
           "key": {
@@ -3092,10 +3091,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/5?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/8?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mace",
-          "id": 5
+          "name": "Sword",
+          "id": 8
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -3105,35 +3104,50 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
         "weapon": {
           "damage": {
-            "min_value": 152,
-            "max_value": 255,
-            "display_string": "152 - 255 Damage",
+            "min_value": 182,
+            "max_value": 274,
+            "display_string": "182 - 274 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3600,
-            "display_string": "Speed 3.60"
+            "value": 3400,
+            "display_string": "Speed 3.40"
           },
           "dps": {
-            "value": 56.527775,
-            "display_string": "(56.5 damage per second)"
+            "value": 67.05882,
+            "display_string": "(67.1 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 16,
+            "display": {
+              "display_string": "+16 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 18,
+            "value": 28,
             "display": {
-              "display_string": "+18 Strength",
+              "display_string": "+28 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -3147,9 +3161,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 17,
+            "value": 20,
             "display": {
-              "display_string": "+17 Stamina",
+              "display_string": "+20 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -3160,13 +3174,13 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "BONUS_STAT_HOLY_DAMAGE_DONE",
+              "name": "Holy Damage"
             },
-            "value": 28,
+            "value": 13,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+28 Critical Strike",
+              "display_string": "+13 Holy Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -3180,29 +3194,30 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/23454?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1308843?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Stun",
-              "id": 23454
+              "name": "Hexcalibur",
+              "id": 1308843
             },
-            "description": "Chance on hit: Stuns target for 1 sec."
+            "description": "Chance on hit: Increases damage and healing done by magical spells and effects by up to 50 for 10 sec."
           }
         ],
         "sell_price": {
-          "value": 312980,
+          "value": 141509,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "31",
-            "silver": "29",
-            "copper": "80"
+            "gold": "14",
+            "silver": "15",
+            "copper": "9"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
+        "description": "The bearer heard destiny. Others heard madness.",
         "transmog": {
           "item": {
             "key": {
