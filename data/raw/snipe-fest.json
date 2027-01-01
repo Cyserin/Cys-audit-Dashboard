@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798758327000,
+    "last_login_timestamp": 1798773715000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -2530,6 +2530,38 @@
           },
           "id": 279910
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Agility +25",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273589?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant 2H Weapon - Agility",
+              "id": 273589
+            },
+            "enchantment_id": 2646,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          },
+          {
+            "display_string": "Lesser Mana Oil",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/20747?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Lesser Mana Oil",
+              "id": 20747
+            },
+            "enchantment_id": 2625,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
