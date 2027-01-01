@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798729469000,
+    "last_login_timestamp": 1798744495000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 58,
+          "display_string": "Durability 58 / 60"
         }
       },
       {
@@ -672,8 +672,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 79,
+          "display_string": "Durability 79 / 80"
         }
       },
       {
@@ -1016,8 +1016,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 115,
-          "display_string": "Durability 115 / 115"
+          "value": 109,
+          "display_string": "Durability 109 / 115"
         }
       },
       {
@@ -1312,8 +1312,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 44,
+          "display_string": "Durability 44 / 45"
         }
       },
       {
@@ -1591,8 +1591,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 92,
+          "display_string": "Durability 92 / 100"
         }
       },
       {
@@ -1887,8 +1887,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 70,
+          "display_string": "Durability 70 / 75"
         }
       },
       {
@@ -2183,8 +2183,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 44,
+          "display_string": "Durability 44 / 45"
         }
       },
       {
@@ -2490,8 +2490,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 53,
+          "display_string": "Durability 53 / 55"
         }
       },
       {
@@ -2735,9 +2735,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/19812?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 19812
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2749,12 +2749,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blackhand's Breadth",
+        "name": "Rune of the Dawn",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/19812?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13965
+          "id": 19812
         },
         "item_class": {
           "key": {
@@ -2778,38 +2778,19 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique-Equipped",
+        "limit_category": "Unique-Equipped: Trinket of the Dawn (1)",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/24198?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Increased Critical 1 - Melee and Ranged",
-              "id": 1318954
+              "name": "Rune of the Dawn",
+              "id": 24198
             },
-            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
-          },
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Blackhand's Breadth",
-              "id": 1318944
-            },
-            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+            "description": "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
           }
         ],
-        "sell_price": {
-          "value": 23033,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "2",
-            "silver": "30",
-            "copper": "33"
-          }
-        },
         "is_subclass_hidden": true
       },
       {
@@ -3182,8 +3163,8 @@
           "item_modified_appearance_id": 160972
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 97,
+          "display_string": "Durability 97 / 100"
         }
       },
       {

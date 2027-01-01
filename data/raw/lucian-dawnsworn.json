@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798695623000,
+    "last_login_timestamp": 1798763740000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/specializations?namespace=profile-forever-us"
     },
@@ -80,11 +80,11 @@
     },
     "active_title": {
       "key": {
-        "href": "https://us.api.blizzard.com/data/wow/title/13?namespace=static-1.60.1_70399-forever-us"
+        "href": "https://us.api.blizzard.com/data/wow/title/14?namespace=static-1.60.1_70399-forever-us"
       },
-      "name": "Knight",
-      "id": 13,
-      "display_string": "Knight {name}"
+      "name": "Knight-Lieutenant",
+      "id": 14,
+      "display_string": "Knight-Lieutenant {name}"
     },
     "reputations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/lucian-dawnsworn/reputations?namespace=profile-forever-us"
@@ -425,8 +425,8 @@
           "item_modified_appearance_id": 159468
         },
         "durability": {
-          "value": 98,
-          "display_string": "Durability 98 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -792,8 +792,7 @@
                 },
                 "name": "Premier Luminous Leggings",
                 "id": 272853
-              },
-              "is_equipped": true
+              }
             },
             {
               "item": {
@@ -839,7 +838,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lieutenant Commander's Aegis (3/6)"
+          "display_string": "Lieutenant Commander's Aegis (2/6)"
         },
         "transmog": {
           "item": {
@@ -1100,8 +1099,8 @@
           "item_modified_appearance_id": 162313
         },
         "durability": {
-          "value": 129,
-          "display_string": "Durability 129 / 135"
+          "value": 135,
+          "display_string": "Durability 135 / 135"
         }
       },
       {
@@ -1406,36 +1405,50 @@
           "item_modified_appearance_id": 223461
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/272853?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18386?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272853
+          "id": 18386
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Spell Power +5 and Armor +32",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252462?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mystic Thick Armor Kit",
+              "id": 252462
+            },
+            "enchantment_id": 8489,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "LEGS",
           "name": "Legs"
         },
         "quantity": 1,
-        "context": 14,
-        "bonus_list": [
-          13899
-        ],
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Premier Luminous Leggings",
+        "name": "Padre's Trousers",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/272853?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18386?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 272853
+          "id": 18386
         },
         "item_class": {
           "key": {
@@ -1446,10 +1459,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Plate",
-          "id": 4
+          "name": "Cloth",
+          "id": 1
         },
         "inventory_type": {
           "type": "LEGS",
@@ -1460,9 +1473,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 548,
+          "value": 76,
           "display": {
-            "display_string": "548 Armor",
+            "display_string": "76 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1477,25 +1490,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 14,
+            "value": 20,
             "display": {
-              "display_string": "+14 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 25,
-            "display": {
-              "display_string": "+25 Stamina",
+              "display_string": "+20 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1509,10 +1506,10 @@
               "type": "SPELL_DAMAGE_DONE",
               "name": "Spell Damage"
             },
-            "value": 7,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Spell Damage",
+              "display_string": "+12 Spell Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1526,10 +1523,27 @@
               "type": "SPELL_HEALING_DONE",
               "name": "Spell Healing"
             },
-            "value": 22,
+            "value": 37,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+22 Spell Healing",
+              "display_string": "+37 Spell Healing",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
+            },
+            "value": 7,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+7 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1539,122 +1553,35 @@
             }
           }
         ],
-        "requirements": {
-          "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
-          },
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Paladin",
-                "id": 2
-              }
-            ],
-            "display_string": "Classes: Paladin"
+        "sell_price": {
+          "value": 20891,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "2",
+            "silver": "8",
+            "copper": "91"
           }
         },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/401?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Lieutenant Commander's Aegis",
-            "id": 401
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/273363?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Luminous Gauntlets",
-                "id": 273363
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/273365?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Luminous Sabatons",
-                "id": 273365
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272853?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Luminous Leggings",
-                "id": 272853
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272852?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Luminous Breastplate",
-                "id": 272852
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272855?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Luminous Shoulders",
-                "id": 272855
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/272854?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Premier Luminous Headguard",
-                "id": 272854
-              }
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "Set: Increases healing done by up to 44 and damage done by up to 15 for all magical spells and effects.",
-              "required_count": 2,
-              "is_active": true
-            },
-            {
-              "display_string": "(4) Set: Reduces the cooldown of your Hammer of Justice by 10 sec.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(6) Set: +20 Stamina.",
-              "required_count": 6
-            }
-          ],
-          "display_string": "Lieutenant Commander's Aegis (3/6)"
+        "requirements": {
+          "level": {
+            "value": 56,
+            "display_string": "Requires Level 56"
+          }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/272853?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/270090?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Premier Luminous Leggings",
-            "id": 272853
+            "name": "Beggar's Leggings",
+            "id": 270090
           },
-          "display_string": "Transmogrified to:\nPremier Luminous Leggings",
-          "item_modified_appearance_id": 308361
+          "display_string": "Transmogrified to:\nBeggar's Leggings",
+          "item_modified_appearance_id": 304932
         },
         "durability": {
-          "value": 94,
-          "display_string": "Durability 94 / 100"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1829,8 +1756,8 @@
           "item_modified_appearance_id": 163026
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -2019,8 +1946,8 @@
           "item_modified_appearance_id": 104604
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -2234,8 +2161,7 @@
                 },
                 "name": "Premier Luminous Leggings",
                 "id": 272853
-              },
-              "is_equipped": true
+              }
             },
             {
               "item": {
@@ -2281,7 +2207,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Lieutenant Commander's Aegis (3/6)"
+          "display_string": "Lieutenant Commander's Aegis (2/6)"
         },
         "transmog": {
           "item": {
@@ -2295,8 +2221,8 @@
           "item_modified_appearance_id": 308489
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -2576,26 +2502,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/20512?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/11832?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20512
+          "id": 11832
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Sanctified Orb",
+        "name": "Burst of Knowledge",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/20512?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11832?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 20512
+          "id": 11832
         },
         "item_class": {
           "key": {
@@ -2619,17 +2545,17 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
+        "unique_equipped": "Unique-Equipped",
         "stats": [
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "MANA_REGENERATION",
+              "name": "Mana Regeneration per 5 sec"
             },
-            "value": 15,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+15 Spell Power",
+              "display_string": "+8 Mana Regeneration per 5 sec",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2643,35 +2569,27 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24865?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/15646?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Sanctified Orb",
-              "id": 24865
+              "name": "Burst of Knowledge",
+              "id": 15646
             },
-            "description": "Use: Restores 319 to 361 Mana. This effect is doubled in Wasteland and Haunted areas. (5 Min Cooldown)"
+            "description": "Use: Reduces the Mana cost of all spells by 150 for 10 sec. (6 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 12722,
+          "value": 18047,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "27",
-            "copper": "22"
+            "silver": "80",
+            "copper": "47"
           }
         },
         "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Paladin",
-                "id": 2
-              }
-            ],
-            "display_string": "Classes: Paladin"
+          "level": {
+            "value": 53,
+            "display_string": "Requires Level 53"
           }
         },
         "is_subclass_hidden": true
@@ -3120,8 +3038,8 @@
           "item_modified_appearance_id": 160907
         },
         "durability": {
-          "value": 89,
-          "display_string": "Durability 89 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -3682,8 +3600,7 @@
               },
               "name": "Premier Luminous Leggings",
               "id": 272853
-            },
-            "is_equipped": true
+            }
           },
           {
             "item": {
@@ -3729,7 +3646,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Lieutenant Commander's Aegis (3/6)"
+        "display_string": "Lieutenant Commander's Aegis (2/6)"
       }
     ]
   }
