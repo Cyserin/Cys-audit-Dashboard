@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798813758000,
+    "last_login_timestamp": 1798855288000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/keldric-emberforge/specializations?namespace=profile-forever-us"
     },
@@ -124,6 +124,23 @@
           },
           "id": 252605
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Haste +1%",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/18329?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcanum of Rapidity",
+              "id": 18329
+            },
+            "enchantment_id": 2543,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "HEAD",
           "name": "Head"
@@ -252,8 +269,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 85"
+          "value": 85,
+          "display_string": "Durability 85 / 85"
         }
       },
       {
@@ -367,25 +384,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/15049?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16669?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15049
+          "id": 16669
         },
         "slot": {
           "type": "SHOULDER",
           "name": "Shoulders"
         },
         "quantity": 1,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Blue Dragonscale Shoulders",
+        "name": "Pauldrons of Elements",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/15049?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16669?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15049
+          "id": 16669
         },
         "item_class": {
           "key": {
@@ -406,13 +424,13 @@
           "name": "Shoulder"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 262,
+          "value": 266,
           "display": {
-            "display_string": "262 Armor",
+            "display_string": "266 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -427,9 +445,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 21,
+            "value": 15,
             "display": {
-              "display_string": "+21 Intellect",
+              "display_string": "+15 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -440,13 +458,45 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 6,
+            "value": 5,
+            "display": {
+              "display_string": "+5 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 14,
+            "display": {
+              "display_string": "+14 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_PENETRATION",
+              "name": "Spell Piercing"
+            },
+            "value": 2,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Spell Power",
+              "display_string": "+2 Spell Piercing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -457,12 +507,13 @@
           },
           {
             "type": {
-              "type": "ARCANE_RESISTANCE",
-              "name": "Arcane Resistance"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
             "value": 6,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+6 Arcane Resistance",
+              "display_string": "+6 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -473,75 +524,132 @@
           }
         ],
         "sell_price": {
-          "value": 20543,
+          "value": 22483,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "5",
-            "copper": "43"
+            "silver": "24",
+            "copper": "83"
           }
         },
         "requirements": {
           "level": {
-            "value": 54,
-            "display_string": "Requires Level 54"
+            "value": 55,
+            "display_string": "Requires Level 55"
           }
         },
         "set": {
           "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/491?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/187?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Blue Dragon Mail",
-            "id": 491
+            "name": "The Elements",
+            "id": 187
           },
           "items": [
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/15048?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/16673?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Blue Dragonscale Breastplate",
-                "id": 15048
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/20295?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Blue Dragonscale Leggings",
-                "id": 20295
+                "name": "Cord of Elements",
+                "id": 16673
               }
             },
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/15049?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/16670?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Blue Dragonscale Shoulders",
-                "id": 15049
+                "name": "Boots of Elements",
+                "id": 16670
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16671?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bindings of Elements",
+                "id": 16671
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16667?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Coif of Elements",
+                "id": 16667
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16672?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Gauntlets of Elements",
+                "id": 16672
               },
               "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16668?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Kilt of Elements",
+                "id": 16668
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16669?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Pauldrons of Elements",
+                "id": 16669
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16666?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Vest of Elements",
+                "id": 16666
+              }
             }
           ],
           "effects": [
             {
-              "display_string": "Set: +4 All Resistances.",
+              "display_string": "Set: +8 All Resistances.",
               "required_count": 2,
               "is_active": true
             },
             {
-              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 28.",
+              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
               "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "required_count": 6
             }
           ],
-          "display_string": "Blue Dragon Mail (2/3)"
+          "display_string": "The Elements (2/8)"
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -776,26 +884,24 @@
                 },
                 "name": "Blue Dragonscale Shoulders",
                 "id": 15049
-              },
-              "is_equipped": true
+              }
             }
           ],
           "effects": [
             {
-              "display_string": "Set: +4 All Resistances.",
-              "required_count": 2,
-              "is_active": true
+              "display_string": "(2) Set: +4 All Resistances.",
+              "required_count": 2
             },
             {
               "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 28.",
               "required_count": 3
             }
           ],
-          "display_string": "Blue Dragon Mail (2/3)"
+          "display_string": "Blue Dragon Mail (1/3)"
         },
         "durability": {
-          "value": 77,
-          "display_string": "Durability 77 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
@@ -955,8 +1061,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -966,6 +1072,23 @@
           },
           "id": 252486
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Haste +1%",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/18329?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Arcanum of Rapidity",
+              "id": 18329
+            },
+            "enchantment_id": 2543,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "LEGS",
           "name": "Legs"
@@ -1084,8 +1207,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -1247,8 +1370,8 @@
           }
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1425,8 +1548,8 @@
           }
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1658,7 +1781,8 @@
                 },
                 "name": "Pauldrons of Elements",
                 "id": 16669
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1672,8 +1796,9 @@
           ],
           "effects": [
             {
-              "display_string": "(2) Set: +8 All Resistances.",
-              "required_count": 2
+              "display_string": "Set: +8 All Resistances.",
+              "required_count": 2,
+              "is_active": true
             },
             {
               "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
@@ -1692,11 +1817,11 @@
               "required_count": 6
             }
           ],
-          "display_string": "The Elements (1/8)"
+          "display_string": "The Elements (2/8)"
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1950,9 +2075,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17759?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 17759
         },
         "slot": {
           "type": "TRINKET_1",
@@ -1961,15 +2086,15 @@
         "quantity": 1,
         "context": 11,
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Argent Dawn Commission",
+        "name": "Mark of Resolution",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12846?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17759?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12846
+          "id": 17759
         },
         "item_class": {
           "key": {
@@ -1993,8 +2118,38 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "description": "Equipping this badge is an indication of service to the Argent Dawn.",
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/21958?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Stout Heart",
+              "id": 21958
+            },
+            "description": "Equip: Reduces the hit chance of Stun and Fear effects against you by 1%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/21956?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Physical Protection",
+              "id": 21956
+            },
+            "description": "Use: Absorbs 546 to 1,014 Physical damage.  Lasts 10 sec. (5 Min Cooldown)"
+          }
+        ],
+        "sell_price": {
+          "value": 16580,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "65",
+            "copper": "80"
+          }
+        },
         "is_subclass_hidden": true
       },
       {
@@ -2313,33 +2468,33 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/263412?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/272432?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 263412
+          "id": 272432
         },
         "slot": {
           "type": "RANGED",
           "name": "Ranged"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 14,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Totem of Charged Flames",
+        "name": "Totem of the Maelstrom",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/263412?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/272432?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 263412
+          "id": 272432
         },
         "item_class": {
           "key": {
@@ -2367,35 +2522,27 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1270478?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1291078?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Flame Charged",
-              "id": 1270478
+              "name": "Lightning Bolt Can Activate Maelstrom Weapon",
+              "id": 1291078
             },
-            "description": "Equip: Reduces the mana cost of Flame Shock and Lightning Bolt by 5 Mana."
+            "description": "Equip: Your Lightning Bolt ability can now also trigger the Maelstrom Weapon talent, but with a 50% reduced chance."
           }
         ],
         "sell_price": {
-          "value": 69,
+          "value": 13067,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "0",
-            "copper": "69"
+            "gold": "1",
+            "silver": "30",
+            "copper": "67"
           }
         },
         "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/7?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Shaman",
-                "id": 7
-              }
-            ],
-            "display_string": "Classes: Shaman"
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         }
       },
@@ -2493,22 +2640,20 @@
               },
               "name": "Blue Dragonscale Shoulders",
               "id": 15049
-            },
-            "is_equipped": true
+            }
           }
         ],
         "effects": [
           {
-            "display_string": "Set: +4 All Resistances.",
-            "required_count": 2,
-            "is_active": true
+            "display_string": "(2) Set: +4 All Resistances.",
+            "required_count": 2
           },
           {
             "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 28.",
             "required_count": 3
           }
         ],
-        "display_string": "Blue Dragon Mail (2/3)"
+        "display_string": "Blue Dragon Mail (1/3)"
       },
       {
         "item_set": {
@@ -2581,7 +2726,8 @@
               },
               "name": "Pauldrons of Elements",
               "id": 16669
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2595,8 +2741,9 @@
         ],
         "effects": [
           {
-            "display_string": "(2) Set: +8 All Resistances.",
-            "required_count": 2
+            "display_string": "Set: +8 All Resistances.",
+            "required_count": 2,
+            "is_active": true
           },
           {
             "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
@@ -2615,7 +2762,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "The Elements (1/8)"
+        "display_string": "The Elements (2/8)"
       }
     ]
   }

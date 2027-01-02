@@ -62,7 +62,7 @@
     "hunter_pets": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/hunter-pets?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798825580000,
+    "last_login_timestamp": 1798857768000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/snipe-fest/specializations?namespace=profile-forever-us"
     },
@@ -394,9 +394,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13358?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/18686?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13358
+          "id": 18686
         },
         "slot": {
           "type": "SHOULDER",
@@ -408,12 +408,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Wyrmtongue Shoulders",
+        "name": "Bone Golem Shoulders",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13358?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/18686?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13358
+          "id": 18686
         },
         "item_class": {
           "key": {
@@ -424,10 +424,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Mail",
+          "id": 3
         },
         "inventory_type": {
           "type": "SHOULDER",
@@ -438,9 +438,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 132,
+          "value": 274,
           "display": {
-            "display_string": "132 Armor",
+            "display_string": "274 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -452,12 +452,28 @@
         "stats": [
           {
             "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 12,
+            "display": {
+              "display_string": "+12 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 23,
+            "value": 19,
             "display": {
-              "display_string": "+23 Agility",
+              "display_string": "+19 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -471,9 +487,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 10,
+            "value": 9,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -484,23 +500,42 @@
           }
         ],
         "sell_price": {
-          "value": 21651,
+          "value": 24788,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "2",
-            "silver": "16",
-            "copper": "51"
+            "silver": "47",
+            "copper": "88"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 57,
+            "display_string": "Requires Level 57"
           }
         },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271754?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Pauldrons",
+            "id": 271754
+          },
+          "display_string": "Transmogrified to:\nShen'dorei Skyseer's Pauldrons\nShen'dorei Skyseer's Pauldrons",
+          "item_modified_appearance_id": 307683,
+          "second_item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/271754?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Shen'dorei Skyseer's Pauldrons",
+            "id": 271754
+          },
+          "second_item_modified_appearance_id": 307683
+        },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -2058,9 +2093,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/19992?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19992
+          "id": 13965
         },
         "slot": {
           "type": "TRINKET_1",
@@ -2072,12 +2107,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Devilsaur Tooth",
+        "name": "Blackhand's Breadth",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/19992?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13965?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 19992
+          "id": 13965
         },
         "item_class": {
           "key": {
@@ -2101,58 +2136,36 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "unique_equipped": "Unique",
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
+        "unique_equipped": "Unique-Equipped",
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/24353?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318954?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Devilsaur Tooth",
-              "id": 24353
+              "name": "Increased Critical 1 - Melee and Ranged",
+              "id": 1318954
             },
-            "description": "Use: Reduces the Mana cost of your next Revive Pet cast within 30 sec by 100%. (10 Min Cooldown)"
+            "description": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%."
+          },
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1318944?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Blackhand's Breadth",
+              "id": 1318944
+            },
+            "description": "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 12722,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "27",
-            "copper": "22"
-          }
-        },
-        "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Hunter",
-                "id": 3
-              }
-            ],
-            "display_string": "Classes: Hunter"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
           }
         },
         "is_subclass_hidden": true
@@ -2544,21 +2557,6 @@
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
-            }
-          },
-          {
-            "display_string": "Lesser Mana Oil",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/20747?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lesser Mana Oil",
-              "id": 20747
-            },
-            "enchantment_id": 2625,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
             }
           }
         ],

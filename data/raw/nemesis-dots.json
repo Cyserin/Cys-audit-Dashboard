@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798585152000,
+    "last_login_timestamp": 1798856308000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/nemesis-dots/specializations?namespace=profile-forever-us"
     },
@@ -521,16 +521,16 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 47,
+          "display_string": "Durability 47 / 50"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11924?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11924
+          "id": 16688
         },
         "slot": {
           "type": "CHEST",
@@ -542,12 +542,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Robes of the Royal Crown",
+        "name": "Magister's Robes",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11924?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16688?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11924
+          "id": 16688
         },
         "item_class": {
           "key": {
@@ -572,9 +572,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 85,
+          "value": 89,
           "display": {
-            "display_string": "85 Armor",
+            "display_string": "89 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -589,9 +589,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 12,
+            "value": 28,
             "display": {
-              "display_string": "+12 Intellect",
+              "display_string": "+28 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -605,9 +605,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 19,
+            "value": 9,
             "display": {
-              "display_string": "+19 Stamina",
+              "display_string": "+9 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -621,27 +621,10 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 18,
+            "value": 12,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+18 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_PENETRATION",
-              "name": "Spell Piercing"
-            },
-            "value": 2,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+2 Spell Piercing",
+              "display_string": "+12 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -655,10 +638,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 10,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spirit",
+              "display_string": "+8 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -669,23 +652,130 @@
           }
         ],
         "sell_price": {
-          "value": 19896,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "98",
-            "copper": "96"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
           }
         },
         "requirements": {
           "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
+            "value": 58,
+            "display_string": "Requires Level 58"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Magister's Regalia",
+            "id": 181
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magister's Belt",
+                "id": 16685
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magister's Bindings",
+                "id": 16683
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magister's Crown",
+                "id": 16686
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magister's Gloves",
+                "id": 16684
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magister's Leggings",
+                "id": 16687
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magister's Mantle",
+                "id": 16689
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magister's Robes",
+                "id": 16688
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Magister's Boots",
+                "id": 16682
+              }
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "(2) Set: +8 All Resistances.",
+              "required_count": 2
+            },
+            {
+              "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Magister's Regalia (1/8)"
+        },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 74,
+          "display_string": "Durability 74 / 80"
         }
       },
       {
@@ -958,16 +1048,16 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22342?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12965
+          "id": 22342
         },
         "slot": {
           "type": "LEGS",
@@ -979,12 +1069,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Spiritshroud Leggings",
+        "name": "Leggings of Torment",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22342?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12965
+          "id": 22342
         },
         "item_class": {
           "key": {
@@ -1042,9 +1132,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 13,
+            "value": 16,
             "display": {
-              "display_string": "+13 Stamina",
+              "display_string": "+16 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1055,30 +1145,13 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "BONUS_STAT_SHADOW_DAMAGE_DONE",
+              "name": "Shadow Damage"
             },
-            "value": 19,
+            "value": 34,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+19 Spell Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 16,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+16 Spirit",
+              "display_string": "+34 Shadow Damage",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1104,8 +1177,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 62,
+          "display_string": "Durability 62 / 65"
         }
       },
       {
@@ -1267,8 +1340,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 38,
+          "display_string": "Durability 38 / 40"
         }
       },
       {
@@ -1524,8 +1597,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 29,
+          "display_string": "Durability 29 / 30"
         }
       },
       {
@@ -1781,8 +1854,8 @@
           "display_string": "Dreadmist Raiment (3/8)"
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 27,
+          "display_string": "Durability 27 / 30"
         }
       },
       {
@@ -2523,26 +2596,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/275630?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/22253?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275630
+          "id": 22253
         },
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Depleted Eye of Influence",
+        "name": "Tome of the Lost",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/275630?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/22253?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275630
+          "id": 22253
         },
         "item_class": {
           "key": {
@@ -2569,13 +2642,45 @@
         "stats": [
           {
             "type": {
+              "type": "INTELLECT",
+              "name": "Intellect"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Intellect",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 12,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spell Power",
+              "display_string": "+18 Spell Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2585,27 +2690,22 @@
             }
           }
         ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1297085?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Eye of Influence",
-              "id": 1297085
-            },
-            "description": "Equip: Chance on harmful spell cast to reduce target's attack power by 60 for 30 sec.\r\n"
-          }
-        ],
         "sell_price": {
-          "value": 15359,
+          "value": 23033,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "53",
-            "copper": "59"
+            "gold": "2",
+            "silver": "30",
+            "copper": "33"
           }
         },
+        "requirements": {
+          "level": {
+            "value": 58,
+            "display_string": "Requires Level 58"
+          }
+        },
+        "description": "The title reads \"The Brode to Nowhere\"",
         "is_subclass_hidden": true
       },
       {
@@ -2840,6 +2940,113 @@
           }
         ],
         "display_string": "Dreadmist Raiment (3/8)"
+      },
+      {
+        "item_set": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-set/181?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Magister's Regalia",
+          "id": 181
+        },
+        "items": [
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16685?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Belt",
+              "id": 16685
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16683?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Bindings",
+              "id": 16683
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16686?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Crown",
+              "id": 16686
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16684?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Gloves",
+              "id": 16684
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16687?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Leggings",
+              "id": 16687
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16689?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Mantle",
+              "id": 16689
+            }
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16688?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Robes",
+              "id": 16688
+            },
+            "is_equipped": true
+          },
+          {
+            "item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/16682?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Magister's Boots",
+              "id": 16682
+            }
+          }
+        ],
+        "effects": [
+          {
+            "display_string": "(2) Set: +8 All Resistances.",
+            "required_count": 2
+          },
+          {
+            "display_string": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+            "required_count": 3
+          },
+          {
+            "display_string": "(4) Set: When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec.",
+            "required_count": 4
+          },
+          {
+            "display_string": "(5) Set: Your spellcasts have a 5% chance to energize you for 200 mana.",
+            "required_count": 5
+          },
+          {
+            "display_string": "(6) Set: Restores 8 mana per 5 sec.",
+            "required_count": 6
+          }
+        ],
+        "display_string": "Magister's Regalia (1/8)"
       }
     ]
   }

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798776275000,
+    "last_login_timestamp": 1798864251000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/crunchy-cake/specializations?namespace=profile-forever-us"
     },
@@ -376,33 +376,33 @@
           "display_string": "Raiments of Conviction (1/6)"
         },
         "durability": {
-          "value": 15,
-          "display_string": "Durability 15 / 60"
+          "value": 51,
+          "display_string": "Durability 51 / 60"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/7673?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/12929?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 7673
+          "id": 12929
         },
         "slot": {
           "type": "NECK",
           "name": "Neck"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Talvash's Enhancing Necklace",
+        "name": "Emberfury Talisman",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/7673?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/12929?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 7673
+          "id": 12929
         },
         "item_class": {
           "key": {
@@ -429,12 +429,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 1,
+            "value": 8,
             "display": {
-              "display_string": "+1 Intellect",
+              "display_string": "+8 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -445,16 +445,17 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 10,
+            "value": 14,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+14 Critical Strike",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
@@ -464,10 +465,26 @@
               "type": "SPELL_POWER",
               "name": "Spell Power"
             },
-            "value": 12,
+            "value": 6,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+12 Spell Power",
+              "display_string": "+6 Spell Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "FIRE_RESISTANCE",
+              "name": "Fire Resistance"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Fire Resistance",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -478,12 +495,18 @@
           }
         ],
         "sell_price": {
-          "value": 8399,
+          "value": 20891,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "83",
-            "copper": "99"
+            "gold": "2",
+            "silver": "8",
+            "copper": "91"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "is_subclass_hidden": true
@@ -631,8 +654,8 @@
           }
         },
         "durability": {
-          "value": 13,
-          "display_string": "Durability 13 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -835,8 +858,8 @@
           }
         },
         "durability": {
-          "value": 20,
-          "display_string": "Durability 20 / 80"
+          "value": 68,
+          "display_string": "Durability 68 / 80"
         }
       },
       {
@@ -997,8 +1020,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 35"
+          "value": 31,
+          "display_string": "Durability 31 / 35"
         }
       },
       {
@@ -1144,8 +1167,8 @@
           }
         },
         "durability": {
-          "value": 13,
-          "display_string": "Durability 13 / 65"
+          "value": 53,
+          "display_string": "Durability 53 / 65"
         }
       },
       {
@@ -1324,8 +1347,8 @@
           }
         },
         "durability": {
-          "value": 9,
-          "display_string": "Durability 9 / 40"
+          "value": 31,
+          "display_string": "Durability 31 / 40"
         }
       },
       {
@@ -1440,8 +1463,8 @@
           }
         },
         "durability": {
-          "value": 17,
-          "display_string": "Durability 17 / 30"
+          "value": 23,
+          "display_string": "Durability 23 / 30"
         }
       },
       {
@@ -1569,8 +1592,8 @@
           }
         },
         "durability": {
-          "value": 7,
-          "display_string": "Durability 7 / 30"
+          "value": 24,
+          "display_string": "Durability 24 / 30"
         }
       },
       {
@@ -2240,8 +2263,8 @@
           }
         },
         "durability": {
-          "value": 94,
-          "display_string": "Durability 94 / 120"
+          "value": 104,
+          "display_string": "Durability 104 / 120"
         }
       },
       {
@@ -2360,8 +2383,8 @@
           }
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 65"
+          "value": 57,
+          "display_string": "Durability 57 / 65"
         }
       },
       {

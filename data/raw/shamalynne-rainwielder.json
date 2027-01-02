@@ -42,7 +42,7 @@
       "slug": "forever-in-exile"
     },
     "level": 50,
-    "experience": 63337,
+    "experience": 112626,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/achievements?namespace=profile-forever-us"
@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798690359000,
+    "last_login_timestamp": 1798865004000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/shamalynne-rainwielder/specializations?namespace=profile-forever-us"
     },
@@ -237,8 +237,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 48,
+          "display_string": "Durability 48 / 50"
         }
       },
       {
@@ -476,8 +476,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 50"
+          "value": 49,
+          "display_string": "Durability 49 / 50"
         }
       },
       {
@@ -675,8 +675,8 @@
           }
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 79,
+          "display_string": "Durability 79 / 80"
         }
       },
       {
@@ -947,8 +947,8 @@
           }
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 65"
+          "value": 60,
+          "display_string": "Durability 60 / 65"
         }
       },
       {
@@ -1240,16 +1240,16 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 28,
+          "display_string": "Durability 28 / 30"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270029?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/16738?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270029
+          "id": 16738
         },
         "slot": {
           "type": "HANDS",
@@ -1261,12 +1261,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Town Clerk's Mittens",
+        "name": "Witherseed Gloves",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270029?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/16738?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270029
+          "id": 16738
         },
         "item_class": {
           "key": {
@@ -1291,9 +1291,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 26,
+          "value": 39,
           "display": {
-            "display_string": "26 Armor",
+            "display_string": "39 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1305,29 +1305,30 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "SPELL_POWER",
+              "name": "Spell Power"
             },
-            "value": 7,
+            "value": 8,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+7 Intellect",
+              "display_string": "+8 Spell Power",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "SPIRIT",
+              "name": "Spirit"
             },
-            "value": 3,
+            "value": 13,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Spell Power",
+              "display_string": "+13 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1338,17 +1339,17 @@
           }
         ],
         "sell_price": {
-          "value": 708,
+          "value": 3893,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "7",
-            "copper": "8"
+            "silver": "38",
+            "copper": "93"
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 24,
+          "display_string": "Durability 24 / 25"
         }
       },
       {
@@ -1917,6 +1918,15 @@
           },
           "id": 17710
         },
+        "enchantments": [
+          {
+            "display_string": "Rockbiter 5",
+            "enchantment_id": 1663,
+            "enchantment_slot": {
+              "id": 8
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"

@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798682298000,
+    "last_login_timestamp": 1798851668000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/stabby-dabbydoo/specializations?namespace=profile-forever-us"
     },
@@ -120,9 +120,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12587?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13404?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12587
+          "id": 13404
         },
         "slot": {
           "type": "HEAD",
@@ -134,12 +134,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Eye of Rend",
+        "name": "Mask of the Unforgiven",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12587?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13404?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12587
+          "id": 13404
         },
         "item_class": {
           "key": {
@@ -164,9 +164,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 143,
+          "value": 132,
           "display": {
-            "display_string": "143 Armor",
+            "display_string": "132 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -178,12 +178,12 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 15,
+            "value": 13,
             "display": {
-              "display_string": "+15 Strength",
+              "display_string": "+13 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -194,16 +194,17 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
-            "value": 17,
+            "value": 6,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+17 Stamina",
+              "display_string": "+6 Defense",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
@@ -213,10 +214,10 @@
               "type": "HIT_RATING",
               "name": "Hit"
             },
-            "value": 5,
+            "value": 20,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Hit",
+              "display_string": "+20 Hit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -230,10 +231,10 @@
               "type": "CRIT_RATING",
               "name": "Critical Strike"
             },
-            "value": 21,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+21 Critical Strike",
+              "display_string": "+14 Critical Strike",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -244,23 +245,23 @@
           }
         ],
         "sell_price": {
-          "value": 21651,
+          "value": 16004,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "16",
-            "copper": "51"
+            "gold": "1",
+            "silver": "60",
+            "copper": "4"
           }
         },
         "requirements": {
           "level": {
-            "value": 58,
-            "display_string": "Requires Level 58"
+            "value": 52,
+            "display_string": "Requires Level 52"
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -469,8 +470,8 @@
           }
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -700,8 +701,8 @@
           }
         },
         "durability": {
-          "value": 96,
-          "display_string": "Durability 96 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1002,8 +1003,8 @@
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -1132,8 +1133,8 @@
           }
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -1393,8 +1394,8 @@
           "display_string": "Darkmantle Armor (1/8)"
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1662,8 +1663,8 @@
           "display_string": "Shadowcraft Armor (1/8)"
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1900,26 +1901,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/13382?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 13382
         },
         "slot": {
           "type": "TRINKET_1",
           "name": "Trinket 1"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Carrot on a Stick",
+        "name": "Cannonball Runner",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/13382?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 11122
+          "id": 13382
         },
         "item_class": {
           "key": {
@@ -1944,25 +1945,50 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "HIT_RATING",
+              "name": "Hit"
+            },
+            "value": 5,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+5 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/6251?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mount Speed",
-              "id": 13587
+              "name": "Summon Scarlet Cannon",
+              "id": 6251
             },
-            "description": "Equip: Increases mount speed by 3%."
+            "description": "Use: Summons a Scarlet Cannon that fires at targets, dealing 85 to 139 Holy damage. This effect deals 2 times as much damage to Undead enemies. (5 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 9347,
+          "value": 20891,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "93",
-            "copper": "47"
+            "gold": "2",
+            "silver": "8",
+            "copper": "91"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "is_subclass_hidden": true
@@ -2196,21 +2222,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Instant Poison VI (123 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8928?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Instant Poison VI",
-              "id": 8928
-            },
-            "enchantment_id": 625,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 123
           }
         ],
         "slot": {
@@ -2341,8 +2352,8 @@
         },
         "description": "Also serves as a skinning knife.",
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2367,21 +2378,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Deadly Poison IV (144 |4Charge:Charges;)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/8985?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Deadly Poison IV",
-              "id": 8985
-            },
-            "enchantment_id": 627,
-            "enchantment_slot": {
-              "id": 8
-            },
-            "charges": 144
           }
         ],
         "slot": {
@@ -2510,8 +2506,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -2624,8 +2620,8 @@
           }
         },
         "durability": {
-          "value": 187,
-          "display_string": "Durability 187 / 200"
+          "value": 200,
+          "display_string": "Durability 200 / 200"
         }
       }
     ],
