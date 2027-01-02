@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798851449000,
+    "last_login_timestamp": 1798901934000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/kasaad-soulforged/specializations?namespace=profile-forever-us"
     },
@@ -259,8 +259,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 50,
+          "display_string": "Durability 50 / 60"
         }
       },
       {
@@ -672,8 +672,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 67,
+          "display_string": "Durability 67 / 80"
         }
       },
       {
@@ -1016,8 +1016,8 @@
           "item_modified_appearance_id": 310897
         },
         "durability": {
-          "value": 115,
-          "display_string": "Durability 115 / 115"
+          "value": 98,
+          "display_string": "Durability 98 / 115"
         }
       },
       {
@@ -1312,8 +1312,8 @@
           "item_modified_appearance_id": 310898
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 40,
+          "display_string": "Durability 40 / 45"
         }
       },
       {
@@ -1591,8 +1591,8 @@
           "item_modified_appearance_id": 310899
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 87,
+          "display_string": "Durability 87 / 100"
         }
       },
       {
@@ -1887,8 +1887,8 @@
           "item_modified_appearance_id": 310900
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 75"
+          "value": 66,
+          "display_string": "Durability 66 / 75"
         }
       },
       {
@@ -2183,8 +2183,8 @@
           "item_modified_appearance_id": 310901
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 41,
+          "display_string": "Durability 41 / 45"
         }
       },
       {
@@ -2490,8 +2490,8 @@
           "item_modified_appearance_id": 310902
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 55"
+          "value": 50,
+          "display_string": "Durability 50 / 55"
         }
       },
       {
@@ -2627,9 +2627,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/12548?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/275968?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12548
+          "id": 275968
         },
         "slot": {
           "type": "FINGER_2",
@@ -2641,12 +2641,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Magni's Will",
+        "name": "Initiate's Signet of Ferocity",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/12548?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/275968?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 12548
+          "id": 275968
         },
         "item_class": {
           "key": {
@@ -2670,31 +2670,16 @@
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
+        "limit_category": "Unique-Equipped: Watcher's Ring (1)",
         "stats": [
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
           {
             "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 8,
+            "value": 10,
             "display": {
-              "display_string": "+8 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2705,13 +2690,30 @@
           },
           {
             "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 14,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+14 Critical Strike",
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 20,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+20 Attack Power",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2721,13 +2723,116 @@
             }
           }
         ],
+        "requirements": {
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
+          },
+          "reputation": {
+            "faction": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/reputation-faction/2819?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "The Watchers",
+              "id": 2819
+            },
+            "min_reputation_level": 4,
+            "display_string": "Requires The Watchers - Friendly"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/280065?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 280065
+        },
+        "slot": {
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Behemoth Bones",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280065?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 280065
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 34,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+34 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1315849?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Behemoth Bone",
+              "id": 1315849
+            },
+            "description": "Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530.  (5 Min Cooldown)"
+          }
+        ],
         "sell_price": {
-          "value": 19896,
+          "value": 20962,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
-            "silver": "98",
-            "copper": "96"
+            "gold": "2",
+            "silver": "9",
+            "copper": "62"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 56,
+            "display_string": "Requires Level 56"
           }
         },
         "is_subclass_hidden": true
@@ -2740,8 +2845,8 @@
           "id": 13965
         },
         "slot": {
-          "type": "TRINKET_1",
-          "name": "Trinket 1"
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
         },
         "quantity": 1,
         "context": 11,
@@ -2808,117 +2913,6 @@
             "gold": "2",
             "silver": "30",
             "copper": "33"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13213?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13213
-        },
-        "slot": {
-          "type": "TRINKET_2",
-          "name": "Trinket 2"
-        },
-        "quantity": 1,
-        "context": 1,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Smolderweb's Eye",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13213?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 13213
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "TRINKET",
-          "name": "Trinket"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "HIT_RATING",
-              "name": "Hit"
-            },
-            "value": 10,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+10 Hit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "NATURE_RESISTANCE",
-              "name": "Nature Resistance"
-            },
-            "value": 5,
-            "display": {
-              "display_string": "+5 Nature Resistance",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1308917?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Mother's Watch",
-              "id": 1308917
-            },
-            "description": "Use: Remove 1 Disarm effect from target ally. (8 Min Cooldown)"
-          }
-        ],
-        "sell_price": {
-          "value": 19896,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "1",
-            "silver": "98",
-            "copper": "96"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 55,
-            "display_string": "Requires Level 55"
           }
         },
         "is_subclass_hidden": true
@@ -3182,8 +3176,8 @@
           "item_modified_appearance_id": 160972
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 91,
+          "display_string": "Durability 91 / 100"
         }
       },
       {

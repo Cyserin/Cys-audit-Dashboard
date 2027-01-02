@@ -59,7 +59,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798848355000,
+    "last_login_timestamp": 1798874911000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/booty-bears/specializations?namespace=profile-forever-us"
     },
@@ -417,8 +417,8 @@
           "item_modified_appearance_id": 160983
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 70"
+          "value": 53,
+          "display_string": "Durability 53 / 70"
         }
       },
       {
@@ -731,12 +731,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Galoshes",
-                "id": 226774
-              },
-              "is_equipped": true
+                "name": "Feralheart Boots",
+                "id": 226821
+              }
             },
             {
               "item": {
@@ -829,17 +828,15 @@
               "is_active": true
             },
             {
-              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
             },
             {
-              "display_string": "Set: +40 Attack Power.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: +40 Attack Power.",
+              "required_count": 6
             }
           ],
-          "display_string": "Feralheart Raiment (6/8)"
+          "display_string": "Feralheart Raiment (5/8)"
         },
         "transmog": {
           "item": {
@@ -861,8 +858,8 @@
           "second_item_modified_appearance_id": 161200
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 60"
+          "value": 45,
+          "display_string": "Durability 45 / 60"
         }
       },
       {
@@ -935,6 +932,23 @@
           },
           "id": 278255
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Spell Power +6 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252487?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mystic Rugged Armor Kit",
+              "id": 252487
+            },
+            "enchantment_id": 8492,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "CHEST",
           "name": "Chest"
@@ -1097,8 +1111,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 120"
+          "value": 91,
+          "display_string": "Durability 91 / 120"
         }
       },
       {
@@ -1296,12 +1310,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Galoshes",
-                "id": 226774
-              },
-              "is_equipped": true
+                "name": "Feralheart Boots",
+                "id": 226821
+              }
             },
             {
               "item": {
@@ -1394,17 +1407,15 @@
               "is_active": true
             },
             {
-              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
             },
             {
-              "display_string": "Set: +40 Attack Power.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: +40 Attack Power.",
+              "required_count": 6
             }
           ],
-          "display_string": "Feralheart Raiment (6/8)"
+          "display_string": "Feralheart Raiment (5/8)"
         },
         "transmog": {
           "item": {
@@ -1418,8 +1429,8 @@
           "item_modified_appearance_id": 159522
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 35"
+          "value": 27,
+          "display_string": "Durability 27 / 35"
         }
       },
       {
@@ -1429,6 +1440,23 @@
           },
           "id": 226787
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Spell Power +6 and Armor +40",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/252487?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mystic Rugged Armor Kit",
+              "id": 252487
+            },
+            "enchantment_id": 8492,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "LEGS",
           "name": "Legs"
@@ -1600,12 +1628,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Galoshes",
-                "id": 226774
-              },
-              "is_equipped": true
+                "name": "Feralheart Boots",
+                "id": 226821
+              }
             },
             {
               "item": {
@@ -1698,17 +1725,15 @@
               "is_active": true
             },
             {
-              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
             },
             {
-              "display_string": "Set: +40 Attack Power.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: +40 Attack Power.",
+              "required_count": 6
             }
           ],
-          "display_string": "Feralheart Raiment (6/8)"
+          "display_string": "Feralheart Raiment (5/8)"
         },
         "transmog": {
           "item": {
@@ -1722,33 +1747,32 @@
           "item_modified_appearance_id": 311435
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 75"
+          "value": 59,
+          "display_string": "Durability 59 / 75"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/278455?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226774
+          "id": 278455
         },
         "slot": {
           "type": "FEET",
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 14,
         "quality": {
           "type": "EPIC",
           "name": "Epic"
         },
-        "name": "Feralheart Galoshes",
+        "name": "Footwraps of Serenity",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/226774?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/278455?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 226774
+          "id": 278455
         },
         "item_class": {
           "key": {
@@ -1759,10 +1783,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/2?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/1?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Leather",
-          "id": 2
+          "name": "Cloth",
+          "id": 1
         },
         "inventory_type": {
           "type": "FEET",
@@ -1773,9 +1797,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 127,
+          "value": 74,
           "display": {
-            "display_string": "127 Armor",
+            "display_string": "74 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1790,9 +1814,9 @@
               "type": "INTELLECT",
               "name": "Intellect"
             },
-            "value": 16,
+            "value": 11,
             "display": {
-              "display_string": "+16 Intellect",
+              "display_string": "+11 Intellect",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1806,9 +1830,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 11,
+            "value": 18,
             "display": {
-              "display_string": "+11 Stamina",
+              "display_string": "+18 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1819,13 +1843,47 @@
           },
           {
             "type": {
-              "type": "SPELL_POWER",
-              "name": "Spell Power"
+              "type": "CRIT_RATING",
+              "name": "Critical Strike"
             },
-            "value": 22,
+            "value": 14,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+22 Spell Power",
+              "display_string": "+14 Critical Strike",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_DAMAGE_DONE",
+              "name": "Spell Damage"
+            },
+            "value": 10,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+10 Spell Damage",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPELL_HEALING_DONE",
+              "name": "Spell Healing"
+            },
+            "value": 29,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+29 Spell Healing",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1839,10 +1897,10 @@
               "type": "SPIRIT",
               "name": "Spirit"
             },
-            "value": 10,
+            "value": 18,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Spirit",
+              "display_string": "+18 Spirit",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -1853,164 +1911,23 @@
           }
         ],
         "sell_price": {
-          "value": 24383,
+          "value": 33955,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "43",
-            "copper": "83"
+            "gold": "3",
+            "silver": "39",
+            "copper": "55"
           }
         },
         "requirements": {
-          "playable_classes": {
-            "links": [
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Druid",
-                "id": 11
-              }
-            ],
-            "display_string": "Classes: Druid"
+          "level": {
+            "value": 60,
+            "display_string": "Requires Level 60"
           }
         },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/1667?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Feralheart Raiment",
-            "id": 1667
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Feralheart Galoshes",
-                "id": 226774
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226822?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Feralheart Chest",
-                "id": 226822
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226784?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Feralheart Gauntlets",
-                "id": 226784
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226819?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Feralheart Helm",
-                "id": 226819
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226787?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Feralheart Pants",
-                "id": 226787
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226785?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Feralheart Mantle",
-                "id": 226785
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226780?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Feralheart Cord",
-                "id": 226780
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226782?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Feralheart Bindings",
-                "id": 226782
-              },
-              "is_equipped": true
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "Set: +8 All Resistances.",
-              "required_count": 2,
-              "is_active": true
-            },
-            {
-              "display_string": "Set: Restores 8 mana per 5 sec.",
-              "required_count": 3,
-              "is_active": true
-            },
-            {
-              "display_string": "Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
-              "required_count": 4,
-              "is_active": true
-            },
-            {
-              "display_string": "Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
-              "required_count": 5,
-              "is_active": true
-            },
-            {
-              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6,
-              "is_active": true
-            },
-            {
-              "display_string": "Set: +40 Attack Power.",
-              "required_count": 6,
-              "is_active": true
-            }
-          ],
-          "display_string": "Feralheart Raiment (6/8)"
-        },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/270013?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Miner's Workboots",
-            "id": 270013
-          },
-          "display_string": "Transmogrified to:\nMiner's Workboots",
-          "item_modified_appearance_id": 304869
-        },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 60"
+          "value": 45,
+          "display_string": "Durability 45 / 50"
         }
       },
       {
@@ -2208,12 +2125,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Galoshes",
-                "id": 226774
-              },
-              "is_equipped": true
+                "name": "Feralheart Boots",
+                "id": 226821
+              }
             },
             {
               "item": {
@@ -2306,17 +2222,15 @@
               "is_active": true
             },
             {
-              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
             },
             {
-              "display_string": "Set: +40 Attack Power.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: +40 Attack Power.",
+              "required_count": 6
             }
           ],
-          "display_string": "Feralheart Raiment (6/8)"
+          "display_string": "Feralheart Raiment (5/8)"
         },
         "transmog": {
           "item": {
@@ -2330,8 +2244,8 @@
           "item_modified_appearance_id": 304876
         },
         "durability": {
-          "value": 18,
-          "display_string": "Durability 18 / 35"
+          "value": 26,
+          "display_string": "Durability 26 / 35"
         }
       },
       {
@@ -2529,12 +2443,11 @@
             {
               "item": {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Feralheart Galoshes",
-                "id": 226774
-              },
-              "is_equipped": true
+                "name": "Feralheart Boots",
+                "id": 226821
+              }
             },
             {
               "item": {
@@ -2627,17 +2540,15 @@
               "is_active": true
             },
             {
-              "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+              "required_count": 6
             },
             {
-              "display_string": "Set: +40 Attack Power.",
-              "required_count": 6,
-              "is_active": true
+              "display_string": "(6) Set: +40 Attack Power.",
+              "required_count": 6
             }
           ],
-          "display_string": "Feralheart Raiment (6/8)"
+          "display_string": "Feralheart Raiment (5/8)"
         },
         "transmog": {
           "item": {
@@ -2651,8 +2562,8 @@
           "item_modified_appearance_id": 159527
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 40"
+          "value": 32,
+          "display_string": "Durability 32 / 40"
         }
       },
       {
@@ -3490,8 +3401,8 @@
           "item_modified_appearance_id": 301177
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 65"
+          "value": 53,
+          "display_string": "Durability 53 / 65"
         }
       },
       {
@@ -3868,12 +3779,11 @@
           {
             "item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/226774?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/226821?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Feralheart Galoshes",
-              "id": 226774
-            },
-            "is_equipped": true
+              "name": "Feralheart Boots",
+              "id": 226821
+            }
           },
           {
             "item": {
@@ -3966,17 +3876,15 @@
             "is_active": true
           },
           {
-            "display_string": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-            "required_count": 6,
-            "is_active": true
+            "display_string": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+            "required_count": 6
           },
           {
-            "display_string": "Set: +40 Attack Power.",
-            "required_count": 6,
-            "is_active": true
+            "display_string": "(6) Set: +40 Attack Power.",
+            "required_count": 6
           }
         ],
-        "display_string": "Feralheart Raiment (6/8)"
+        "display_string": "Feralheart Raiment (5/8)"
       }
     ]
   }
